@@ -1,0 +1,2736 @@
+[
+  {
+    "id": "lot-number-prefix-prose",
+    "caption": "📍 달빛집\n성수동 1등 파이가게예요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "성수동 1등 파이가게예요.",
+            "evidenceQuotes": [
+              "성수동 1등 파이가게예요."
+            ]
+          },
+          "keywords": [
+            {
+              "text": "1등 파이가게",
+              "evidenceQuote": "성수동 1등 파이가게예요."
+            }
+          ],
+          "mentionedItems": [
+            {
+              "type": "MENU_ITEM",
+              "text": "파이",
+              "evidenceQuote": "성수동 1등 파이가게예요."
+            }
+          ],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "성수동 1등 파이가게예요.",
+    "keywordCount": 1,
+    "itemCount": 1,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "duplicate-count-does-not-truncate-another-identity",
+    "caption": "A카페\nA카페\nB카페\nB카페는 커피가 맛있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "A카페",
+            "evidenceQuote": "A카페"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "A카페",
+            "evidenceQuote": "A카페"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "B카페",
+            "evidenceQuote": "B카페"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "커피가 맛있어요.",
+            "evidenceQuotes": [
+              "B카페는 커피가 맛있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 1,
+    "summary": "커피가 맛있어요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL"
+  },
+  {
+    "id": "post-name-parking-count-keeps-source-single",
+    "caption": "고소한 파이가 있어요.\n📍 달빛집\n주차는 2곳 가능해요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "menu-pickup-keeps-single-10102-lf",
+    "caption": "고소한 파이가 있어요.\n❶ 달빛집\n📍 서울 마포구 동교로 18\n메뉴\n1. 파이\n2. 쿠키\n픽업 위치: 합정역",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": "서울 마포구 동교로 18",
+            "evidenceQuote": "서울 마포구 동교로 18"
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "menu-pickup-keeps-single-10102-crlf",
+    "caption": "고소한 파이가 있어요.\r\n❶ 달빛집\r\n📍 서울 마포구 동교로 18\r\n메뉴\r\n1. 파이\r\n2. 쿠키\r\n픽업 위치: 합정역",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": "서울 마포구 동교로 18",
+            "evidenceQuote": "서울 마포구 동교로 18"
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "menu-pickup-keeps-single-49-lf",
+    "caption": "고소한 파이가 있어요.\n1. 달빛집\n📍 서울 마포구 동교로 18\n메뉴\n1. 파이\n2. 쿠키\n픽업 위치: 합정역",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": "서울 마포구 동교로 18",
+            "evidenceQuote": "서울 마포구 동교로 18"
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "menu-pickup-keeps-single-49-crlf",
+    "caption": "고소한 파이가 있어요.\r\n1. 달빛집\r\n📍 서울 마포구 동교로 18\r\n메뉴\r\n1. 파이\r\n2. 쿠키\r\n픽업 위치: 합정역",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": "서울 마포구 동교로 18",
+            "evidenceQuote": "서울 마포구 동교로 18"
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED"
+  },
+  {
+    "id": "ungrounded-numbered-menu-픽업",
+    "caption": "1. 달빛집\n합정역\n메뉴\n1. 파이\n2. 픽업\n📍 합정역\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "ungrounded-numbered-menu-쿠키",
+    "caption": "1. 달빛집\n합정역\n메뉴\n1. 파이\n2. 쿠키\n📍 합정역\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "ungrounded-numbered-menu-푸른집",
+    "caption": "1. 달빛집\n합정역\n메뉴\n1. 파이\n2. 푸른집\n📍 합정역\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "omitted-name-only-place-is-not-single",
+    "caption": "1. 달빛집\n합정역\n2. 푸른집\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "explicit-outer-return-omitted-lf",
+    "caption": "❶ 달빛집\n합정역\n메뉴\n1. 파이\n2. 쿠키\n❷ 푸른집\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "explicit-outer-return-omitted-crlf",
+    "caption": "❶ 달빛집\r\n합정역\r\n메뉴\r\n1. 파이\r\n2. 쿠키\r\n❷ 푸른집\r\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "unsupported-superlative-title",
+    "caption": "📍 달빛집",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "전국 최고의 카페",
+          "evidenceQuotes": [
+            "달빛집"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "unsupported-title-predicate",
+    "caption": "📍 달빛집",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "커피를 제공하는 달빛집",
+          "evidenceQuotes": [
+            "달빛집"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "proper-name-title-not-superlative",
+    "caption": "📍 최고집",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "최고집",
+          "evidenceQuotes": [
+            "최고집"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "최고집",
+            "evidenceQuote": "최고집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "최고집"
+  },
+  {
+    "id": "proper-name-superlative-substring",
+    "caption": "📍 가장자리",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "가장자리",
+          "evidenceQuotes": [
+            "가장자리"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "가장자리",
+            "evidenceQuote": "가장자리"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "가장자리"
+  },
+  {
+    "id": "grounded-first-release-title",
+    "caption": "📍 달빛집\n신상 라인 최초 공개",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "신상 라인 최초 공개",
+          "evidenceQuotes": [
+            "신상 라인 최초 공개"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "신상 라인 최초 공개"
+  },
+  {
+    "id": "generated-post-name-title",
+    "caption": "📍 달빛집\n담백한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "담백한 파이 한 접시",
+          "evidenceQuotes": [
+            "담백한 파이가 있어요."
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "담백한 파이 한 접시"
+  },
+  {
+    "id": "title-stored-max3-support-False",
+    "caption": "📍 달빛집\n원두 향이 좋아요.\n고소한 파이가 있어요.\n좌석이 차분해요.\n커피를 제공해요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "커피를 제공하는 달빛집",
+          "evidenceQuotes": [
+            "원두 향이 좋아요.",
+            "고소한 파이가 있어요.",
+            "좌석이 차분해요.",
+            "커피를 제공해요."
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "title-stored-max3-support-True",
+    "caption": "📍 달빛집\n커피를 제공해요.\n원두 향이 좋아요.\n고소한 파이가 있어요.\n좌석이 차분해요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "커피를 제공하는 달빛집",
+          "evidenceQuotes": [
+            "커피를 제공해요.",
+            "원두 향이 좋아요.",
+            "고소한 파이가 있어요.",
+            "좌석이 차분해요."
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "커피를 제공하는 달빛집"
+  },
+  {
+    "id": "identity-substring-summary",
+    "caption": "📍 달빛집 성수점",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집 성수점",
+            "evidenceQuote": "달빛집 성수점"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "달빛집이에요.",
+            "evidenceQuotes": [
+              "달빛집"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-auxiliary-summary-quote",
+    "caption": "📍 달빛집 성수점\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집 성수점",
+            "evidenceQuote": "달빛집 성수점"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "달빛집",
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "non-identity-summary-occurrence",
+    "caption": "📍 파이상점\n메뉴\n파이",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "파이상점",
+            "evidenceQuote": "파이상점"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 있어요.",
+            "evidenceQuotes": [
+              "파이"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 있어요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "proper-name-최고의집",
+    "caption": "📍 최고의집",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "최고의집",
+          "evidenceQuotes": [
+            "최고의집"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "최고의집",
+            "evidenceQuote": "최고의집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "최고의집"
+  },
+  {
+    "id": "proper-name-최상인카페",
+    "caption": "📍 최상인카페",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "AVAILABLE",
+        "title": {
+          "value": "최상인카페",
+          "evidenceQuotes": [
+            "최상인카페"
+          ]
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "최상인카페",
+            "evidenceQuote": "최상인카페"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "NOT_STATED_FOR_PLACE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": null,
+            "evidenceQuotes": []
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": "최상인카페"
+  },
+  {
+    "id": "grounded-outer-without-location-lf-0",
+    "caption": "1. 달빛집\n합정역\n메뉴\n1. 파이\n2. 픽업\n📍 합정역\n2. 푸른집\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "푸른집",
+            "evidenceQuote": "푸른집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "grounded-outer-without-location-lf-1",
+    "caption": "1. 달빛집\n합정역\n메뉴\n1. 파이\n2. 픽업\n📍 합정역\n2. 푸른집\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "푸른집",
+            "evidenceQuote": "푸른집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 1,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "grounded-outer-without-location-crlf-0",
+    "caption": "1. 달빛집\r\n합정역\r\n메뉴\r\n1. 파이\r\n2. 픽업\r\n📍 합정역\r\n2. 푸른집\r\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "푸른집",
+            "evidenceQuote": "푸른집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "grounded-outer-without-location-crlf-1",
+    "caption": "1. 달빛집\r\n합정역\r\n메뉴\r\n1. 파이\r\n2. 픽업\r\n📍 합정역\r\n2. 푸른집\r\n고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        },
+        {
+          "placeName": {
+            "value": "푸른집",
+            "evidenceQuote": "푸른집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 1,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-copula-summary-30",
+    "caption": "📍 달빛집이에요",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "달빛집이에요.",
+            "evidenceQuotes": [
+              "달빛집이에요"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-copula-summary-31",
+    "caption": "📍 달빛집이에요",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "달빛집이에요.",
+            "evidenceQuotes": [
+              "📍 달빛집이에요"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-copula-summary-32",
+    "caption": "상호: 달빛집입니다",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "달빛집이에요.",
+            "evidenceQuotes": [
+              "달빛집입니다"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-copula-summary-33",
+    "caption": "📍 달빛집이네요!",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "달빛집이에요.",
+            "evidenceQuotes": [
+              "달빛집이네요!"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": null,
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "PARTIAL",
+    "title": null
+  },
+  {
+    "id": "identity-copula-with-description-False",
+    "caption": "📍 달빛집이에요. 고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "달빛집이에요.",
+              "고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "identity-copula-with-description-True",
+    "caption": "📍 달빛집이에요. 고소한 파이가 있어요.",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "파이가 고소해요.",
+            "evidenceQuotes": [
+              "달빛집이에요. 고소한 파이가 있어요."
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "파이가 고소해요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  },
+  {
+    "id": "separate-menu-identity-copula-occurrence",
+    "caption": "📍 달빛집이에요\n메뉴 이름은 달빛집이에요",
+    "model": {
+      "collectionContext": {
+        "collectionRegionText": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "declaredPlaceCount": {
+          "value": null,
+          "evidenceQuote": null
+        }
+      },
+      "sourcePresentation": {
+        "status": "NOT_STATED",
+        "title": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "tags": []
+      },
+      "sharedPlaceClaims": [],
+      "places": [
+        {
+          "placeName": {
+            "value": "달빛집",
+            "evidenceQuote": "달빛집"
+          },
+          "branchHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "regionHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "addressHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "contextHint": {
+            "value": null,
+            "evidenceQuote": null
+          },
+          "attribution": {
+            "status": "AVAILABLE",
+            "ambiguousEvidenceQuotes": []
+          },
+          "summary": {
+            "value": "메뉴가 있어요.",
+            "evidenceQuotes": [
+              "달빛집이에요"
+            ]
+          },
+          "keywords": [],
+          "mentionedItems": [],
+          "businessHours": []
+        }
+      ]
+    },
+    "index": 0,
+    "summary": "메뉴가 있어요.",
+    "keywordCount": 0,
+    "itemCount": 0,
+    "status": "SUCCEEDED",
+    "title": null
+  }
+]

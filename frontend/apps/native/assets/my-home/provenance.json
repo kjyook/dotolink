@@ -1,0 +1,2771 @@
+{
+  "catalogVersion": "my-home-v1",
+  "status": "OWNER_ACCEPTED",
+  "runtimeReady": true,
+  "sourceApproval": "Owner supplied PinPop Figma references and authorized direct PNG masking/coordinate correction. Not independent rights clearance.",
+  "encoder": {
+    "pillow": "12.3.0",
+    "libwebp": "1.6.0",
+    "avatar": {
+      "quality": 95,
+      "method": 6,
+      "alpha_quality": 100
+    },
+    "roomAndThumbnail": {
+      "lossless": true
+    }
+  },
+  "items": [
+    {
+      "itemId": "body.acorn",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15595",
+        "imageHash": "8fcfcb1964b950b5b708159dcdee89ed3cd47099",
+        "sha256": "82f2e857befa4ad1604032049f223ed6e22bd6b32b123ce736d98776eff8bcc9"
+      }
+    },
+    {
+      "itemId": "body.chestnut",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15599",
+        "imageHash": "73a1c74d3c2f3e9f41142ff3fd4fc47bf75d4b1f",
+        "sha256": "c0790defce0134d61938bfbf91fbe7c8e152c40c8d05b32330d9d52a71396d9e"
+      }
+    },
+    {
+      "itemId": "body.milk-cream",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15603",
+        "imageHash": "199328807fa94026a98ab04cee08c35ee183cf3c",
+        "sha256": "ee9e7a5d15f5c36b405068db39e246325f5cdf46d5b8d3162e18b5ea5e128508"
+      }
+    },
+    {
+      "itemId": "body.black-sesame",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15607",
+        "imageHash": "e2ec97cf3bfe5efcdc3c4778c557a564385d3499",
+        "sha256": "d7c15fa55b7f1d1b881316205f496508e6543e622e8b61cd6daabcc24da56eb4"
+      }
+    },
+    {
+      "itemId": "body.cookie-patches",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15612",
+        "imageHash": "cd9ca621289c31168ece941a724650d084ef1a84",
+        "sha256": "35d9c4f1892a35d4ffc1e6cd777b0e373bd558cd3a0f5009a539c93b796a3e99"
+      }
+    },
+    {
+      "itemId": "body.honey-butter",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15616",
+        "imageHash": "81130a188c7771f65cba38bc64701b49b49df54a",
+        "sha256": "843911f07f7dd2f605c23e25385acffe16298166e768ba36817e62ebd39f738f"
+      }
+    },
+    {
+      "itemId": "body.strawberry-milk",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15620",
+        "imageHash": "ea3b8b96eaf6f6ee17561dfa77a38c765ddfeb5f",
+        "sha256": "0b38b64e85282a44d64301ac7eebe136526cdb2e7dc43b8171e0ac665f57eb6b"
+      }
+    },
+    {
+      "itemId": "body.mint-choco",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15624",
+        "imageHash": "5421cc63c298bfbbd8d37ec7905840f12d7dfa99",
+        "sha256": "1f5f32525ccef9bd530cd5c4df9b93fb9426917e1e1a33626003befb2dddb3a4"
+      }
+    },
+    {
+      "itemId": "body.blueberry",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15629",
+        "imageHash": "d9fa19bc1593fc094c196e42a821e86d4c8ef9da",
+        "sha256": "be1a83032325beaa3f903b55c310842a0bcaa86ebdd5d0e80711c1bf213c1c11"
+      }
+    },
+    {
+      "itemId": "body.matcha-forest",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15633",
+        "imageHash": "4f13a6de342a9767e6b94fd2df18b1326c99ba54",
+        "sha256": "2df489b99064462f3ade086430280676290cf0f36123ae97ef51c9a89e5121a9"
+      }
+    },
+    {
+      "itemId": "body.autumn-maple",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15637",
+        "imageHash": "ed82f1d7e7b4ae4eca0778667411a95b7350dc6a",
+        "sha256": "ee0ff940e9d80fdaeb9c1dbd1f38b0a040528d48fd9ed092179fd3279743dff7"
+      }
+    },
+    {
+      "itemId": "body.starry-night",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Complete portrait palette identity and thumbnail; no body/ear/neck runtime layers.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15641",
+        "imageHash": "0e30629127e81cd579ea0582a06025e4bfdccac8",
+        "sha256": "1bd867ac1b59d2fbc470ec1e90449b46fa37f9042b41d13f3586b856910b69c0"
+      }
+    },
+    {
+      "itemId": "outfit.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Whole Figma worn portrait used as complete outfit master; standalone reference used for product thumbnail. No runtime clothing overlay.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3081:15601",
+        "imageHash": "ae14826daea600d6051388bb74a92e53b8b98356",
+        "sha256": "1afc03a9011ce1eaf47cec9da09714413e3af40735264074c231cec01e3bbd84"
+      }
+    },
+    {
+      "itemId": "outfit.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Whole Figma worn portrait used as complete outfit master; standalone reference used for product thumbnail. No runtime clothing overlay.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3081:15612",
+        "imageHash": "0ff80a7387e655af62cec5493593c32cc0faf59d",
+        "sha256": "fca22fcc332d4238e0f5f473fd699836e96d3e31a70081ecbd48d5aa985c4e47"
+      }
+    },
+    {
+      "itemId": "outfit.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Whole Figma worn portrait used as complete outfit master; standalone reference used for product thumbnail. No runtime clothing overlay.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3081:15624",
+        "imageHash": "99413f35dc086ae90fd4f8ef9a8adfdc06c4b2b4",
+        "sha256": "d0704126fa3eab7a5d58acf341f589b065dc499f5c669f2d979ddc7808348956"
+      }
+    },
+    {
+      "itemId": "furniture.lamp",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "41b3330cc6a1691ed91b26db0f5121affed9eeecda2746ce3328794459d6d03f"
+      }
+    },
+    {
+      "itemId": "furniture.plant",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "aeb39cb4800ae6628e3f7ea4bb5513b1462d70c6112fe71e9d3e7191a6400263"
+      }
+    },
+    {
+      "itemId": "furniture.bookshelf",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "ea4f0057f3d6206e02e442fe895421419813801a424bbc6eda95dfc24170e174"
+      }
+    },
+    {
+      "itemId": "furniture.bed",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "48a12dd926b6a27545d0487b5f7d8cee0c655de1cc4939c6bd0e5dbe9394f741"
+      }
+    },
+    {
+      "itemId": "furniture.rug",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "225391b4243a64635476b14c1db0563afdcbdad8c4b9a666636778c559b54076"
+      }
+    },
+    {
+      "itemId": "furniture.hideaway",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "1f97f783733ae72337458ce5c28359378f18b08b941980a7fc1e7e4a031b912f"
+      }
+    },
+    {
+      "itemId": "theme.cozy",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "3a9589e7115adae5c89c243d84b506aa08e3233a40bb9af8a3ba3632424502b1"
+      }
+    },
+    {
+      "itemId": "theme.sunny-forest",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "cb160dcb75a308551a728f7e9a094d2fe7f6c87e20ccfc523ccd0ecb1e5a00db"
+      }
+    },
+    {
+      "itemId": "theme.starry-forest",
+      "reviewStatus": "OWNER_ACCEPTED",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance; alpha crop and fixed-slot export.",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "173cf9e13e8be6d770b978e6948add862a4039facdde120397013c15c101f54f"
+      }
+    }
+  ],
+  "avatars": [
+    {
+      "bodyId": "body.acorn",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.acorn.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "23ea5e22af9b7b52d0d140bac929775abe0e9eeeed6f498f5d1bb9bc009b0737",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.acorn.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.acorn.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "717802bb77e15232560de887b41005fa98d6bdbba45ab3ae4cd4a2e573936ebb",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.acorn.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.acorn.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.acorn.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.acorn.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "cecdfa2ee548641e8030d983490c547b4e95958285563e69d3326bee48e5b3ee",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.acorn.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.chestnut",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.chestnut.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "39593b5f1cca32d09bd35e23e78c25c1f0b2d19d6f02afff69ea7359d0d9118c",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.chestnut.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.chestnut.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "22a96b92ce6b0f24b07867e04469c1e15404476b8a9c822aad528d956697ded8",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.chestnut.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.chestnut.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.chestnut.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "29d41160ca52185d7a09bb344c098fa924f0c36d1c0237cdd9e56f43dcc8680b",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.chestnut.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.milk-cream",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.milk-cream.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "3d8643e04d90bf05f3af358375ff75f4cee4b8c7164241ce8f40f4ac62b047ca",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.milk-cream.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.milk-cream.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "28345e13e3a609ab3bccd882eb635fc7f99543ceefb94482f47d5d363ce64efd",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.milk-cream.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.milk-cream.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.milk-cream.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "e2841cf4a175ddd91ad66e262d149f9a433985eea3bb74bf081a9adc209a7840",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.milk-cream.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.black-sesame",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.black-sesame.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "62d1c9e6adccf1981de2a89c5cae02fdeab42a9e1f8128bee7151960ee119ed0",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.black-sesame.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.black-sesame.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "3f05b01d84804ac321cf7968f623e1652c57c38c043da3612d0df70c41b9649b",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.black-sesame.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.black-sesame.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.black-sesame.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "38c95bb6c47e3e4ac1dafa1ac3dbc814e3d2ad0224792888dd47a8949bf522c0",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.black-sesame.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.cookie-patches",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.cookie-patches.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "c50f625fbaa1f1ca91f01c1727b1901b839f2dfe4237af5bbac890a991a90d58",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.cookie-patches.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.cookie-patches.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "08cf0a5710a3bbf54847e94ced19ae5dc292cdd8066a611ea8ed7e8ad6347742",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.cookie-patches.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.cookie-patches.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.cookie-patches.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "3b9e93898c55958aa4f9bc31b86421ac1ea2bcc94e563134cf80077b1422fd2b",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.cookie-patches.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.honey-butter",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.honey-butter.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "6da5a1f71f7d3e83a2fbc8d506bbf8cf02884f430ede00b4ab8cd2f47434b9ff",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.honey-butter.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.honey-butter.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "88e89bd0a528217f816e71c4dded91a53c779536431ef4fbd127c7d0c01301fe",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.honey-butter.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.honey-butter.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.honey-butter.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "2f9e21be8229f20d14c2dbd950ec0db9b3db5d9ff252a2bbb58031ce46153c0c",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.honey-butter.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.strawberry-milk",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.strawberry-milk.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "91113df12c12b6452d89569766a08883f44857fa18d985b15be4ad885ed0401f",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.strawberry-milk.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.strawberry-milk.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "59847055e664156f878bd47295b7d7baf58414660d91cff87d12403e2997b376",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.strawberry-milk.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.strawberry-milk.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.strawberry-milk.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "f27ceb88f039a318b36bb596fe69429b9e7f4257daf2deb04b43268dd0321601",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.strawberry-milk.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.mint-choco",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.mint-choco.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "ee6b4da2bf23408397f456b766e55b5656bc0cf0e839cae726db0994ac3a979a",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.mint-choco.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.mint-choco.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "60c2b4480678d560ab45cb822304fc2fd52536120076d3f3dcb4b553d63d8f9d",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.mint-choco.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.mint-choco.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.mint-choco.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "89c249bba67de2c7b3ef180f9555d2cefbc97a04459031deabb71b4d8cd563ff",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.mint-choco.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.blueberry",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.blueberry.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "c4f14c478b254bd291dea4c9e4f02b7ea3348413856e5a30ba7250df28e400ab",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.blueberry.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.blueberry.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "2b11adf001f6588fedfd5808c74c114a8dfcb3e0e18c3e93b779033007ef0b06",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.blueberry.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.blueberry.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.blueberry.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "117b7e1aaaf9da693fd15692d7e5a6ae82cb6ba30989e20bd9caaf39f26df775",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.blueberry.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.matcha-forest",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.matcha-forest.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "a39dfc7fe342906c47972dc39dafefa3bc6cddbcc77799c9e223917e633baec1",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.matcha-forest.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.matcha-forest.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "08e31d8b78e2f6893b7333172da9e7ea0425eb3e061709ebae8887e5e7a7cc53",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.matcha-forest.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.matcha-forest.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.matcha-forest.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "1a27a67404539c516f8367228ecc49d4528cb4fc7d82979902f6133873d1b062",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.matcha-forest.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.autumn-maple",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.autumn-maple.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "db78d1ef0d9f873424857c3ea716fb73c381bdd859de019e1a36f5af8f7daa76",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.autumn-maple.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.autumn-maple.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "af44e63639a3d20e5bdc2182b20d3e5f3534dac09814cf4f3fbcd9f50734c395",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.autumn-maple.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.autumn-maple.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.autumn-maple.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "3a11e1344e780ae2c9d498d3b4d08ca9d55532d463d191c6c44f82423b94b3ff",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.autumn-maple.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.starry-night",
+      "outfitId": null,
+      "file": "authoring/complete-avatars/avatar.starry-night.none.png",
+      "master": "authoring/complete-masters/none.png",
+      "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+      "sha256": "f77c7b4f0fbcbb7fc46276c4bf93439262fcd9fc9ee5147d6514825233183228",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.starry-night.none",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.moonlight-pajamas",
+      "file": "authoring/complete-avatars/avatar.starry-night.moonlight-pajamas.png",
+      "master": "authoring/complete-masters/moonlight-pajamas.png",
+      "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+      "sha256": "4c4a6f06a83058f87603c9f261235ec0c0ecee8408d6d325d0d20d6b0de7309d",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.starry-night.moonlight-pajamas",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.honey-bear",
+      "file": "authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+      "master": "authoring/complete-masters/honey-bear.png",
+      "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+      "sha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.starry-night.honey-bear",
+      "reviewStatus": "OWNER_ACCEPTED"
+    },
+    {
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.cloud-bunny",
+      "file": "authoring/complete-avatars/avatar.starry-night.cloud-bunny.png",
+      "master": "authoring/complete-masters/cloud-bunny.png",
+      "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+      "sha256": "c42a5c4d7b5523bdf407f34384faf3cb351cc95ac12df6e7bec61c63851858c9",
+      "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly.",
+      "assetId": "avatar.starry-night.cloud-bunny",
+      "reviewStatus": "OWNER_ACCEPTED"
+    }
+  ],
+  "files": [
+    {
+      "path": "thumbnails/body.acorn.webp",
+      "bytes": 11952,
+      "sha256": "e9a032f5f5759b215e92dd1332098d1a6025d8c155793532cad012cd01eeea03",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.chestnut.webp",
+      "bytes": 12134,
+      "sha256": "9284a2cf21dae8d504cf7a5caab254da9eadd3b2357058c5a94859af8b56f7b3",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.milk-cream.webp",
+      "bytes": 11242,
+      "sha256": "0b6a5ef8809b894267e287a57dae38e57927f5c2e5db1d4097b8e1871ea3938f",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.black-sesame.webp",
+      "bytes": 10850,
+      "sha256": "e62a940a1454a40776caac24106bc9e920b0a6d7e290ccaf0573edcfcfc88270",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.cookie-patches.webp",
+      "bytes": 11830,
+      "sha256": "eec580a2423cd722e1783f4302d5a0fe2fbd9b6b84b31e58822adfd41f8abcbb",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.honey-butter.webp",
+      "bytes": 12346,
+      "sha256": "3b10b4d3f834a246a749325942fc0ba940a91282d7568ba4f4923076e94ec113",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.strawberry-milk.webp",
+      "bytes": 11532,
+      "sha256": "93c6c22eab06a500779284c49ccb08d1584341cc98273449b56a2008f274ab1a",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.mint-choco.webp",
+      "bytes": 12644,
+      "sha256": "1b18e6907347fdfafb8dc400c3bcc751a32421dda0e37b23c155c64671197b99",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.blueberry.webp",
+      "bytes": 11272,
+      "sha256": "8324b07a833664f13f43a1ec2306d9278562be3473dd620eebf6f7e36b8e17ce",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.matcha-forest.webp",
+      "bytes": 12648,
+      "sha256": "040711c9efcda9915bfa6ec7cee65afbad8c12c6f1522e6d9856f4b897857daa",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.autumn-maple.webp",
+      "bytes": 12526,
+      "sha256": "3111a5d9bf7b5e25da0ce1c8fa940d3caa3f65a8671bd691c9c8fdad370a3491",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/body.starry-night.webp",
+      "bytes": 11900,
+      "sha256": "550797d6d21d2cd6c4cd5f6768f59bb267375524a76c4db1bbeb990b01b4e83d",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless",
+      "alphaSha256": "08c8f776e1e99afe9ba39e47159b1a2add4c82f43c6eb9cc4d087e7a27c953a3"
+    },
+    {
+      "path": "thumbnails/outfit.moonlight-pajamas.webp",
+      "bytes": 16776,
+      "sha256": "aaf1e2c3ca61ec5bec4c5f05ad14d73c61b8728d8a1208971a0ddba6b28b87e9",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/outfit.honey-bear.webp",
+      "bytes": 19914,
+      "sha256": "8a71269889c82c937f98d6a143eeb2165b0f47f34b049cbcc3912df61f029376",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/outfit.cloud-bunny.webp",
+      "bytes": 17776,
+      "sha256": "065a863b98668041b6298a9d0d79fc433cd9a4307ed0a083295c5fba6b433d46",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.lamp.webp",
+      "bytes": 45450,
+      "sha256": "84759b4e4328622e0b3fe1a5783e2952935a4c8cada5faaba14c5e27e41911a2",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.lamp@2x.webp",
+      "bytes": 140636,
+      "sha256": "1359a9164e741674cfc7b5c013cc46fe1cacc8b05826bc7f395057f7b27e3c1a",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.lamp.webp",
+      "bytes": 8862,
+      "sha256": "4e0e6c46b8b96ed431904a749fcdeca36ff2f41ad25806b1f8413a559d415138",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.plant.webp",
+      "bytes": 36330,
+      "sha256": "70782fdee2297a1c206aafd3dfc60f000718b9fb427d844c152cc142cd2a7398",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.plant@2x.webp",
+      "bytes": 107626,
+      "sha256": "dd84b82a04ebf2b78fcab51d538bba0c97e9a53d1e5f05e26e0bbbc149bbc2f4",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.plant.webp",
+      "bytes": 15676,
+      "sha256": "a01d135a5aba956625b41dd30824ddb6c58da0f15a5eed48fe8181ce781086fc",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.bookshelf.webp",
+      "bytes": 40124,
+      "sha256": "013937aaa2db5e9053737e3cfd31cd8146c124087d7407fb99bccf5b474076a5",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.bookshelf@2x.webp",
+      "bytes": 121776,
+      "sha256": "c7312a2b882ff937fa29c74e4fb990f6fe13a62e4b35f7a20c6248d467bbf1f7",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.bookshelf.webp",
+      "bytes": 14264,
+      "sha256": "f7d55f922a10addf858ad2e760f40e46b115cfabf0393d0634835135b4020b70",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.bed.webp",
+      "bytes": 85408,
+      "sha256": "6f26a5ff4060c444b1728ef2ca0581fca928ec078152f6ff67a0e105c1ce3308",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.bed@2x.webp",
+      "bytes": 269470,
+      "sha256": "ca357c86a732c6f40572e0dd9eefb7edaa3250588b2f7203ece4602b11a123d5",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.bed.webp",
+      "bytes": 17784,
+      "sha256": "7c9b0c1e821a6162832bfd658f057808ccbdc2eb4771485d26117542c838d4af",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.rug.webp",
+      "bytes": 74918,
+      "sha256": "6b30973d86d6e58dd4796000a36db6932c8ebeee44fbf15ea6095a64943cfdab",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.rug@2x.webp",
+      "bytes": 233938,
+      "sha256": "ddbdcfb62f0d669985801b4aff7f4871ddfe38492304bef5c5627d03db3802dc",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.rug.webp",
+      "bytes": 11982,
+      "sha256": "55dd3665fae785a77c0017225131740f7b69f10003810883daf44f7e0731bdbf",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.hideaway.webp",
+      "bytes": 62202,
+      "sha256": "4444125de319c6479a322841e01b0f129b6d323bf76f585311ccf835bdb186f3",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/furniture.hideaway@2x.webp",
+      "bytes": 187926,
+      "sha256": "42b41a9edae5bf23b00739689135c8a867bbb0b89bd96148d16cd16fcabb488f",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/furniture.hideaway.webp",
+      "bytes": 18188,
+      "sha256": "3831eaa648a4ebee0a3bacc5175e3253b3be8eb9f338b725590ae580494d9f2f",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.cozy.webp",
+      "bytes": 690598,
+      "sha256": "39abb85c4314853302f3246b6aa7613e7bb52cbc76c64182d80cdb6356068d06",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.cozy@2x.webp",
+      "bytes": 2107100,
+      "sha256": "bb7e28c7b13ee46052074b7b4371b0e35b5f7feb8ef6f77f8ec7e0f566f89d2e",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/theme.cozy.webp",
+      "bytes": 16636,
+      "sha256": "15ed950c70ac927fa5227102d82b1284a636b8376c82311288afe6335a335543",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.sunny-forest.webp",
+      "bytes": 745384,
+      "sha256": "47adff9e1f2af016f2701c92405f79c2561259e908529e111be324de36fdce66",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.sunny-forest@2x.webp",
+      "bytes": 2244502,
+      "sha256": "25d30fc5b4b580f1fe0e440df77ccc28d553c42a8f0ce572113a020d08f64373",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/theme.sunny-forest.webp",
+      "bytes": 18572,
+      "sha256": "9ec9f2363d90c795265635a2fa281ab09cf67fbb5290f3b8172d92c137111bd4",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.starry-forest.webp",
+      "bytes": 735552,
+      "sha256": "d93179a52c842a00aa1b8e9124a37c05f82600b817204e9a25629d0aafbe65e7",
+      "width": 1024,
+      "height": 768,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/theme.starry-forest@2x.webp",
+      "bytes": 2219806,
+      "sha256": "19d6f044d98e27a2ea9db80425bfd90f6011d6985487fab8320a4a97d70bb63e",
+      "width": 2048,
+      "height": 1536,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "thumbnails/theme.starry-forest.webp",
+      "bytes": 18144,
+      "sha256": "0c25a8f853f1c42adbf65e6ee44deb4f7538f967791be44a42898a9ead161cf6",
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-lossless"
+    },
+    {
+      "path": "runtime/avatar.acorn.none.webp",
+      "bytes": 36146,
+      "sha256": "678c244ede893a85f3721aca50a6d4fae7d70ad5141d91e7fde6ad8000ecd23f",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.none.png",
+      "authoringSha256": "23ea5e22af9b7b52d0d140bac929775abe0e9eeeed6f498f5d1bb9bc009b0737"
+    },
+    {
+      "path": "runtime/avatar.acorn.none@2x.webp",
+      "bytes": 78694,
+      "sha256": "9b1dcbddadddc356d9680b1db4ae50e7f8bf3ad138f6940cf920ff85d94c89ff",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.none.png",
+      "authoringSha256": "23ea5e22af9b7b52d0d140bac929775abe0e9eeeed6f498f5d1bb9bc009b0737"
+    },
+    {
+      "path": "runtime/avatar.acorn.moonlight-pajamas.webp",
+      "bytes": 53900,
+      "sha256": "c616dd8d7dffc80bc717899ab4f93a77014c7240f2948509ce7642144a5471e1",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.moonlight-pajamas.png",
+      "authoringSha256": "717802bb77e15232560de887b41005fa98d6bdbba45ab3ae4cd4a2e573936ebb"
+    },
+    {
+      "path": "runtime/avatar.acorn.moonlight-pajamas@2x.webp",
+      "bytes": 130476,
+      "sha256": "164b87bf9bf27380c867f47a249ac7657f1748bdf7bdb113c15181903cf91b8c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.moonlight-pajamas.png",
+      "authoringSha256": "717802bb77e15232560de887b41005fa98d6bdbba45ab3ae4cd4a2e573936ebb"
+    },
+    {
+      "path": "runtime/avatar.acorn.honey-bear.webp",
+      "bytes": 59802,
+      "sha256": "9b32d1ebdb7eff9528772382906eafc62438c1b99cc31b287c7e8df33e68f1ec",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.honey-bear.png",
+      "authoringSha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e"
+    },
+    {
+      "path": "runtime/avatar.acorn.honey-bear@2x.webp",
+      "bytes": 147160,
+      "sha256": "8cb4220d3ca923617d576844ba35d2749d941814152d360e35bbc17feebb3de4",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.honey-bear.png",
+      "authoringSha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e"
+    },
+    {
+      "path": "runtime/avatar.acorn.cloud-bunny.webp",
+      "bytes": 54046,
+      "sha256": "913dce490551ca32a2abd452caf572c9d0e45c57ab1286d32472f254670a42e8",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.cloud-bunny.png",
+      "authoringSha256": "cecdfa2ee548641e8030d983490c547b4e95958285563e69d3326bee48e5b3ee"
+    },
+    {
+      "path": "runtime/avatar.acorn.cloud-bunny@2x.webp",
+      "bytes": 132646,
+      "sha256": "d07758ae62d440599f25cee72abde811dba660ea12d7fabbedf5e98c875c393d",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.acorn.cloud-bunny.png",
+      "authoringSha256": "cecdfa2ee548641e8030d983490c547b4e95958285563e69d3326bee48e5b3ee"
+    },
+    {
+      "path": "runtime/avatar.chestnut.none.webp",
+      "bytes": 35804,
+      "sha256": "37430a9d474c9119a69c62f7de6b57cf41b30a6acfc160185495e66ec0c87336",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.none.png",
+      "authoringSha256": "39593b5f1cca32d09bd35e23e78c25c1f0b2d19d6f02afff69ea7359d0d9118c"
+    },
+    {
+      "path": "runtime/avatar.chestnut.none@2x.webp",
+      "bytes": 80622,
+      "sha256": "32f1ecb0ac5b1ebc7e98e833beb7c189fa33e16b2f778c0f1562146aabab649a",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.none.png",
+      "authoringSha256": "39593b5f1cca32d09bd35e23e78c25c1f0b2d19d6f02afff69ea7359d0d9118c"
+    },
+    {
+      "path": "runtime/avatar.chestnut.moonlight-pajamas.webp",
+      "bytes": 53632,
+      "sha256": "102262437de963ec1fa3941dbc27a4ba08ce04b37e4da56d6dacda90dcd91925",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.moonlight-pajamas.png",
+      "authoringSha256": "22a96b92ce6b0f24b07867e04469c1e15404476b8a9c822aad528d956697ded8"
+    },
+    {
+      "path": "runtime/avatar.chestnut.moonlight-pajamas@2x.webp",
+      "bytes": 131300,
+      "sha256": "9733ed6bcb0cfee0be4a078003b43b3510fcb3e0c5246982c74623cb54e6543c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.moonlight-pajamas.png",
+      "authoringSha256": "22a96b92ce6b0f24b07867e04469c1e15404476b8a9c822aad528d956697ded8"
+    },
+    {
+      "path": "runtime/avatar.chestnut.honey-bear.webp",
+      "bytes": 59802,
+      "sha256": "2f0b0b834506ac6b824bfc4a3bce8d53bb1b68bb69290d2e7154e72cf7128b5c",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+      "authoringSha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e"
+    },
+    {
+      "path": "runtime/avatar.chestnut.honey-bear@2x.webp",
+      "bytes": 148528,
+      "sha256": "594e98c3ee07e23428bb8d97f83f8d528dedb7030cd9b2c58e991ed73501553d",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+      "authoringSha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e"
+    },
+    {
+      "path": "runtime/avatar.chestnut.cloud-bunny.webp",
+      "bytes": 53206,
+      "sha256": "2ed67d20b163b718f8a43226ca715cff3031a4d6adbba79cdce2926661f3007f",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.cloud-bunny.png",
+      "authoringSha256": "29d41160ca52185d7a09bb344c098fa924f0c36d1c0237cdd9e56f43dcc8680b"
+    },
+    {
+      "path": "runtime/avatar.chestnut.cloud-bunny@2x.webp",
+      "bytes": 134202,
+      "sha256": "8a21f78d61630346804f4c719353ba5d643081065380d5a4c0e6365d703f5203",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.chestnut.cloud-bunny.png",
+      "authoringSha256": "29d41160ca52185d7a09bb344c098fa924f0c36d1c0237cdd9e56f43dcc8680b"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.none.webp",
+      "bytes": 34362,
+      "sha256": "33c0801934ded28060ae2a018453516a937eabe4b2548b0b6ff713fee48a2276",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.none.png",
+      "authoringSha256": "3d8643e04d90bf05f3af358375ff75f4cee4b8c7164241ce8f40f4ac62b047ca"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.none@2x.webp",
+      "bytes": 76016,
+      "sha256": "39ccf82792c80f3fc72bd4aa755d758272efe01c74cd337cc85e3d71c98cd328",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.none.png",
+      "authoringSha256": "3d8643e04d90bf05f3af358375ff75f4cee4b8c7164241ce8f40f4ac62b047ca"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.moonlight-pajamas.webp",
+      "bytes": 53588,
+      "sha256": "ac155f3673bc6aadf3b20ddf5fe4f5b1fc9e808ff94edb6025f4d4867b46d3b1",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.moonlight-pajamas.png",
+      "authoringSha256": "28345e13e3a609ab3bccd882eb635fc7f99543ceefb94482f47d5d363ce64efd"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.moonlight-pajamas@2x.webp",
+      "bytes": 131084,
+      "sha256": "06c3a15e55a236342f9416943303317b8e6279b21fc9ceb87c7a1c968c8bf010",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.moonlight-pajamas.png",
+      "authoringSha256": "28345e13e3a609ab3bccd882eb635fc7f99543ceefb94482f47d5d363ce64efd"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.honey-bear.webp",
+      "bytes": 59704,
+      "sha256": "1d44b69e794db37b0f37e2b86b8c5791cc69a7dcaf0eab851361fc8eb13dad9a",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+      "authoringSha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.honey-bear@2x.webp",
+      "bytes": 148954,
+      "sha256": "cdb1b31fff07c9087a37c134e42d40d076c1f68c6b1af3adefbb622ce18e87ab",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+      "authoringSha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.cloud-bunny.webp",
+      "bytes": 51932,
+      "sha256": "1d364f9abff159666fc01a30e76f3cfb6f0cab0eeb5ab73e2dadc0ed72d191eb",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.cloud-bunny.png",
+      "authoringSha256": "e2841cf4a175ddd91ad66e262d149f9a433985eea3bb74bf081a9adc209a7840"
+    },
+    {
+      "path": "runtime/avatar.milk-cream.cloud-bunny@2x.webp",
+      "bytes": 132272,
+      "sha256": "6be0483986c3031c30a4d0b6550f9c142b0f2fd14b82f17321681d407c2c880c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.milk-cream.cloud-bunny.png",
+      "authoringSha256": "e2841cf4a175ddd91ad66e262d149f9a433985eea3bb74bf081a9adc209a7840"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.none.webp",
+      "bytes": 31718,
+      "sha256": "544c9e0a2b94018afbce07ab701286d7053480985d283d438e93ecdebb47acc4",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.none.png",
+      "authoringSha256": "62d1c9e6adccf1981de2a89c5cae02fdeab42a9e1f8128bee7151960ee119ed0"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.none@2x.webp",
+      "bytes": 70804,
+      "sha256": "d2a0643a0edf83d944f53dd8be90d31a120568c52f1512c031639283c9afe22c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.none.png",
+      "authoringSha256": "62d1c9e6adccf1981de2a89c5cae02fdeab42a9e1f8128bee7151960ee119ed0"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.moonlight-pajamas.webp",
+      "bytes": 52472,
+      "sha256": "59a6f49a01a47c4b385ca72e642d07724b370194a1336e0aeaa6b268c628259f",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.moonlight-pajamas.png",
+      "authoringSha256": "3f05b01d84804ac321cf7968f623e1652c57c38c043da3612d0df70c41b9649b"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.moonlight-pajamas@2x.webp",
+      "bytes": 127698,
+      "sha256": "dfd446c41164912971fc18ed4f5e6af8ed4a50fb653a1a7d15af159803883bd5",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.moonlight-pajamas.png",
+      "authoringSha256": "3f05b01d84804ac321cf7968f623e1652c57c38c043da3612d0df70c41b9649b"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.honey-bear.webp",
+      "bytes": 58768,
+      "sha256": "6ea6d6570cc5281872c0e595824c20b5d822771f5a09fef43b916ad0bb8acb06",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+      "authoringSha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.honey-bear@2x.webp",
+      "bytes": 147014,
+      "sha256": "2af088aab2c0763fa30bb54175168cb7543b6448b3d64fa99a79a731b9cd6ac2",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+      "authoringSha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.cloud-bunny.webp",
+      "bytes": 51980,
+      "sha256": "0f629de5b77a043a3d67a0a3ffa76e4060ec8fc1d9738a9fb754003593bc5c73",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.cloud-bunny.png",
+      "authoringSha256": "38c95bb6c47e3e4ac1dafa1ac3dbc814e3d2ad0224792888dd47a8949bf522c0"
+    },
+    {
+      "path": "runtime/avatar.black-sesame.cloud-bunny@2x.webp",
+      "bytes": 132270,
+      "sha256": "89c790f17352e412a47ea28156c72eb7fb4f9feec4b70d1aa0501055ab2d1957",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.black-sesame.cloud-bunny.png",
+      "authoringSha256": "38c95bb6c47e3e4ac1dafa1ac3dbc814e3d2ad0224792888dd47a8949bf522c0"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.none.webp",
+      "bytes": 35914,
+      "sha256": "b9ec5176987b6d45ca9601ab85510b3a9f32b52dd964adc4414b62874c490110",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.none.png",
+      "authoringSha256": "c50f625fbaa1f1ca91f01c1727b1901b839f2dfe4237af5bbac890a991a90d58"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.none@2x.webp",
+      "bytes": 79012,
+      "sha256": "856a3445380d3752769c37b68e8a6fdcb459d680363f01be8e3c4e792b2f0b98",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.none.png",
+      "authoringSha256": "c50f625fbaa1f1ca91f01c1727b1901b839f2dfe4237af5bbac890a991a90d58"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.moonlight-pajamas.webp",
+      "bytes": 54800,
+      "sha256": "d7c65bf5d749add2a4944b324bcc04ab6494ad031394fe06283ccec1210279dc",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.moonlight-pajamas.png",
+      "authoringSha256": "08cf0a5710a3bbf54847e94ced19ae5dc292cdd8066a611ea8ed7e8ad6347742"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.moonlight-pajamas@2x.webp",
+      "bytes": 131994,
+      "sha256": "dc83a7bcd00059f5e445a450c341dc6400dea90a0f418b6e1110e3108e269459",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.moonlight-pajamas.png",
+      "authoringSha256": "08cf0a5710a3bbf54847e94ced19ae5dc292cdd8066a611ea8ed7e8ad6347742"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.honey-bear.webp",
+      "bytes": 61348,
+      "sha256": "4781d9d782e0179b34e6fbc98a29cea5c2795b3a964fd8a3622a725f29b7ac7c",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+      "authoringSha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.honey-bear@2x.webp",
+      "bytes": 149672,
+      "sha256": "540705631fd6c289cb52e6dad3ff8b60cd5c8ed982df4865b804964da1d57115",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+      "authoringSha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.cloud-bunny.webp",
+      "bytes": 53022,
+      "sha256": "2550dc0ad303544a32f003121e9802ef90b0ce103062c50419832902d8e3d4e0",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.cloud-bunny.png",
+      "authoringSha256": "3b9e93898c55958aa4f9bc31b86421ac1ea2bcc94e563134cf80077b1422fd2b"
+    },
+    {
+      "path": "runtime/avatar.cookie-patches.cloud-bunny@2x.webp",
+      "bytes": 135266,
+      "sha256": "be1544f8bb7e3eaef35cb6fd7d4df287b24053856e009aafdf433e1c6b49b8de",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.cookie-patches.cloud-bunny.png",
+      "authoringSha256": "3b9e93898c55958aa4f9bc31b86421ac1ea2bcc94e563134cf80077b1422fd2b"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.none.webp",
+      "bytes": 37918,
+      "sha256": "f855ea29026f59249c27a6a395afa07a652da766c07fb046901271268e23b281",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.none.png",
+      "authoringSha256": "6da5a1f71f7d3e83a2fbc8d506bbf8cf02884f430ede00b4ab8cd2f47434b9ff"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.none@2x.webp",
+      "bytes": 82926,
+      "sha256": "4365f949935a28c1aed18689bdbb4742f0377ae4c7a6c6f5556b754ef4b0f58a",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.none.png",
+      "authoringSha256": "6da5a1f71f7d3e83a2fbc8d506bbf8cf02884f430ede00b4ab8cd2f47434b9ff"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.moonlight-pajamas.webp",
+      "bytes": 55192,
+      "sha256": "59b2463bdcfe4a8cc40ce578f524d203acb2ecbd9c4ca7e669803a226bc05ae9",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.moonlight-pajamas.png",
+      "authoringSha256": "88e89bd0a528217f816e71c4dded91a53c779536431ef4fbd127c7d0c01301fe"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.moonlight-pajamas@2x.webp",
+      "bytes": 131292,
+      "sha256": "d51e327d04689ad9d157337911d7dd73d7f4b4e9aae59f7c89654355a918770c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.moonlight-pajamas.png",
+      "authoringSha256": "88e89bd0a528217f816e71c4dded91a53c779536431ef4fbd127c7d0c01301fe"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.honey-bear.webp",
+      "bytes": 61452,
+      "sha256": "af4f5ef318ebd678aa4d6ec0b7d8ca9b94cbc36d7cbdcaa361634d249f121c62",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+      "authoringSha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.honey-bear@2x.webp",
+      "bytes": 151522,
+      "sha256": "9d0b5cf7450190275207e646e279af4842d63f8a7d0f27a175667b2dd46226ee",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+      "authoringSha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.cloud-bunny.webp",
+      "bytes": 54576,
+      "sha256": "96ad531ffe885535e8f622392a9ced8d9470bab474652c06f01e9419b428e139",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.cloud-bunny.png",
+      "authoringSha256": "2f9e21be8229f20d14c2dbd950ec0db9b3db5d9ff252a2bbb58031ce46153c0c"
+    },
+    {
+      "path": "runtime/avatar.honey-butter.cloud-bunny@2x.webp",
+      "bytes": 137028,
+      "sha256": "dd64268718f32d48d902da9cbfde8bf1cde742d63489663fcc9e6b63065c5b18",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.honey-butter.cloud-bunny.png",
+      "authoringSha256": "2f9e21be8229f20d14c2dbd950ec0db9b3db5d9ff252a2bbb58031ce46153c0c"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.none.webp",
+      "bytes": 35596,
+      "sha256": "de652ad7bd612243cb58c5e108c1824d72d12223465a9410cc8f41c509e46148",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.none.png",
+      "authoringSha256": "91113df12c12b6452d89569766a08883f44857fa18d985b15be4ad885ed0401f"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.none@2x.webp",
+      "bytes": 80162,
+      "sha256": "21d64b73883517d5f8964e016337cd761f9c74c9c144387683102a52d5cea03b",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.none.png",
+      "authoringSha256": "91113df12c12b6452d89569766a08883f44857fa18d985b15be4ad885ed0401f"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.moonlight-pajamas.webp",
+      "bytes": 54026,
+      "sha256": "a48568ac3b517835251d5f482707a262d0d88d218fc89f2e1e6ee9e6fb4d2c4e",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.moonlight-pajamas.png",
+      "authoringSha256": "59847055e664156f878bd47295b7d7baf58414660d91cff87d12403e2997b376"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.moonlight-pajamas@2x.webp",
+      "bytes": 131484,
+      "sha256": "face11a385914740a4cae695a8b9468da4eab616feb6b8fd1f7b71b3a897894f",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.moonlight-pajamas.png",
+      "authoringSha256": "59847055e664156f878bd47295b7d7baf58414660d91cff87d12403e2997b376"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.honey-bear.webp",
+      "bytes": 60054,
+      "sha256": "268db7ad01ac49a4b502a4751fd0b917802216260985e0bfa5e80c32b582dfe5",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+      "authoringSha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.honey-bear@2x.webp",
+      "bytes": 148452,
+      "sha256": "c4c181fba3323d98385dec575c9553680ae1ac81109d787b0d776562b12bbf94",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+      "authoringSha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.cloud-bunny.webp",
+      "bytes": 53026,
+      "sha256": "32666a488045d313958dd7917f86a7914943d25958e22eefb37e87300578d315",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.cloud-bunny.png",
+      "authoringSha256": "f27ceb88f039a318b36bb596fe69429b9e7f4257daf2deb04b43268dd0321601"
+    },
+    {
+      "path": "runtime/avatar.strawberry-milk.cloud-bunny@2x.webp",
+      "bytes": 133986,
+      "sha256": "f26e5cc9bb7ad5f85e548b048feb0d59c7799d58421624fff7cc186d6d036408",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.strawberry-milk.cloud-bunny.png",
+      "authoringSha256": "f27ceb88f039a318b36bb596fe69429b9e7f4257daf2deb04b43268dd0321601"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.none.webp",
+      "bytes": 37114,
+      "sha256": "f60fca2665db3379bf13d06c5add52f6554d8b505d4dee2689e3b0acf6dadd0d",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.none.png",
+      "authoringSha256": "ee6b4da2bf23408397f456b766e55b5656bc0cf0e839cae726db0994ac3a979a"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.none@2x.webp",
+      "bytes": 80654,
+      "sha256": "f5d040c45f266b59b7fad5e1aa64498ed231280549e6f4e1d68d27dfd5f75a79",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.none.png",
+      "authoringSha256": "ee6b4da2bf23408397f456b766e55b5656bc0cf0e839cae726db0994ac3a979a"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.moonlight-pajamas.webp",
+      "bytes": 54506,
+      "sha256": "cefde783a714a0f804ec4e07d30d891eb1c80063bc5dc9af0508385f5c3e309b",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.moonlight-pajamas.png",
+      "authoringSha256": "60c2b4480678d560ab45cb822304fc2fd52536120076d3f3dcb4b553d63d8f9d"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.moonlight-pajamas@2x.webp",
+      "bytes": 132334,
+      "sha256": "f52f9747386c803f6f02111f6732e6bf70ba256aa0b1dd61315e66f5bc1ff20c",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.moonlight-pajamas.png",
+      "authoringSha256": "60c2b4480678d560ab45cb822304fc2fd52536120076d3f3dcb4b553d63d8f9d"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.honey-bear.webp",
+      "bytes": 60768,
+      "sha256": "61d0b56bf5789753dea6ea2792a2c15f256019c301ed5c01f43e6e6bb8baaa93",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+      "authoringSha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.honey-bear@2x.webp",
+      "bytes": 148624,
+      "sha256": "5fb86331f552bc9fd9d58e83afd7c7063d8af500fde2c04fce081f3255fd02f4",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+      "authoringSha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.cloud-bunny.webp",
+      "bytes": 55074,
+      "sha256": "9e3cf9f4e883f72571d949a499aaa8dc33cf04d562cda059f516d5ad8a4bb7bc",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.cloud-bunny.png",
+      "authoringSha256": "89c249bba67de2c7b3ef180f9555d2cefbc97a04459031deabb71b4d8cd563ff"
+    },
+    {
+      "path": "runtime/avatar.mint-choco.cloud-bunny@2x.webp",
+      "bytes": 135364,
+      "sha256": "4287d0ca894bba6994298e91ad2b50e1e1d651c22df1248f3795eb01ae3c6635",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.mint-choco.cloud-bunny.png",
+      "authoringSha256": "89c249bba67de2c7b3ef180f9555d2cefbc97a04459031deabb71b4d8cd563ff"
+    },
+    {
+      "path": "runtime/avatar.blueberry.none.webp",
+      "bytes": 35030,
+      "sha256": "1fff5274c1ef6adecf421bd3030e6a73372db27becffa93bd777a592149945ef",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.none.png",
+      "authoringSha256": "c4f14c478b254bd291dea4c9e4f02b7ea3348413856e5a30ba7250df28e400ab"
+    },
+    {
+      "path": "runtime/avatar.blueberry.none@2x.webp",
+      "bytes": 77670,
+      "sha256": "135b4b35316583e1fe734875c6020611cf2a5ba9fb3638c7222d628836413cf3",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.none.png",
+      "authoringSha256": "c4f14c478b254bd291dea4c9e4f02b7ea3348413856e5a30ba7250df28e400ab"
+    },
+    {
+      "path": "runtime/avatar.blueberry.moonlight-pajamas.webp",
+      "bytes": 53228,
+      "sha256": "0137553e8e742d08375d2c6b3fae4b83d092e3f64f85b83d2d23abbf521f8202",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.moonlight-pajamas.png",
+      "authoringSha256": "2b11adf001f6588fedfd5808c74c114a8dfcb3e0e18c3e93b779033007ef0b06"
+    },
+    {
+      "path": "runtime/avatar.blueberry.moonlight-pajamas@2x.webp",
+      "bytes": 129610,
+      "sha256": "995dbf06894bf936fb873bfcbd858f4b92d9b4984f346971aa288ba92ab15a81",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.moonlight-pajamas.png",
+      "authoringSha256": "2b11adf001f6588fedfd5808c74c114a8dfcb3e0e18c3e93b779033007ef0b06"
+    },
+    {
+      "path": "runtime/avatar.blueberry.honey-bear.webp",
+      "bytes": 59372,
+      "sha256": "3e2a0554b5c41bd68002ff81b46255810fa3430e46c91af19b67852b96a545ea",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+      "authoringSha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43"
+    },
+    {
+      "path": "runtime/avatar.blueberry.honey-bear@2x.webp",
+      "bytes": 146850,
+      "sha256": "78dfb65db408dfeabd66d5414ec37c9f9dc1ce77235b355e36f0ef3973022389",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+      "authoringSha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43"
+    },
+    {
+      "path": "runtime/avatar.blueberry.cloud-bunny.webp",
+      "bytes": 52424,
+      "sha256": "e824b61cd7c898f23d7a0a480a5adef01c96731311f9f0a1e3cfb8fe891c9b30",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.cloud-bunny.png",
+      "authoringSha256": "117b7e1aaaf9da693fd15692d7e5a6ae82cb6ba30989e20bd9caaf39f26df775"
+    },
+    {
+      "path": "runtime/avatar.blueberry.cloud-bunny@2x.webp",
+      "bytes": 132318,
+      "sha256": "089ad3f7105366d5119f6e40f719acea9ac8d13fef0b335ec4ebff2aeb3e92db",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.blueberry.cloud-bunny.png",
+      "authoringSha256": "117b7e1aaaf9da693fd15692d7e5a6ae82cb6ba30989e20bd9caaf39f26df775"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.none.webp",
+      "bytes": 36126,
+      "sha256": "c23e7508418357c8421b4e1f671994282209dc301a547c98ba09ba8a8d51acdc",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.none.png",
+      "authoringSha256": "a39dfc7fe342906c47972dc39dafefa3bc6cddbcc77799c9e223917e633baec1"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.none@2x.webp",
+      "bytes": 80800,
+      "sha256": "15583a6492a2eb39cd4213a6560c082248841bbc26809918e6a145a188addffe",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.none.png",
+      "authoringSha256": "a39dfc7fe342906c47972dc39dafefa3bc6cddbcc77799c9e223917e633baec1"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.moonlight-pajamas.webp",
+      "bytes": 54544,
+      "sha256": "5a308a0906f4755bc81cbf892b2ee596db83886835773149cc8543dd575dac0d",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.moonlight-pajamas.png",
+      "authoringSha256": "08e31d8b78e2f6893b7333172da9e7ea0425eb3e061709ebae8887e5e7a7cc53"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.moonlight-pajamas@2x.webp",
+      "bytes": 132062,
+      "sha256": "7261485579e8bc974ac7f5fea1cf3fdefba2b59a1e723e88f32d7418801fbd70",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.moonlight-pajamas.png",
+      "authoringSha256": "08e31d8b78e2f6893b7333172da9e7ea0425eb3e061709ebae8887e5e7a7cc53"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.honey-bear.webp",
+      "bytes": 60686,
+      "sha256": "35a282ee6d5687759e01b2b8f7af1b29f160520965d65d9756f49aba0197704d",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+      "authoringSha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.honey-bear@2x.webp",
+      "bytes": 149054,
+      "sha256": "b3b09e7252060f7ef7daba920e82a047ee270b1c88f532e9cfd720e993e5865a",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+      "authoringSha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.cloud-bunny.webp",
+      "bytes": 54806,
+      "sha256": "2847d1956e6488228e571df99df8f611be3d551e53bdcdd58c8998a927fdb933",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.cloud-bunny.png",
+      "authoringSha256": "1a27a67404539c516f8367228ecc49d4528cb4fc7d82979902f6133873d1b062"
+    },
+    {
+      "path": "runtime/avatar.matcha-forest.cloud-bunny@2x.webp",
+      "bytes": 134902,
+      "sha256": "4cc06445fee3e5e834baac6e13e62d94943cb114392e21f8529fc134a9860193",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.matcha-forest.cloud-bunny.png",
+      "authoringSha256": "1a27a67404539c516f8367228ecc49d4528cb4fc7d82979902f6133873d1b062"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.none.webp",
+      "bytes": 39442,
+      "sha256": "f7db8f3ea7ae67668d831800a544cc66a5d0932136357fcd6ad600cbf28dc231",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.none.png",
+      "authoringSha256": "db78d1ef0d9f873424857c3ea716fb73c381bdd859de019e1a36f5af8f7daa76"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.none@2x.webp",
+      "bytes": 89608,
+      "sha256": "9cb598624e3f8bc3ece0314c0ed4fa74ac929712b84cd4f5dd4da8ce91b28d72",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.none.png",
+      "authoringSha256": "db78d1ef0d9f873424857c3ea716fb73c381bdd859de019e1a36f5af8f7daa76"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.moonlight-pajamas.webp",
+      "bytes": 56948,
+      "sha256": "06f8c5bb1efc0ec6b20786e17edb52b4374608423b47128dba204d6c615e68cc",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.moonlight-pajamas.png",
+      "authoringSha256": "af44e63639a3d20e5bdc2182b20d3e5f3534dac09814cf4f3fbcd9f50734c395"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.moonlight-pajamas@2x.webp",
+      "bytes": 135576,
+      "sha256": "fde58f273a75b2c75544f5403a455ee19495a15392af4abef7454052eddac768",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.moonlight-pajamas.png",
+      "authoringSha256": "af44e63639a3d20e5bdc2182b20d3e5f3534dac09814cf4f3fbcd9f50734c395"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.honey-bear.webp",
+      "bytes": 62124,
+      "sha256": "5a01cc1cab4a8284a9dd56c8f2dd0fb1cb1aef4f75801c0460c16edf517e12d0",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+      "authoringSha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.honey-bear@2x.webp",
+      "bytes": 155968,
+      "sha256": "fb5230fe0a3c565e0a43eeacb9b23560123b55ac5020451b314650dd87472fa9",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+      "authoringSha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.cloud-bunny.webp",
+      "bytes": 56150,
+      "sha256": "8c2ac714175c600416872a4ab837e1ec5abfaf52dd600806fbabbbabb62918cf",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.cloud-bunny.png",
+      "authoringSha256": "3a11e1344e780ae2c9d498d3b4d08ca9d55532d463d191c6c44f82423b94b3ff"
+    },
+    {
+      "path": "runtime/avatar.autumn-maple.cloud-bunny@2x.webp",
+      "bytes": 141082,
+      "sha256": "b22320b03c5b6193689bd548ff924546896ed138f485aa45a8875db8fb461bdd",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.autumn-maple.cloud-bunny.png",
+      "authoringSha256": "3a11e1344e780ae2c9d498d3b4d08ca9d55532d463d191c6c44f82423b94b3ff"
+    },
+    {
+      "path": "runtime/avatar.starry-night.none.webp",
+      "bytes": 36496,
+      "sha256": "d3c00a62924053bb9ff2516022eb570fda6c0d69f32464b47fd3af8002d63cd8",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "240969f38fe52383771d58da2b52418f4c755bdf5fc0d2847b6b715d3b17f991",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.none.png",
+      "authoringSha256": "f77c7b4f0fbcbb7fc46276c4bf93439262fcd9fc9ee5147d6514825233183228"
+    },
+    {
+      "path": "runtime/avatar.starry-night.none@2x.webp",
+      "bytes": 83482,
+      "sha256": "bf89140076c788b8665e2255f503f89a1344bb1d84fc24c23bccfb740d630293",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "db188ea7063dfc5a63cae8b4eab7d01508d910db5801971c72428880a066ca65",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.none.png",
+      "authoringSha256": "f77c7b4f0fbcbb7fc46276c4bf93439262fcd9fc9ee5147d6514825233183228"
+    },
+    {
+      "path": "runtime/avatar.starry-night.moonlight-pajamas.webp",
+      "bytes": 54476,
+      "sha256": "663e2cfd96cb67e77bc14d9f4b5087f8c5383e66e340debfe0da7255011bc33f",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "952f0a168fe59515446b14c515a408e53d8e5d08eedd894c1510052e709b4a34",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.moonlight-pajamas.png",
+      "authoringSha256": "4c4a6f06a83058f87603c9f261235ec0c0ecee8408d6d325d0d20d6b0de7309d"
+    },
+    {
+      "path": "runtime/avatar.starry-night.moonlight-pajamas@2x.webp",
+      "bytes": 133692,
+      "sha256": "2a994fac45cbeff733b8dc3ce1e86b06d72cf30755006c778c0167903f24081f",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "13b1bd687b0426e6f7a613fdfb4801ead03556cce2b0b79873d0a2ff151f3972",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.moonlight-pajamas.png",
+      "authoringSha256": "4c4a6f06a83058f87603c9f261235ec0c0ecee8408d6d325d0d20d6b0de7309d"
+    },
+    {
+      "path": "runtime/avatar.starry-night.honey-bear.webp",
+      "bytes": 61026,
+      "sha256": "b4ee73c39a0b3525e3762f9e1301e3e4fbba7bd41f8d1663ce7bffe26e86ad23",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7a0d14b7a3fdbbbce16ae2c14681b0e2d63f22b6f8fda4eb35904c7f4f98d40",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+      "authoringSha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1"
+    },
+    {
+      "path": "runtime/avatar.starry-night.honey-bear@2x.webp",
+      "bytes": 151658,
+      "sha256": "e75387c4ef711dcc882bef9fe98a2e86849611a91e2aac3e1d6ccca51c620fea",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "04cc6a2372e171f0619fa7b0d59f94d4e6f004e1743302120545282bade338d8",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+      "authoringSha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1"
+    },
+    {
+      "path": "runtime/avatar.starry-night.cloud-bunny.webp",
+      "bytes": 54044,
+      "sha256": "6be69802932664f8cf721f14bdf0d48355e9387206815a4def3c84b663ea7cca",
+      "width": 512,
+      "height": 512,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "2926d9d43bec46c1e45f5ce886b2c5df067cf3b9abaff5ef691cbbd8d58cbb41",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.cloud-bunny.png",
+      "authoringSha256": "c42a5c4d7b5523bdf407f34384faf3cb351cc95ac12df6e7bec61c63851858c9"
+    },
+    {
+      "path": "runtime/avatar.starry-night.cloud-bunny@2x.webp",
+      "bytes": 136322,
+      "sha256": "0e9c1b5404f8e8c66b9b3794ef53d5d0cf91cfad2fac490852ba46982094eff5",
+      "width": 1024,
+      "height": 1024,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "encoding": "webp-q95-lossless-alpha",
+      "alphaSha256": "e7b36615633239f1708d037d3f6aef38a643dba9123e5abd2cececa7ab4139a3",
+      "authoringFile": "authoring/complete-avatars/avatar.starry-night.cloud-bunny.png",
+      "authoringSha256": "c42a5c4d7b5523bdf407f34384faf3cb351cc95ac12df6e7bec61c63851858c9"
+    }
+  ],
+  "payloadBytes": 18888532,
+  "visualAcceptance": {
+    "by": "diwoni",
+    "recordedAt": "2026-10-01T07:29:06Z",
+    "reference": "Codex task 01a0f0dc-bf77-7ff2-a6d7-77e445aef1b1: owner replied 응 확정해 to the 48-avatar and home artwork confirmation.",
+    "reviewedSourceRef": "3060db5aa3dc8f946b379fe10f47d8b532379e0b",
+    "scope": "48 complete avatars, 24 catalog thumbnails and 6 room review layouts; asset readiness only, not product activation."
+  }
+}

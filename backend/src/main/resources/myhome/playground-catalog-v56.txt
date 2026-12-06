@@ -1,0 +1,335 @@
+column-grant|playground_day|closed_reason|UPDATE
+column-grant|playground_day|loss_streak|UPDATE
+column-grant|playground_day|odd_even_net|UPDATE
+column-grant|playground_day|ten_best_at|UPDATE
+column-grant|playground_day|ten_best|UPDATE
+column-grant|playground_day|ten_plays|UPDATE
+column-grant|playground_day|ten_reward|UPDATE
+column-grant|playground_earning|earned|UPDATE
+column-grant|playground_earning|updated_at|UPDATE
+column-grant|playground_league_group|member_count|UPDATE
+column-grant|playground_league_group|settled_at|UPDATE
+column-grant|playground_league_member|celebrated_at|UPDATE
+column-grant|playground_league_member|credit_status|UPDATE
+column-grant|playground_league_member|credited_at|UPDATE
+column-grant|playground_league_member|final_points|UPDATE
+column-grant|playground_league_member|final_rank|UPDATE
+column-grant|playground_league_member|new_tier|UPDATE
+column-grant|playground_league_member|outcome|UPDATE
+column-grant|playground_league_member|reward|UPDATE
+column-grant|playground_odd_even_chain|chain_amount|UPDATE
+column-grant|playground_odd_even_chain|choice_expires_at|UPDATE
+column-grant|playground_odd_even_chain|rounds|UPDATE
+column-grant|playground_odd_even_chain|status|UPDATE
+column-grant|playground_odd_even_chain|updated_at|UPDATE
+column-grant|playground_profile|ranking_visible|UPDATE
+column-grant|playground_profile|ten_best_all_time_at|UPDATE
+column-grant|playground_profile|ten_best_all_time|UPDATE
+column-grant|playground_profile|tier|UPDATE
+column-grant|playground_ten_best|achieved_at|UPDATE
+column-grant|playground_ten_best|best|UPDATE
+column-grant|playground_ten_play|boards|UPDATE
+column-grant|playground_ten_play|finish_request_id|UPDATE
+column-grant|playground_ten_play|finished_at|UPDATE
+column-grant|playground_ten_play|move_log_purged_at|UPDATE
+column-grant|playground_ten_play|move_log|UPDATE
+column-grant|playground_ten_play|reward_blocked|UPDATE
+column-grant|playground_ten_play|reward|UPDATE
+column-grant|playground_ten_play|score|UPDATE
+column-grant|playground_ten_play|status|UPDATE
+column-grant|playground_ten_play|truncated_at|UPDATE
+column-grant|playground_ticket|opened_at|UPDATE
+column-grant|playground_ticket|prize|UPDATE
+column-grant|playground_ticket|revealed_at|UPDATE
+column|playground_day|1|owner_id|uuid|true|||
+column|playground_day|2|kst_date|date|true|||
+column|playground_day|3|ten_plays|smallint|true|||0
+column|playground_day|4|ten_reward|smallint|true|||0
+column|playground_day|5|ten_best|integer|false|||
+column|playground_day|6|ten_best_at|timestamp with time zone|false|||
+column|playground_day|7|odd_even_net|integer|true|||0
+column|playground_day|8|loss_streak|smallint|true|||0
+column|playground_day|9|closed_reason|text|false|||
+column|playground_earning|1|owner_id|uuid|true|||
+column|playground_earning|2|period_key|text|true|||
+column|playground_earning|3|earned|bigint|true|||
+column|playground_earning|4|updated_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_league_group|1|id|uuid|true|||
+column|playground_league_group|2|week_start|date|true|||
+column|playground_league_group|3|tier|text|true|||
+column|playground_league_group|4|member_count|smallint|true|||0
+column|playground_league_group|5|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_league_group|6|settled_at|timestamp with time zone|false|||
+column|playground_league_member|10|reward|smallint|false|||
+column|playground_league_member|11|credit_status|text|false|||
+column|playground_league_member|12|credited_at|timestamp with time zone|false|||
+column|playground_league_member|13|celebrated_at|timestamp with time zone|false|||
+column|playground_league_member|1|owner_id|uuid|true|||
+column|playground_league_member|2|week_start|date|true|||
+column|playground_league_member|3|group_id|uuid|true|||
+column|playground_league_member|4|tier|text|true|||
+column|playground_league_member|5|joined_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_league_member|6|final_points|integer|false|||
+column|playground_league_member|7|final_rank|smallint|false|||
+column|playground_league_member|8|outcome|text|false|||
+column|playground_league_member|9|new_tier|text|false|||
+column|playground_ledger|1|owner_id|uuid|true|||
+column|playground_ledger|2|business_key|text|true|||
+column|playground_ledger|3|reason|text|true|||
+column|playground_ledger|4|delta|integer|true|||
+column|playground_ledger|5|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_odd_even_chain|10|updated_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_odd_even_chain|1|id|uuid|true|||
+column|playground_odd_even_chain|2|owner_id|uuid|true|||
+column|playground_odd_even_chain|3|kst_date|date|true|||
+column|playground_odd_even_chain|4|rounds|smallint|true|||
+column|playground_odd_even_chain|5|stake|smallint|true|||
+column|playground_odd_even_chain|6|chain_amount|integer|true|||
+column|playground_odd_even_chain|7|status|text|true|||
+column|playground_odd_even_chain|8|choice_expires_at|timestamp with time zone|false|||
+column|playground_odd_even_chain|9|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_profile|1|owner_id|uuid|true|||
+column|playground_profile|2|display_name|text|true|||
+column|playground_profile|3|ranking_visible|boolean|true|||true
+column|playground_profile|4|tier|text|true|||'SPROUT'::text
+column|playground_profile|5|ten_best_all_time|integer|true|||0
+column|playground_profile|6|ten_best_all_time_at|timestamp with time zone|false|||
+column|playground_profile|7|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_release|1|singleton|boolean|true|||true
+column|playground_release|2|rules_version|text|true|||
+column|playground_release|3|policy_started_at|timestamp with time zone|true|||
+column|playground_request|1|owner_id|uuid|true|||
+column|playground_request|2|request_id|uuid|true|||
+column|playground_request|3|operation|text|true|||
+column|playground_request|4|body_digest|text|true|||
+column|playground_request|5|terminal_status|smallint|true|||
+column|playground_request|6|terminal_body|bytea|true|||
+column|playground_request|7|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_ten_best|1|owner_id|uuid|true|||
+column|playground_ten_best|2|week_start|date|true|||
+column|playground_ten_best|3|best|integer|true|||
+column|playground_ten_best|4|achieved_at|timestamp with time zone|true|||
+column|playground_ten_play|10|status|text|true|||'STARTED'::text
+column|playground_ten_play|11|finished_at|timestamp with time zone|false|||
+column|playground_ten_play|12|finish_request_id|uuid|false|||
+column|playground_ten_play|13|score|integer|false|||
+column|playground_ten_play|14|boards|integer|false|||
+column|playground_ten_play|15|reward|smallint|false|||
+column|playground_ten_play|16|reward_blocked|text|false|||
+column|playground_ten_play|17|truncated_at|integer|false|||
+column|playground_ten_play|18|move_log|bytea|false|||
+column|playground_ten_play|19|move_log_purged_at|timestamp with time zone|false|||
+column|playground_ten_play|1|id|uuid|true|||
+column|playground_ten_play|2|owner_id|uuid|true|||
+column|playground_ten_play|3|kst_date|date|true|||
+column|playground_ten_play|4|week_start|date|true|||
+column|playground_ten_play|5|seed|bytea|true|||
+column|playground_ten_play|6|generator_version|text|true|||
+column|playground_ten_play|7|started_at|timestamp with time zone|true|||
+column|playground_ten_play|8|ends_at|timestamp with time zone|true|||
+column|playground_ten_play|9|finish_deadline|timestamp with time zone|true|||
+column|playground_ticket|1|id|uuid|true|||
+column|playground_ticket|2|owner_id|uuid|true|||
+column|playground_ticket|3|kst_date|date|true|||
+column|playground_ticket|4|source|text|true|||
+column|playground_ticket|5|prize|smallint|false|||
+column|playground_ticket|6|created_at|timestamp with time zone|true|||clock_timestamp()
+column|playground_ticket|7|opened_at|timestamp with time zone|false|||
+column|playground_ticket|8|revealed_at|timestamp with time zone|false|||
+constraint|playground_day|playground_day_closed_reason|c|false|false|true|true|CHECK (closed_reason IS NULL OR (closed_reason = ANY (ARRAY['LOSS_STREAK'::text, 'LOSS_LIMIT'::text])))
+constraint|playground_day|playground_day_kst_date_not_null|n|false|false|true|true|NOT NULL kst_date
+constraint|playground_day|playground_day_loss_streak_not_null|n|false|false|true|true|NOT NULL loss_streak
+constraint|playground_day|playground_day_loss_streak|c|false|false|true|true|CHECK (loss_streak >= 0 AND loss_streak <= 3)
+constraint|playground_day|playground_day_odd_even_net_not_null|n|false|false|true|true|NOT NULL odd_even_net
+constraint|playground_day|playground_day_odd_even_net|c|false|false|true|true|CHECK (odd_even_net >= '-60'::integer)
+constraint|playground_day|playground_day_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_day|playground_day_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_day|playground_day_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, kst_date)
+constraint|playground_day|playground_day_ten_best|c|false|false|true|true|CHECK ((ten_best IS NULL) = (ten_best_at IS NULL) AND (ten_best IS NULL OR ten_best >= 0 AND ten_best <= 100000))
+constraint|playground_day|playground_day_ten_plays_not_null|n|false|false|true|true|NOT NULL ten_plays
+constraint|playground_day|playground_day_ten_plays|c|false|false|true|true|CHECK (ten_plays >= 0 AND ten_plays <= 3)
+constraint|playground_day|playground_day_ten_reward_not_null|n|false|false|true|true|NOT NULL ten_reward
+constraint|playground_day|playground_day_ten_reward|c|false|false|true|true|CHECK (ten_reward >= 0 AND ten_reward <= 19998)
+constraint|playground_earning|playground_earning_amount|c|false|false|true|true|CHECK (earned > 0)
+constraint|playground_earning|playground_earning_earned_not_null|n|false|false|true|true|NOT NULL earned
+constraint|playground_earning|playground_earning_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_earning|playground_earning_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_earning|playground_earning_period_key_not_null|n|false|false|true|true|NOT NULL period_key
+constraint|playground_earning|playground_earning_period|c|false|false|true|true|CHECK (period_key = 'TOTAL'::text OR period_key ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'::text)
+constraint|playground_earning|playground_earning_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, period_key)
+constraint|playground_earning|playground_earning_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+constraint|playground_league_group|playground_league_group_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_league_group|playground_league_group_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|playground_league_group|playground_league_group_member_count_not_null|n|false|false|true|true|NOT NULL member_count
+constraint|playground_league_group|playground_league_group_members|c|false|false|true|true|CHECK (member_count >= 0 AND member_count <= 30)
+constraint|playground_league_group|playground_league_group_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|playground_league_group|playground_league_group_tier_not_null|n|false|false|true|true|NOT NULL tier
+constraint|playground_league_group|playground_league_group_tier|c|false|false|true|true|CHECK (tier = ANY (ARRAY['SPROUT'::text, 'LEAF'::text, 'BRANCH'::text, 'ACORN'::text, 'GOLDEN_ACORN'::text, 'OAK'::text]))
+constraint|playground_league_group|playground_league_group_week_start_not_null|n|false|false|true|true|NOT NULL week_start
+constraint|playground_league_group|playground_league_group_week|c|false|false|true|true|CHECK (EXTRACT(isodow FROM week_start) = 1::numeric)
+constraint|playground_league_member|playground_league_member_credit|c|false|false|true|true|CHECK (credit_status IS NULL AND credited_at IS NULL OR (credit_status = ANY (ARRAY['PAID'::text, 'BALANCE_LIMIT'::text, 'INACTIVE'::text])) AND credited_at IS NOT NULL AND reward > 0)
+constraint|playground_league_member|playground_league_member_group_id_fkey|f|false|false|true|true|FOREIGN KEY (group_id) REFERENCES playground_league_group(id)
+constraint|playground_league_member|playground_league_member_group_id_not_null|n|false|false|true|true|NOT NULL group_id
+constraint|playground_league_member|playground_league_member_joined_at_not_null|n|false|false|true|true|NOT NULL joined_at
+constraint|playground_league_member|playground_league_member_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_league_member|playground_league_member_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_league_member|playground_league_member_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, week_start)
+constraint|playground_league_member|playground_league_member_result|c|false|false|true|true|CHECK (final_points IS NULL AND final_rank IS NULL AND outcome IS NULL AND new_tier IS NULL AND reward IS NULL AND credit_status IS NULL AND credited_at IS NULL AND celebrated_at IS NULL OR final_points >= 0 AND final_rank >= 1 AND final_rank <= 30 AND (outcome = ANY (ARRAY['PROMOTED'::text, 'STAYED'::text, 'DEMOTED'::text])) AND new_tier IS NOT NULL AND reward >= 0 AND reward <= 130)
+constraint|playground_league_member|playground_league_member_tier_not_null|n|false|false|true|true|NOT NULL tier
+constraint|playground_league_member|playground_league_member_tier|c|false|false|true|true|CHECK ((tier = ANY (ARRAY['SPROUT'::text, 'LEAF'::text, 'BRANCH'::text, 'ACORN'::text, 'GOLDEN_ACORN'::text, 'OAK'::text])) AND (new_tier IS NULL OR (new_tier = ANY (ARRAY['SPROUT'::text, 'LEAF'::text, 'BRANCH'::text, 'ACORN'::text, 'GOLDEN_ACORN'::text, 'OAK'::text]))))
+constraint|playground_league_member|playground_league_member_week_start_not_null|n|false|false|true|true|NOT NULL week_start
+constraint|playground_league_member|playground_league_member_week|c|false|false|true|true|CHECK (EXTRACT(isodow FROM week_start) = 1::numeric)
+constraint|playground_ledger|playground_ledger_business_key_not_null|n|false|false|true|true|NOT NULL business_key
+constraint|playground_ledger|playground_ledger_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_ledger|playground_ledger_delta_not_null|n|false|false|true|true|NOT NULL delta
+constraint|playground_ledger|playground_ledger_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_ledger|playground_ledger_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_ledger|playground_ledger_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, business_key)
+constraint|playground_ledger|playground_ledger_reason_not_null|n|false|false|true|true|NOT NULL reason
+constraint|playground_ledger|playground_ledger_reason|c|false|false|true|true|CHECK (reason = 'SCRATCH_PRIZE'::text AND delta > 0 AND business_key ~ '^scratch:[0-9a-f-]{36}$'::text OR reason = 'TEN_REWARD'::text AND delta > 0 AND business_key ~ '^ten:[0-9a-f-]{36}$'::text OR reason = 'ODD_EVEN_ROUND'::text AND delta <> 0 AND business_key ~ '^oddeven:[0-9a-f-]{36}:[1-4]$'::text OR reason = 'LEAGUE_REWARD'::text AND delta > 0 AND business_key ~ '^league:[0-9]{4}-[0-9]{2}-[0-9]{2}$'::text)
+constraint|playground_odd_even_chain|playground_odd_even_chain_amount|c|false|false|true|true|CHECK (status = 'LOST'::text AND chain_amount = 0 AND choice_expires_at IS NULL OR status <> 'LOST'::text AND chain_amount = (stake * (2::double precision ^ rounds::double precision)::integer) AND choice_expires_at IS NOT NULL)
+constraint|playground_odd_even_chain|playground_odd_even_chain_chain_amount_not_null|n|false|false|true|true|NOT NULL chain_amount
+constraint|playground_odd_even_chain|playground_odd_even_chain_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_odd_even_chain|playground_odd_even_chain_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|playground_odd_even_chain|playground_odd_even_chain_kst_date_not_null|n|false|false|true|true|NOT NULL kst_date
+constraint|playground_odd_even_chain|playground_odd_even_chain_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_odd_even_chain|playground_odd_even_chain_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_odd_even_chain|playground_odd_even_chain_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|playground_odd_even_chain|playground_odd_even_chain_rounds_not_null|n|false|false|true|true|NOT NULL rounds
+constraint|playground_odd_even_chain|playground_odd_even_chain_rounds|c|false|false|true|true|CHECK (rounds >= 1 AND rounds <= 4)
+constraint|playground_odd_even_chain|playground_odd_even_chain_stake_not_null|n|false|false|true|true|NOT NULL stake
+constraint|playground_odd_even_chain|playground_odd_even_chain_stake|c|false|false|true|true|CHECK (stake = ANY (ARRAY[5, 10, 20]))
+constraint|playground_odd_even_chain|playground_odd_even_chain_status_not_null|n|false|false|true|true|NOT NULL status
+constraint|playground_odd_even_chain|playground_odd_even_chain_status|c|false|false|true|true|CHECK (status = ANY (ARRAY['OPEN'::text, 'COLLECTED'::text, 'EXPIRED'::text, 'LOST'::text]))
+constraint|playground_odd_even_chain|playground_odd_even_chain_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+constraint|playground_profile|playground_profile_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_profile|playground_profile_display_name_key|u|false|false|true|true|UNIQUE (display_name)
+constraint|playground_profile|playground_profile_display_name_not_null|n|false|false|true|true|NOT NULL display_name
+constraint|playground_profile|playground_profile_display_name|c|false|false|true|true|CHECK (char_length(display_name) >= 1 AND char_length(display_name) <= 24)
+constraint|playground_profile|playground_profile_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|playground_profile|playground_profile_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_profile|playground_profile_pkey|p|false|false|true|true|PRIMARY KEY (owner_id)
+constraint|playground_profile|playground_profile_ranking_visible_not_null|n|false|false|true|true|NOT NULL ranking_visible
+constraint|playground_profile|playground_profile_ten_best_all_time_not_null|n|false|false|true|true|NOT NULL ten_best_all_time
+constraint|playground_profile|playground_profile_ten_best|c|false|false|true|true|CHECK (ten_best_all_time >= 0 AND ten_best_all_time <= 100000 AND (ten_best_all_time_at IS NULL) = (ten_best_all_time = 0))
+constraint|playground_profile|playground_profile_tier_not_null|n|false|false|true|true|NOT NULL tier
+constraint|playground_profile|playground_profile_tier|c|false|false|true|true|CHECK (tier = ANY (ARRAY['SPROUT'::text, 'LEAF'::text, 'BRANCH'::text, 'ACORN'::text, 'GOLDEN_ACORN'::text, 'OAK'::text]))
+constraint|playground_release|playground_release_pkey|p|false|false|true|true|PRIMARY KEY (singleton)
+constraint|playground_release|playground_release_policy_started_at_not_null|n|false|false|true|true|NOT NULL policy_started_at
+constraint|playground_release|playground_release_rules_version_not_null|n|false|false|true|true|NOT NULL rules_version
+constraint|playground_release|playground_release_rules|c|false|false|true|true|CHECK (rules_version = 'playground-v2'::text)
+constraint|playground_release|playground_release_singleton_not_null|n|false|false|true|true|NOT NULL singleton
+constraint|playground_release|playground_release_singleton|c|false|false|true|true|CHECK (singleton)
+constraint|playground_release|playground_release_started|c|false|false|true|true|CHECK (isfinite(policy_started_at))
+constraint|playground_request|playground_request_body_digest_not_null|n|false|false|true|true|NOT NULL body_digest
+constraint|playground_request|playground_request_body|c|false|false|true|true|CHECK (octet_length(terminal_body) >= 2 AND octet_length(terminal_body) <= 16384)
+constraint|playground_request|playground_request_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_request|playground_request_digest|c|false|false|true|true|CHECK (body_digest ~ '^[a-f0-9]{64}$'::text)
+constraint|playground_request|playground_request_operation_not_null|n|false|false|true|true|NOT NULL operation
+constraint|playground_request|playground_request_operation|c|false|false|true|true|CHECK (operation = ANY (ARRAY['SCRATCH_OPEN'::text, 'TEN_START'::text, 'TEN_FINISH'::text, 'ODD_EVEN_ROUND'::text, 'ODD_EVEN_COLLECT'::text]))
+constraint|playground_request|playground_request_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_request|playground_request_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_request|playground_request_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, request_id)
+constraint|playground_request|playground_request_request_id_not_null|n|false|false|true|true|NOT NULL request_id
+constraint|playground_request|playground_request_status|c|false|false|true|true|CHECK (terminal_status = ANY (ARRAY[200, 404, 409]))
+constraint|playground_request|playground_request_terminal_body_not_null|n|false|false|true|true|NOT NULL terminal_body
+constraint|playground_request|playground_request_terminal_status_not_null|n|false|false|true|true|NOT NULL terminal_status
+constraint|playground_ten_best|playground_ten_best_achieved_at_not_null|n|false|false|true|true|NOT NULL achieved_at
+constraint|playground_ten_best|playground_ten_best_best_not_null|n|false|false|true|true|NOT NULL best
+constraint|playground_ten_best|playground_ten_best_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_ten_best|playground_ten_best_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_ten_best|playground_ten_best_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, week_start)
+constraint|playground_ten_best|playground_ten_best_value|c|false|false|true|true|CHECK (best >= 1 AND best <= 100000)
+constraint|playground_ten_best|playground_ten_best_week_start_not_null|n|false|false|true|true|NOT NULL week_start
+constraint|playground_ten_best|playground_ten_best_week|c|false|false|true|true|CHECK (EXTRACT(isodow FROM week_start) = 1::numeric)
+constraint|playground_ten_play|playground_ten_play_ends_at_not_null|n|false|false|true|true|NOT NULL ends_at
+constraint|playground_ten_play|playground_ten_play_finish_deadline_not_null|n|false|false|true|true|NOT NULL finish_deadline
+constraint|playground_ten_play|playground_ten_play_generator_version_not_null|n|false|false|true|true|NOT NULL generator_version
+constraint|playground_ten_play|playground_ten_play_generator|c|false|false|true|true|CHECK (generator_version = 'acorn-ten-gen-v1'::text)
+constraint|playground_ten_play|playground_ten_play_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|playground_ten_play|playground_ten_play_kst_date_not_null|n|false|false|true|true|NOT NULL kst_date
+constraint|playground_ten_play|playground_ten_play_move_log|c|false|false|true|true|CHECK ((move_log IS NULL OR octet_length(move_log) <= 32768) AND (move_log_purged_at IS NULL OR move_log IS NULL))
+constraint|playground_ten_play|playground_ten_play_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_ten_play|playground_ten_play_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_ten_play|playground_ten_play_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|playground_ten_play|playground_ten_play_result|c|false|false|true|true|CHECK (status = 'STARTED'::text AND finished_at IS NULL AND finish_request_id IS NULL AND score IS NULL AND boards IS NULL AND reward IS NULL AND reward_blocked IS NULL AND truncated_at IS NULL OR status = 'EXPIRED'::text AND finished_at IS NOT NULL AND finish_request_id IS NULL AND score IS NOT NULL AND boards IS NOT NULL AND reward IS NOT NULL AND score = 0 AND boards = 0 AND reward = 0 AND reward_blocked IS NULL AND truncated_at IS NULL OR status = 'FINISHED'::text AND finished_at IS NOT NULL AND finish_request_id IS NOT NULL AND score IS NOT NULL AND boards IS NOT NULL AND reward IS NOT NULL AND score >= 0 AND score <= 100000 AND boards >= 0 AND boards <= 1000 AND (reward_blocked IS NULL AND reward = (score / 15) OR reward_blocked IS NOT NULL AND reward_blocked = 'BALANCE_LIMIT'::text AND reward = 0 AND score >= 15) AND (truncated_at IS NULL OR truncated_at >= 0 AND truncated_at <= 800))
+constraint|playground_ten_play|playground_ten_play_seed_not_null|n|false|false|true|true|NOT NULL seed
+constraint|playground_ten_play|playground_ten_play_seed|c|false|false|true|true|CHECK (octet_length(seed) = 16)
+constraint|playground_ten_play|playground_ten_play_started_at_not_null|n|false|false|true|true|NOT NULL started_at
+constraint|playground_ten_play|playground_ten_play_status_not_null|n|false|false|true|true|NOT NULL status
+constraint|playground_ten_play|playground_ten_play_status|c|false|false|true|true|CHECK (status = ANY (ARRAY['STARTED'::text, 'FINISHED'::text, 'EXPIRED'::text]))
+constraint|playground_ten_play|playground_ten_play_week_start_not_null|n|false|false|true|true|NOT NULL week_start
+constraint|playground_ten_play|playground_ten_play_week|c|false|false|true|true|CHECK (EXTRACT(isodow FROM week_start) = 1::numeric AND week_start <= kst_date AND kst_date < (week_start + 7))
+constraint|playground_ten_play|playground_ten_play_window|c|false|false|true|true|CHECK (ends_at = (started_at + '00:02:00'::interval) AND finish_deadline = (ends_at + '00:10:00'::interval))
+constraint|playground_ticket|playground_ticket_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|playground_ticket|playground_ticket_daily_source|u|false|false|true|true|UNIQUE (owner_id, kst_date, source)
+constraint|playground_ticket|playground_ticket_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|playground_ticket|playground_ticket_kst_date_not_null|n|false|false|true|true|NOT NULL kst_date
+constraint|playground_ticket|playground_ticket_opened|c|false|false|true|true|CHECK ((prize IS NULL) = (opened_at IS NULL))
+constraint|playground_ticket|playground_ticket_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES playground_profile(owner_id) ON DELETE CASCADE
+constraint|playground_ticket|playground_ticket_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|playground_ticket|playground_ticket_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|playground_ticket|playground_ticket_prize|c|false|false|true|true|CHECK (prize IS NULL OR (prize = ANY (ARRAY[0, 5, 10, 30, 100])))
+constraint|playground_ticket|playground_ticket_revealed|c|false|false|true|true|CHECK (revealed_at IS NULL OR opened_at IS NOT NULL)
+constraint|playground_ticket|playground_ticket_source_not_null|n|false|false|true|true|NOT NULL source
+constraint|playground_ticket|playground_ticket_source|c|false|false|true|true|CHECK (source = ANY (ARRAY['DAILY'::text, 'SAVE'::text, 'VISIT'::text]))
+grant|playground_day|INSERT
+grant|playground_day|SELECT
+grant|playground_earning|INSERT
+grant|playground_earning|SELECT
+grant|playground_league_group|INSERT
+grant|playground_league_group|SELECT
+grant|playground_league_member|INSERT
+grant|playground_league_member|SELECT
+grant|playground_ledger|INSERT
+grant|playground_ledger|SELECT
+grant|playground_odd_even_chain|INSERT
+grant|playground_odd_even_chain|SELECT
+grant|playground_profile|INSERT
+grant|playground_profile|SELECT
+grant|playground_release|SELECT
+grant|playground_request|INSERT
+grant|playground_request|SELECT
+grant|playground_ten_best|INSERT
+grant|playground_ten_best|SELECT
+grant|playground_ten_play|INSERT
+grant|playground_ten_play|SELECT
+grant|playground_ticket|INSERT
+grant|playground_ticket|SELECT
+index|playground_day|playground_day_pkey|true|true|CREATE UNIQUE INDEX playground_day_pkey ON pinpop.playground_day USING btree (owner_id, kst_date)
+index|playground_earning|playground_earning_board_idx|true|true|CREATE INDEX playground_earning_board_idx ON pinpop.playground_earning USING btree (period_key, earned DESC, updated_at)
+index|playground_earning|playground_earning_pkey|true|true|CREATE UNIQUE INDEX playground_earning_pkey ON pinpop.playground_earning USING btree (owner_id, period_key)
+index|playground_league_group|playground_league_group_open_idx|true|true|CREATE INDEX playground_league_group_open_idx ON pinpop.playground_league_group USING btree (week_start, tier) WHERE (settled_at IS NULL)
+index|playground_league_group|playground_league_group_pkey|true|true|CREATE UNIQUE INDEX playground_league_group_pkey ON pinpop.playground_league_group USING btree (id)
+index|playground_league_member|playground_league_member_group_idx|true|true|CREATE INDEX playground_league_member_group_idx ON pinpop.playground_league_member USING btree (group_id)
+index|playground_league_member|playground_league_member_pkey|true|true|CREATE UNIQUE INDEX playground_league_member_pkey ON pinpop.playground_league_member USING btree (owner_id, week_start)
+index|playground_league_member|playground_league_member_uncredited_idx|true|true|CREATE INDEX playground_league_member_uncredited_idx ON pinpop.playground_league_member USING btree (group_id) WHERE ((credited_at IS NULL) AND (reward > 0))
+index|playground_ledger|playground_ledger_pkey|true|true|CREATE UNIQUE INDEX playground_ledger_pkey ON pinpop.playground_ledger USING btree (owner_id, business_key)
+index|playground_odd_even_chain|playground_odd_even_chain_open_idx|true|true|CREATE UNIQUE INDEX playground_odd_even_chain_open_idx ON pinpop.playground_odd_even_chain USING btree (owner_id) WHERE (status = 'OPEN'::text)
+index|playground_odd_even_chain|playground_odd_even_chain_pkey|true|true|CREATE UNIQUE INDEX playground_odd_even_chain_pkey ON pinpop.playground_odd_even_chain USING btree (id)
+index|playground_profile|playground_profile_display_name_key|true|true|CREATE UNIQUE INDEX playground_profile_display_name_key ON pinpop.playground_profile USING btree (display_name)
+index|playground_profile|playground_profile_pkey|true|true|CREATE UNIQUE INDEX playground_profile_pkey ON pinpop.playground_profile USING btree (owner_id)
+index|playground_profile|playground_profile_ten_best_idx|true|true|CREATE INDEX playground_profile_ten_best_idx ON pinpop.playground_profile USING btree (ten_best_all_time DESC, ten_best_all_time_at)
+index|playground_release|playground_release_pkey|true|true|CREATE UNIQUE INDEX playground_release_pkey ON pinpop.playground_release USING btree (singleton)
+index|playground_request|playground_request_pkey|true|true|CREATE UNIQUE INDEX playground_request_pkey ON pinpop.playground_request USING btree (owner_id, request_id)
+index|playground_ten_best|playground_ten_best_board_idx|true|true|CREATE INDEX playground_ten_best_board_idx ON pinpop.playground_ten_best USING btree (week_start, best DESC, achieved_at)
+index|playground_ten_best|playground_ten_best_pkey|true|true|CREATE UNIQUE INDEX playground_ten_best_pkey ON pinpop.playground_ten_best USING btree (owner_id, week_start)
+index|playground_ten_play|playground_ten_play_active_idx|true|true|CREATE UNIQUE INDEX playground_ten_play_active_idx ON pinpop.playground_ten_play USING btree (owner_id) WHERE (status = 'STARTED'::text)
+index|playground_ten_play|playground_ten_play_deadline_idx|true|true|CREATE INDEX playground_ten_play_deadline_idx ON pinpop.playground_ten_play USING btree (finish_deadline) WHERE (status = 'STARTED'::text)
+index|playground_ten_play|playground_ten_play_move_log_idx|true|true|CREATE INDEX playground_ten_play_move_log_idx ON pinpop.playground_ten_play USING btree (started_at) WHERE (move_log IS NOT NULL)
+index|playground_ten_play|playground_ten_play_owner_day_idx|true|true|CREATE INDEX playground_ten_play_owner_day_idx ON pinpop.playground_ten_play USING btree (owner_id, kst_date)
+index|playground_ten_play|playground_ten_play_pkey|true|true|CREATE UNIQUE INDEX playground_ten_play_pkey ON pinpop.playground_ten_play USING btree (id)
+index|playground_ticket|playground_ticket_daily_source|true|true|CREATE UNIQUE INDEX playground_ticket_daily_source ON pinpop.playground_ticket USING btree (owner_id, kst_date, source)
+index|playground_ticket|playground_ticket_pkey|true|true|CREATE UNIQUE INDEX playground_ticket_pkey ON pinpop.playground_ticket USING btree (id)
+table|playground_day|r|false|false
+table|playground_earning|r|false|false
+table|playground_league_group|r|false|false
+table|playground_league_member|r|false|false
+table|playground_ledger|r|false|false
+table|playground_odd_even_chain|r|false|false
+table|playground_profile|r|false|false
+table|playground_release|r|false|false
+table|playground_request|r|false|false
+table|playground_ten_best|r|false|false
+table|playground_ten_play|r|false|false
+table|playground_ticket|r|false|false

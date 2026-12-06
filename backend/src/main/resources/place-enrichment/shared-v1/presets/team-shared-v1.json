@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "shared-enrichment-policy.v1",
+  "localQueryInput": {
+    "use": "ENABLED",
+    "useUntil": null,
+    "retentionLimit": {
+      "mode": "NONE"
+    }
+  },
+  "sources": {
+    "NAVER_PUBLIC_HTML": {
+      "information": {
+        "use": "ENABLED",
+        "collect": true,
+        "useUntil": null,
+        "retentionLimit": {
+          "mode": "NONE"
+        }
+      },
+      "images": {
+        "use": "ENABLED",
+        "collect": true,
+        "useUntil": null,
+        "retentionLimit": {
+          "mode": "NONE"
+        }
+      }
+    },
+    "TAVILY_WEB": {
+      "information": {
+        "use": "ENABLED",
+        "collect": true,
+        "useUntil": null,
+        "retentionLimit": {
+          "mode": "NONE"
+        }
+      },
+      "images": {
+        "use": "ENABLED",
+        "collect": true,
+        "useUntil": null,
+        "retentionLimit": {
+          "mode": "NONE"
+        }
+      }
+    }
+  }
+}

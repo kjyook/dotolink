@@ -1,0 +1,5 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": { "modules": ["PinPopNaverMapModule"] },
+  "android": { "modules": ["expo.modules.pinpopnavermap.PinPopNaverMapModule"] }
+}

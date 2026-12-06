@@ -1,0 +1,11 @@
+{
+  "platforms": ["apple", "android"],
+  "android": {
+    "modules": ["expo.modules.pinpopkakaologin.PinPopKakaoLoginModule"]
+  },
+  "apple": {
+    "modules": ["PinPopKakaoLoginModule"],
+    "appDelegateSubscribers": ["PinPopKakaoLoginAppDelegateSubscriber"],
+    "reactDelegateHandlers": ["PinPopKakaoLoginReactDelegateHandler"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "sentences": {
+      "description": "Array of sentences with text and itemRefs using supplied UUIDs"
+    }
+  },
+  "additionalProperties": true
+}

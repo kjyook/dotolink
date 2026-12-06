@@ -1,0 +1,434 @@
+[
+  {
+    "bodyId": "body.acorn",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.acorn.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "23ea5e22af9b7b52d0d140bac929775abe0e9eeeed6f498f5d1bb9bc009b0737",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.chestnut",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.chestnut.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "39593b5f1cca32d09bd35e23e78c25c1f0b2d19d6f02afff69ea7359d0d9118c",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.milk-cream",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.milk-cream.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "3d8643e04d90bf05f3af358375ff75f4cee4b8c7164241ce8f40f4ac62b047ca",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.black-sesame",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.black-sesame.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "62d1c9e6adccf1981de2a89c5cae02fdeab42a9e1f8128bee7151960ee119ed0",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.cookie-patches",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.cookie-patches.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "c50f625fbaa1f1ca91f01c1727b1901b839f2dfe4237af5bbac890a991a90d58",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.honey-butter",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.honey-butter.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "6da5a1f71f7d3e83a2fbc8d506bbf8cf02884f430ede00b4ab8cd2f47434b9ff",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.strawberry-milk",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.strawberry-milk.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "91113df12c12b6452d89569766a08883f44857fa18d985b15be4ad885ed0401f",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.mint-choco",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.mint-choco.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "ee6b4da2bf23408397f456b766e55b5656bc0cf0e839cae726db0994ac3a979a",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.blueberry",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.blueberry.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "c4f14c478b254bd291dea4c9e4f02b7ea3348413856e5a30ba7250df28e400ab",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.matcha-forest",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.matcha-forest.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "a39dfc7fe342906c47972dc39dafefa3bc6cddbcc77799c9e223917e633baec1",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.autumn-maple",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.autumn-maple.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "db78d1ef0d9f873424857c3ea716fb73c381bdd859de019e1a36f5af8f7daa76",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.starry-night",
+    "outfitId": null,
+    "file": "authoring/complete-avatars/avatar.starry-night.none.png",
+    "master": "authoring/complete-masters/none.png",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "sha256": "f77c7b4f0fbcbb7fc46276c4bf93439262fcd9fc9ee5147d6514825233183228",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.acorn",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.acorn.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "717802bb77e15232560de887b41005fa98d6bdbba45ab3ae4cd4a2e573936ebb",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.chestnut",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.chestnut.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "22a96b92ce6b0f24b07867e04469c1e15404476b8a9c822aad528d956697ded8",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.milk-cream",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.milk-cream.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "28345e13e3a609ab3bccd882eb635fc7f99543ceefb94482f47d5d363ce64efd",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.black-sesame",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.black-sesame.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "3f05b01d84804ac321cf7968f623e1652c57c38c043da3612d0df70c41b9649b",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.cookie-patches",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.cookie-patches.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "08cf0a5710a3bbf54847e94ced19ae5dc292cdd8066a611ea8ed7e8ad6347742",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.honey-butter",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.honey-butter.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "88e89bd0a528217f816e71c4dded91a53c779536431ef4fbd127c7d0c01301fe",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.strawberry-milk",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.strawberry-milk.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "59847055e664156f878bd47295b7d7baf58414660d91cff87d12403e2997b376",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.mint-choco",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.mint-choco.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "60c2b4480678d560ab45cb822304fc2fd52536120076d3f3dcb4b553d63d8f9d",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.blueberry",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.blueberry.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "2b11adf001f6588fedfd5808c74c114a8dfcb3e0e18c3e93b779033007ef0b06",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.matcha-forest",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.matcha-forest.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "08e31d8b78e2f6893b7333172da9e7ea0425eb3e061709ebae8887e5e7a7cc53",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.autumn-maple",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.autumn-maple.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "af44e63639a3d20e5bdc2182b20d3e5f3534dac09814cf4f3fbcd9f50734c395",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.starry-night",
+    "outfitId": "outfit.moonlight-pajamas",
+    "file": "authoring/complete-avatars/avatar.starry-night.moonlight-pajamas.png",
+    "master": "authoring/complete-masters/moonlight-pajamas.png",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "sha256": "4c4a6f06a83058f87603c9f261235ec0c0ecee8408d6d325d0d20d6b0de7309d",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.acorn",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.acorn.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.chestnut",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.milk-cream",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.black-sesame",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.cookie-patches",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.honey-butter",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.strawberry-milk",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.mint-choco",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.blueberry",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.matcha-forest",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.autumn-maple",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.starry-night",
+    "outfitId": "outfit.honey-bear",
+    "file": "authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+    "master": "authoring/complete-masters/honey-bear.png",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "sha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.acorn",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.acorn.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "cecdfa2ee548641e8030d983490c547b4e95958285563e69d3326bee48e5b3ee",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.chestnut",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.chestnut.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "29d41160ca52185d7a09bb344c098fa924f0c36d1c0237cdd9e56f43dcc8680b",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.milk-cream",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.milk-cream.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "e2841cf4a175ddd91ad66e262d149f9a433985eea3bb74bf081a9adc209a7840",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.black-sesame",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.black-sesame.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "38c95bb6c47e3e4ac1dafa1ac3dbc814e3d2ad0224792888dd47a8949bf522c0",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.cookie-patches",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.cookie-patches.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "3b9e93898c55958aa4f9bc31b86421ac1ea2bcc94e563134cf80077b1422fd2b",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.honey-butter",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.honey-butter.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "2f9e21be8229f20d14c2dbd950ec0db9b3db5d9ff252a2bbb58031ce46153c0c",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.strawberry-milk",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.strawberry-milk.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "f27ceb88f039a318b36bb596fe69429b9e7f4257daf2deb04b43268dd0321601",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.mint-choco",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.mint-choco.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "89c249bba67de2c7b3ef180f9555d2cefbc97a04459031deabb71b4d8cd563ff",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.blueberry",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.blueberry.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "117b7e1aaaf9da693fd15692d7e5a6ae82cb6ba30989e20bd9caaf39f26df775",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.matcha-forest",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.matcha-forest.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "1a27a67404539c516f8367228ecc49d4528cb4fc7d82979902f6133873d1b062",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.autumn-maple",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.autumn-maple.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "3a11e1344e780ae2c9d498d3b4d08ca9d55532d463d191c6c44f82423b94b3ff",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  },
+  {
+    "bodyId": "body.starry-night",
+    "outfitId": "outfit.cloud-bunny",
+    "file": "authoring/complete-avatars/avatar.starry-night.cloud-bunny.png",
+    "master": "authoring/complete-masters/cloud-bunny.png",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "sha256": "c42a5c4d7b5523bdf407f34384faf3cb351cc95ac12df6e7bec61c63851858c9",
+    "method": "Complete Figma portrait; authoring-only RGB palette/pattern treatment. Original alpha and coherent contour preserved; no body/outfit assembly."
+  }
+]

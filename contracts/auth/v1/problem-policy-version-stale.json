@@ -1,0 +1,1 @@
+{"type":"https://pinpop.example/problems/auth","title":"Authentication request failed","status":409,"code":"AUTH_POLICY_VERSION_STALE","retryable":true}

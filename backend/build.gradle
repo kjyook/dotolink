@@ -1,0 +1,107 @@
+import java.nio.charset.StandardCharsets
+
+plugins {
+	id 'java'
+	id 'org.springframework.boot' version '4.0.7'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.pinpop'
+version = '0.0.1-SNAPSHOT'
+description = 'PinPop backend'
+
+// The isolated image codec also has a main method; the application entrypoint stays explicit.
+springBoot { mainClass = 'com.pinpop.PinpopBackendApplication' }
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+repositories {
+	mavenCentral()
+}
+
+configurations { placeImageCodecRuntime }
+
+dependencies {
+    placeImageCodecRuntime 'com.github.usefulness:webp-imageio:0.11.0'
+    placeImageCodecRuntime 'org.apache.httpcomponents.client5:httpclient5:5.6.5'
+    implementation 'org.apache.httpcomponents.client5:httpclient5:5.6.5'
+    implementation 'software.amazon.awssdk:s3:2.55.15'
+    implementation 'software.amazon.awssdk:sqs:2.55.15'
+    implementation 'software.amazon.awssdk:dynamodb:2.55.15'
+    implementation 'software.amazon.awssdk:secretsmanager:2.55.15'
+    implementation 'software.amazon.awssdk:sns:2.55.15'
+	implementation 'org.springframework.boot:spring-boot-starter-actuator'
+	implementation 'io.micrometer:micrometer-registry-prometheus'
+	// One manually composed SDK: no agent, generic logger or automatic HTTP/SQL tracing.
+	implementation 'io.opentelemetry:opentelemetry-sdk'
+	implementation 'io.opentelemetry:opentelemetry-exporter-otlp'
+	implementation 'org.springframework.boot:spring-boot-starter-amqp'
+	implementation 'org.springframework.boot:spring-boot-starter-jackson'
+	// JDBC and its transitive HikariCP pool only. The auth runtime that uses them is capability-off
+	// in this snapshot, and the root application permanently excludes DataSourceAutoConfiguration so
+	// that having the driver on the classpath cannot create a DataSource or open a connection.
+	implementation 'org.springframework.boot:spring-boot-starter-jdbc'
+	implementation 'org.springframework.boot:spring-boot-starter-security'
+	implementation 'org.springframework.boot:spring-boot-starter-validation'
+	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+	// The YAML dataformat is only needed to read schemas written as YAML, which this codebase
+	// never does. Left on the classpath it makes Spring register an application/yaml converter
+	// for every endpoint, widening the public wire contract as a side effect of this dependency.
+	implementation('com.networknt:json-schema-validator:3.0.6') {
+		exclude group: 'tools.jackson.dataformat', module: 'jackson-dataformat-yaml'
+	}
+
+	runtimeOnly 'org.postgresql:postgresql'
+
+	annotationProcessor 'org.springframework.boot:spring-boot-configuration-processor'
+
+	testImplementation 'org.springframework.boot:spring-boot-starter-actuator-test'
+	testImplementation 'org.springframework.boot:spring-boot-starter-validation-test'
+	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+	testImplementation 'org.springframework.security:spring-security-test'
+	testImplementation 'com.tngtech.archunit:archunit:1.4.2'
+	testImplementation 'org.testcontainers:testcontainers-postgresql'
+	testImplementation 'org.testcontainers:testcontainers-rabbitmq'
+
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+	systemProperty 'pinpop.shared.local.runtime-classpath', sourceSets.main.runtimeClasspath.asPath
+	useJUnitPlatform()
+	maxParallelForks = 1
+	maxHeapSize = '1g'
+	forkEvery = 64
+}
+
+// The killable child receives transient input via stdin only; no Spring runtime or credentials.
+def placeImageCodecJar = tasks.register('placeImageCodecJar', Jar) {
+    dependsOn tasks.named('compileJava')
+    archiveFileName = 'place-image-codec.jar'
+    destinationDirectory = layout.buildDirectory.dir('place-image-codec')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    manifest { attributes 'Main-Class': 'com.pinpop.placeimage.infrastructure.codec.ImageCodecProcess' }
+    from(tasks.named('compileJava').map { it.destinationDirectory }) {
+        include 'com/pinpop/placeimage/infrastructure/codec/ImageCodecProcess*.class'
+        include 'com/pinpop/placeimage/infrastructure/codec/PublicImageTarget*.class'
+        include 'com/pinpop/placeimage/infrastructure/codec/SafeImageFetch*.class'
+        include 'com/pinpop/placeimage/infrastructure/codec/ScopedImageProtocol*.class'
+        include 'com/pinpop/placeimage/application/port/out/ScopedImageFetch*.class'
+        include 'com/pinpop/placeimage/domain/ImageLimits.class'
+        include 'com/pinpop/placeimage/application/port/out/ImageFailure*.class'
+    }
+    from({ configurations.placeImageCodecRuntime.collect { zipTree(it) } }) {
+        exclude 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA', 'module-info.class'
+    }
+}
+tasks.named('processResources') {
+    from(placeImageCodecJar) { into 'placeimage/codec' }
+}
+
+// Approved W2 only: local credential-free image/OCR resource fixture, not an external pilot.

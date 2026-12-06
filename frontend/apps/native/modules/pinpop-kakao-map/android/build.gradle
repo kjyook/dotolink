@@ -1,0 +1,20 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+group = 'expo.modules.pinpopkakaomap'
+version = '1.0.0'
+
+android {
+  namespace 'expo.modules.pinpopkakaomap'
+  defaultConfig { versionCode 1; versionName '1.0.0' }
+}
+repositories { maven { url 'https://devrepo.kakao.com/nexus/repository/kakaomap-releases/' } }
+dependencies { implementation 'com.kakao.maps.open:android:2.15.2' }
+
+dependencies {
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.json:json:20180813'
+}
+android.testOptions.unitTests.all {
+  systemProperty 'pinpop.map.fixtures', file('../tests/commands.json').absolutePath
+}

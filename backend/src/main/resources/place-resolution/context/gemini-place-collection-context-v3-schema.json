@@ -1,0 +1,346 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "collectionContext",
+    "sourcePresentation",
+    "sharedPlaceClaims",
+    "places",
+    "nonCandidateMentions"
+  ],
+  "properties": {
+    "collectionContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "collectionRegionText",
+        "declaredPlaceCount"
+      ],
+      "properties": {
+        "collectionRegionText": {
+          "$ref": "#/$defs/nullableStringField"
+        },
+        "declaredPlaceCount": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "evidenceQuote"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "evidenceQuote": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sourcePresentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "title",
+        "tags"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "AVAILABLE",
+            "NOT_STATED"
+          ]
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "evidenceQuotes"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidenceQuotes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "text",
+              "evidenceQuote"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "CATEGORY",
+                  "REGION",
+                  "THEME",
+                  "USE_CASE"
+                ]
+              },
+              "text": {
+                "type": "string"
+              },
+              "evidenceQuote": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sharedPlaceClaims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "attributeType",
+          "text",
+          "evidenceQuote"
+        ],
+        "properties": {
+          "attributeType": {
+            "enum": [
+              "MENU_ITEM_QUALITY",
+              "USE_CASE",
+              "ATMOSPHERE",
+              "AMENITY"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "evidenceQuote": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "placeName",
+          "branchHint",
+          "regionHint",
+          "addressHint",
+          "contextHint",
+          "attribution",
+          "summary",
+          "keywords",
+          "mentionedItems",
+          "businessHours",
+          "entryEvidenceQuote"
+        ],
+        "properties": {
+          "placeName": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "branchHint": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "regionHint": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "addressHint": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "contextHint": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "attribution": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "ambiguousEvidenceQuotes"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "AVAILABLE",
+                  "NOT_STATED_FOR_PLACE",
+                  "AMBIGUOUS_ATTRIBUTION"
+                ]
+              },
+              "ambiguousEvidenceQuotes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "value",
+              "evidenceQuotes"
+            ],
+            "properties": {
+              "value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidenceQuotes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textEvidenceItem"
+            }
+          },
+          "mentionedItems": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "text",
+                "evidenceQuote"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "MENU_ITEM",
+                    "PRODUCT",
+                    "SERVICE",
+                    "AMENITY",
+                    "OTHER"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "evidenceQuote": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "businessHours": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textEvidenceItem"
+            }
+          },
+          "entryEvidenceQuote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "nonCandidateMentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "placeName",
+          "roleEvidenceQuote",
+          "scopeEvidenceQuote",
+          "relatedPlaceName"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "FORMER_NAME",
+              "INCIDENTAL_FUTURE_PLACE"
+            ]
+          },
+          "placeName": {
+            "$ref": "#/$defs/nullableStringField"
+          },
+          "roleEvidenceQuote": {
+            "type": "string"
+          },
+          "scopeEvidenceQuote": {
+            "type": "string"
+          },
+          "relatedPlaceName": {
+            "$ref": "#/$defs/nullableStringField"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "nullableStringField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidenceQuote"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidenceQuote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "textEvidenceItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "evidenceQuote"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "evidenceQuote": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "region": "busan-seomyeon-jeonpo",
+  "bounds": [
+    129.046,
+    35.146,
+    129.075,
+    35.168
+  ],
+  "status": "Provisional candidate; owner acceptance/CDN publication/signed preview pending",
+  "source": {
+    "file": "source/complete-geometry.json",
+    "sha256": "7b88ffcbfe7748eed65a636b00c77a0a20f82d359b34e3bdb6016886de741a8b",
+    "license": "OpenStreetMap ODbL; Overture buildings ODbL; Qian Shi et al. East Asian Buildings CC BY 4.0",
+    "acquisitionReceipts": [
+      {
+        "file": "source/acquisition.json",
+        "sha256": "076e1527e9fe168e55d34fce0c8cdce7bc535cfbceec32432cc3448e8c9737a5"
+      },
+      {
+        "file": "source/supplemental-acquisition.json",
+        "sha256": "9b7eb87238bd5cadb7467c4f6cbf1071b823c4dc4209d25e97cbb1fa012e8715"
+      },
+      {
+        "file": "source/building-supplement.json",
+        "sha256": "c07faf5b9cbc6824d6a53f9c99cf591d5af22c2f0a59f73458f00e08172b446f"
+      }
+    ]
+  },
+  "acquiredAt": "2026-10-03T11:09:22.596887Z",
+  "rawSnapshot": {
+    "sha256": "748d511c70c49b0a10b9069fecfc13633a60f4a2f03e1db34aba9796faed3222",
+    "encodedBytes": 6565097
+  },
+  "buildingSupplement": {
+    "release": "2026-09-23.1",
+    "acquiredAt": "2026-10-03T11:40:26.526757Z",
+    "sha256": "7459626f27543e725a3ec1ad0807fb30a873293f0824e842cf3eea0bd389f4b0",
+    "encodedBytes": 2864883,
+    "addedBuildings": 3437,
+    "omissions": {
+      "already-OSM": 1454,
+      "invalid-or-outside": 2,
+      "overlaps-authoritative-OSM": 3
+    },
+    "precision": "Public modeled footprints, not a current survey"
+  },
+  "archive": {
+    "sha256": "1a4b3979a6a643dcb1dd2937f15df604ec067b9ad15af6602f3064263db2685c",
+    "encodedBytes": 834873211,
+    "files": 715,
+    "inputLedgerSha256": "d0b68215475731ee6d79fd518258c65f0d71079700d0071534b3d4839fff5067",
+    "verification": "all archive members read and bytes/SHA compared to actual authoring inputs"
+  },
+  "archiveFileName": "busan-seomyeon-jeonpo-a89f511840d59b46-source.tar.gz",
+  "master": {
+    "inputSha256": "231258c47101f486eb1da7a8b00c78e6e39c957d7f0a99fd7109e77427973c31",
+    "completedPaintingReceiptSha256": "548c91fbf85f0c09affbefa9dac4b992085f0d842625434a14ab340b9d1ff2ef",
+    "sha256": "a89f511840d59b46dead3e0b90f97662b9de9fc717d2d8537574e896cd987ef5",
+    "size": [
+      8942,
+      8297
+    ],
+    "mercatorBounds": [
+      14365335.00890878,
+      4183739.7040256495,
+      14368563.274141785,
+      4186735.174790312
+    ],
+    "paintedOriginals": 64,
+    "originalSizes": [
+      [
+        1295,
+        1214
+      ],
+      [
+        1295,
+        1215
+      ]
+    ],
+    "originalPitchGroundMetersRange": [
+      [
+        0.29516948454142766,
+        0.2950234971823961
+      ],
+      [
+        0.2951694845426036,
+        0.2952665148904382
+      ]
+    ],
+    "wholeObjectRepairs": 36,
+    "contextRepairs": 2,
+    "method": "Built-in imagegen originals and complete-object edits; one complete world-grid painting; lossless integer crops with neighbor context; no runtime vector roofs/trees; no invented resampling detail",
+    "legacyContextGap": "Early wide supporting-reference exact prompt was not retained; its actual image is archived and it is not the final master base. Selected final originals/prompts/guides and repair inputs are retained."
+  },
+  "export": {
+    "revision": "644f763a705d6a752d0ebd34edb04a2f1c5194ccdcd87ae8e197f8adca8f7cac",
+    "inventorySha256": "a3dbc987bd0f00e3418d5cb546e84a89b67d2f3fa47cfd84b438cea1748d8f95",
+    "releaseSha256": "719d4f1a5cdf317f6a18ff56c3d8fe237c4dc49038207c085860786b7119f094",
+    "tilejsonSha256": "0ee6d7c4f3e97c69e1c36a2aeece0c6c132118e2054c641008b2e5a20aeac894",
+    "objects": 2374,
+    "tileObjects": 2373,
+    "encodedBytes": 311269003,
+    "perZoomEncodedBytes": {
+      "19": 177284631,
+      "18": 83216601,
+      "17": 33465687,
+      "16": 11800706,
+      "15": 4150234,
+      "14": 1350644
+    },
+    "mimeCounts": {
+      "image/png": 318,
+      "image/jpeg": 2055,
+      "application/json": 1
+    },
+    "provenance": {
+      "method": "painted-image-composition-world-grid",
+      "profile": {
+        "id": "busan-seomyeon-jeonpo",
+        "bounds": [
+          129.046,
+          35.146,
+          129.075,
+          35.168
+        ],
+        "maxzoom": 19,
+        "attribution": "© OpenStreetMap contributors · ODbL; Overture Maps Foundation; Qian Shi et al., East Asian Buildings (2023), doi:10.5281/zenodo.8174931 · CC BY 4.0"
+      },
+      "masterInputSha256": "231258c47101f486eb1da7a8b00c78e6e39c957d7f0a99fd7109e77427973c31",
+      "logicalMasterSha256": "a03303595ae3f68724a27b656b238ef1b36286dec8268c000bf283abab69882c",
+      "sourceSnapshotSha256": "7b88ffcbfe7748eed65a636b00c77a0a20f82d359b34e3bdb6016886de741a8b",
+      "sourceProvenance": {
+        "file": "source/complete-geometry.json",
+        "sha256": "7b88ffcbfe7748eed65a636b00c77a0a20f82d359b34e3bdb6016886de741a8b",
+        "license": "OpenStreetMap ODbL; Overture buildings ODbL; Qian Shi et al. East Asian Buildings CC BY 4.0",
+        "acquisitionReceipts": [
+          {
+            "file": "source/acquisition.json",
+            "sha256": "076e1527e9fe168e55d34fce0c8cdce7bc535cfbceec32432cc3448e8c9737a5"
+          },
+          {
+            "file": "source/supplemental-acquisition.json",
+            "sha256": "9b7eb87238bd5cadb7467c4f6cbf1071b823c4dc4209d25e97cbb1fa012e8715"
+          },
+          {
+            "file": "source/building-supplement.json",
+            "sha256": "c07faf5b9cbc6824d6a53f9c99cf591d5af22c2f0a59f73458f00e08172b446f"
+          }
+        ]
+      },
+      "sourceDetail": "Resampling preserves the authored painting; it does not create new original detail.",
+      "exporterSha256": "de4e1845d656921420ce1d49e087c5d880fd18ae13e4515a64ca37e13adbbe5e",
+      "tileEncoderSha256": "63b13f57530365f74a54b76348bfb9ffcbc9c99224e62af03e96c293d4d9bd54",
+      "jsonEncoderHelperSha256": "fba17ba0663a169d0f5f6deaf257af9ac1118a14694d2e0ab1584094306dc851",
+      "encoder": {
+        "pillow": "12.0.0",
+        "jpeg": "6.2",
+        "zlib": "1.3.1.zlib-ng",
+        "jpegTurbo": "3.1.2"
+      },
+      "encodedTilesSha256": "5a8f89ecd6e09f02ef71d551024c192a3e0a99fc7bb7432626dfaba55ccd3b48"
+    },
+    "audit": "All actual output entries checked for bytes/SHA/MIME/512px/zxy/coverage/transparency, all core coverage and five control-point roundtrips; input/archive existence/digests checked. This does not assert every painted pixel is surveyed geography."
+  },
+  "newEmbeddedArtworkBytes": 0,
+  "finalDeliveryZip": "Owner-gated; not produced"
+}

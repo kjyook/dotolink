@@ -1,0 +1,1170 @@
+diff --git a/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImages.kt b/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImages.kt
+index cedb8bf4f01414c9642ec376ed41b2119acd9deb..4f99787824d76e3ad3a913fcf4fad10cc7ecbbb0 100644
+--- a/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImages.kt
++++ b/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImages.kt
+@@ -26,7 +26,13 @@ class MLRNImages(
+
+     private val currentImages = mutableSetOf<String>()
+     private val images = mutableMapOf<String, ImageEntry>()
++    private val pendingImages = mutableMapOf<String, ImageEntry>()
+     private var map: MapLibreMap? = null
++    private var propsApplied = false
++    private var registrationId: String? = null
++    private var registrationGeneration = 0L
++    private var registrationStartedGeneration = -1L
++    private var registrationTerminalGeneration = -1L
+
+     init {
+         if (imagePlaceholder == null) {
+@@ -57,18 +63,33 @@ class MLRNImages(
+                 newImages[key] = value
+             }
+         }
++        pendingImages.putAll(newImages)
++    }
+
+-        map?.let { mapInstance ->
+-            if (mapInstance.style != null) {
+-                processImages(newImages, mapInstance, context)
+-            }
+-        }
++    fun setRegistrationId(value: String?) {
++        val normalized = value?.takeIf { it.isNotEmpty() }
++        if (registrationId == normalized) return
++
++        failCurrentRegistration()
++        registrationGeneration += 1
++        registrationId = normalized
++        registrationStartedGeneration = -1L
++        registrationTerminalGeneration = -1L
++        pendingImages.putAll(images)
++    }
++
++    fun onAfterUpdateTransaction(context: Context) {
++        propsApplied = true
++        processPendingImages(context)
+     }
+
+     override fun removeFromMap(mapView: MLRNMapView) {
++        failCurrentRegistration()
++        registrationGeneration += 1
+         removeImages(mapView)
+         map = null
+         images.clear()
++        pendingImages.clear()
+         currentImages.clear()
+     }
+
+@@ -86,12 +107,23 @@ class MLRNImages(
+         mapView.getStyle { _ ->
+             val mapInstance = mapView.mapLibreMap
+             map = mapInstance
+-            map?.let {
+-                processImages(images, it, context)
++            if (propsApplied) {
++                pendingImages.putAll(images)
++                processPendingImages(context)
+             }
+         }
+     }
+
++    private fun processPendingImages(context: Context) {
++        val mapInstance = map ?: return
++        if (mapInstance.style == null || pendingImages.isEmpty()) return
++
++        val imagesToProcess =
++            if (registrationId != null) images.toMap() else pendingImages.toMap()
++        pendingImages.clear()
++        processImages(imagesToProcess, mapInstance, context)
++    }
++
+     private fun processImages(
+         imagesToProcess: Map<String, ImageEntry>,
+         mapInstance: MapLibreMap,
+@@ -99,6 +131,11 @@ class MLRNImages(
+     ) {
+         if (imagesToProcess.isEmpty()) return
+
++        if (registrationId != null) {
++            processRegistration(imagesToProcess, mapInstance, context)
++            return
++        }
++
+         val style = mapInstance.style ?: return
+         val remoteImages = mutableListOf<Map.Entry<String, ImageEntry>>()
+
+@@ -117,10 +154,81 @@ class MLRNImages(
+         }
+     }
+
++    private fun processRegistration(
++        imagesToProcess: Map<String, ImageEntry>,
++        mapInstance: MapLibreMap,
++        context: Context,
++    ) {
++        val currentRegistrationId = registrationId ?: return
++        val generation = registrationGeneration
++        val requestedImageCount = imagesToProcess.size
++
++        if (registrationStartedGeneration == generation) return
++        registrationStartedGeneration = generation
++
++        val style = mapInstance.style
++        if (style == null || requestedImageCount == 0) {
++            finishRegistration(currentRegistrationId, generation, requestedImageCount, false)
++            return
++        }
++
++        val remoteImages = mutableListOf<Map.Entry<String, ImageEntry>>()
++
++        try {
++            for ((imageName, entry) in imagesToProcess) {
++                if (hasImage(imageName, mapInstance)) {
++                    finishRegistration(currentRegistrationId, generation, requestedImageCount, false)
++                    return
++                }
++
++                style.addImage(imageName, imagePlaceholder!!)
++                remoteImages.add(java.util.AbstractMap.SimpleEntry(imageName, entry))
++                currentImages.add(imageName)
++            }
++        } catch (_: Throwable) {
++            finishRegistration(currentRegistrationId, generation, requestedImageCount, false)
++            return
++        }
++
++        val task =
++            DownloadMapImageTask(
++                context,
++                mapInstance,
++                style,
++                DownloadMapImageTask.ImageLoadGuard { candidateMap, candidateStyle ->
++                    registrationGeneration == generation &&
++                        registrationTerminalGeneration != generation &&
++                        registrationId == currentRegistrationId &&
++                        map === candidateMap &&
++                        candidateMap.style === candidateStyle &&
++                        candidateStyle === style
++                },
++                DownloadMapImageTask.OnImagesLoadedResult {
++                        requested,
++                        loaded,
++                        applied,
++                        currentStyle,
++                    ->
++                    finishRegistration(
++                        currentRegistrationId,
++                        generation,
++                        requestedImageCount,
++                        currentStyle &&
++                            requested == requestedImageCount &&
++                            loaded == requestedImageCount &&
++                            applied == requestedImageCount,
++                    )
++                },
++            )
++        task.execute(*remoteImages.toTypedArray())
++    }
++
+     fun addMissingImageToStyle(
+         id: String,
+         mapInstance: MapLibreMap,
+     ): Boolean {
++        if (registrationId != null) return images.containsKey(id)
++
+         val entry = images[id] ?: return false
+         val style = mapInstance.style ?: return false
+
+@@ -154,6 +262,16 @@ class MLRNImages(
++        override fun canCoalesce(): Boolean = false
++
+         override fun getEventData() = eventData
+     }
+
++    inner class OnImageRegistrationEvent(
++        private val eventData: WritableMap,
++    ) : Event<OnImageRegistrationEvent>(this@MLRNImages.surfaceId, this@MLRNImages.id) {
++        override fun getEventName() = "onImageRegistration"
++
++        override fun getEventData() = eventData
++    }
++
+     fun sendImageMissingEvent(image: String) {
+         val writableMap = Arguments.createMap()
+         writableMap.putString("image", image)
+@@ -161,6 +279,33 @@ class MLRNImages(
+         eventDispatcher?.dispatchEvent(OnImageMissingEvent(writableMap))
+     }
+
++    private fun failCurrentRegistration() {
++        val currentRegistrationId = registrationId ?: return
++        finishRegistration(currentRegistrationId, registrationGeneration, images.size, false)
++    }
++
++    private fun finishRegistration(
++        expectedRegistrationId: String,
++        expectedGeneration: Long,
++        requestedImageCount: Int,
++        ready: Boolean,
++    ) {
++        if (
++            registrationId != expectedRegistrationId ||
++            registrationGeneration != expectedGeneration ||
++            registrationTerminalGeneration == expectedGeneration
++        ) {
++            return
++        }
++
++        registrationTerminalGeneration = expectedGeneration
++        val writableMap = Arguments.createMap()
++        writableMap.putString("registrationId", expectedRegistrationId)
++        writableMap.putString("status", if (ready) "ready" else "failed")
++        writableMap.putInt("requestedImageCount", requestedImageCount)
++        eventDispatcher?.dispatchEvent(OnImageRegistrationEvent(writableMap))
++    }
++
+     private fun hasImage(
+         imageId: String,
+         mapInstance: MapLibreMap,
+diff --git a/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImagesManager.kt b/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImagesManager.kt
+index 86183442be292aa6084cd61dc7cf1bf286ea6b28..88d58c9f9d32d33ef6c26243abbf0e4c2cfa9881 100644
+--- a/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImagesManager.kt
++++ b/android/src/main/java/org/maplibre/reactnative/components/images/MLRNImagesManager.kt
+@@ -30,6 +30,19 @@ class MLRNImagesManager(
+
+     override fun createViewInstance(context: ThemedReactContext): MLRNImages = MLRNImages(context)
+
++    override fun onAfterUpdateTransaction(view: MLRNImages) {
++        super.onAfterUpdateTransaction(view)
++        view.onAfterUpdateTransaction(context)
++    }
++
++    @ReactProp(name = "registrationId")
++    override fun setRegistrationId(
++        view: MLRNImages,
++        value: String?,
++    ) {
++        view.setRegistrationId(value)
++    }
++
+     @ReactProp(name = "images")
+     override fun setImages(
+         view: MLRNImages,
+diff --git a/android/src/main/java/org/maplibre/reactnative/utils/DownloadMapImageTask.java b/android/src/main/java/org/maplibre/reactnative/utils/DownloadMapImageTask.java
+index c3fc0627714ac7f031a2a26d8872eb74978bdb97..03933ca8dbef6247b2942b204e28981b3b0a7d40 100644
+--- a/android/src/main/java/org/maplibre/reactnative/utils/DownloadMapImageTask.java
++++ b/android/src/main/java/org/maplibre/reactnative/utils/DownloadMapImageTask.java
+@@ -40,12 +40,38 @@ public class DownloadMapImageTask extends AsyncTask<Map.Entry<String, ImageEntry
+     private WeakReference<MapLibreMap> mMap;
+     @Nullable
+     private OnAllImagesLoaded mCallback;
++    @Nullable
++    private OnImagesLoadedResult mResultCallback;
++    @Nullable
++    private ImageLoadGuard mImageLoadGuard;
++    @Nullable
++    private WeakReference<Style> mExpectedStyle;
++    private int mRequestedImageCount;
+     private final Object mCallerContext;
+
+     public DownloadMapImageTask(Context context, MapLibreMap map, @Nullable OnAllImagesLoaded callback) {
+         mContext = new WeakReference<>(context.getApplicationContext());
+         mMap = new WeakReference<>(map);
+         mCallback = callback;
++        mResultCallback = null;
++        mImageLoadGuard = null;
++        mExpectedStyle = null;
++        mCallerContext = this;
++    }
++
++    public DownloadMapImageTask(
++        Context context,
++        MapLibreMap map,
++        Style expectedStyle,
++        ImageLoadGuard imageLoadGuard,
++        OnImagesLoadedResult resultCallback
++    ) {
++        mContext = new WeakReference<>(context.getApplicationContext());
++        mMap = new WeakReference<>(map);
++        mCallback = null;
++        mResultCallback = resultCallback;
++        mImageLoadGuard = imageLoadGuard;
++        mExpectedStyle = new WeakReference<>(expectedStyle);
+         mCallerContext = this;
+     }
+
+@@ -53,10 +79,24 @@ public class DownloadMapImageTask extends AsyncTask<Map.Entry<String, ImageEntry
+         void onAllImagesLoaded();
+     }
+
++    public interface ImageLoadGuard {
++        boolean shouldApply(MapLibreMap map, Style style);
++    }
++
++    public interface OnImagesLoadedResult {
++        void onImagesLoaded(
++            int requestedImageCount,
++            int loadedImageCount,
++            int appliedImageCount,
++            boolean currentStyle
++        );
++    }
++
+     @SafeVarargs
+     @Override
+     protected final List<Map.Entry<String, DownloadedImage>> doInBackground(Map.Entry<String, ImageEntry>... objects) {
+         List<Map.Entry<String, DownloadedImage>> images = new ArrayList<>();
++        mRequestedImageCount = objects.length;
+
+         Context context = mContext.get();
+         if (context == null) return images;
+@@ -97,13 +137,17 @@ public class DownloadMapImageTask extends AsyncTask<Map.Entry<String, ImageEntry
+                             bitmap.setDensity((int) ((double) DisplayMetrics.DENSITY_DEFAULT * imageEntry.scale));
+                             images.add(new AbstractMap.SimpleEntry<>(object.getKey(), new DownloadedImage(object.getKey(), bitmap, imageEntry)));
+                         } else {
+-                            FLog.e(LOG_TAG, "Failed to load bitmap from: " + uri);
++                            logBitmapFailure(uri);
+                         }
+                     } else {
+-                        FLog.e(LOG_TAG, "Failed to load bitmap from: " + uri);
++                        logBitmapFailure(uri);
+                     }
+                 } catch (Throwable e) {
+-                    Log.w(LOG_TAG, e.getLocalizedMessage());
++                    if (mResultCallback != null) {
++                        Log.w(LOG_TAG, "Failed to load registration bitmap");
++                    } else {
++                        Log.w(LOG_TAG, e.getLocalizedMessage());
++                    }
+                 } finally {
+                     dataSource.close();
+                     if (result != null) {
+@@ -116,7 +160,7 @@ public class DownloadMapImageTask extends AsyncTask<Map.Entry<String, ImageEntry
+                 if (bitmap != null) {
+                     images.add(new AbstractMap.SimpleEntry<>(object.getKey(), new DownloadedImage(object.getKey(), bitmap, imageEntry)));
+                 } else {
+-                    FLog.e(LOG_TAG, "Failed to load bitmap from: " + uri);
++                    logBitmapFailure(uri);
+                 }
+             }
+         }
+@@ -124,16 +168,50 @@ public class DownloadMapImageTask extends AsyncTask<Map.Entry<String, ImageEntry
+         return images;
+     }
+
++    private void logBitmapFailure(String uri) {
++        if (mResultCallback != null) {
++            FLog.e(LOG_TAG, "Failed to load registration bitmap");
++            return;
++        }
++
++        FLog.e(LOG_TAG, "Failed to load bitmap from: " + uri);
++    }
++
+     @Override
+     protected void onPostExecute(List<Map.Entry<String, DownloadedImage>> images) {
+         MapLibreMap map = mMap.get();
+-        if (map != null && images != null && images.size() > 0) {
+-            Style style = map.getStyle();
+-            if (style != null) {
++        Style style = map == null ? null : map.getStyle();
++
++        if (mResultCallback != null) {
++            Style expectedStyle = mExpectedStyle == null ? null : mExpectedStyle.get();
++            boolean currentStyle = map != null && style != null && style == expectedStyle &&
++                mImageLoadGuard != null && mImageLoadGuard.shouldApply(map, style);
++            int appliedImageCount = 0;
++
++            if (currentStyle && images != null) {
+                 for (Map.Entry<String, DownloadedImage> image : images) {
+-                    style.addImage(image.getKey(), image.getValue().bitmap(), image.getValue().info().sdf);
++                    try {
++                        style.addImage(image.getKey(), image.getValue().bitmap(), image.getValue().info().sdf);
++                        appliedImageCount++;
++                    } catch (Throwable ignored) {
++                        break;
++                    }
+                 }
+             }
++
++            mResultCallback.onImagesLoaded(
++                mRequestedImageCount,
++                images == null ? 0 : images.size(),
++                appliedImageCount,
++                currentStyle
++            );
++            return;
++        }
++
++        if (style != null && images != null && images.size() > 0) {
++            for (Map.Entry<String, DownloadedImage> image : images) {
++                style.addImage(image.getKey(), image.getValue().bitmap(), image.getValue().info().sdf);
++            }
+         }
+
+         if (mCallback != null) {
+diff --git a/ios/components/images/MLRNImageLoader.h b/ios/components/images/MLRNImageLoader.h
+index 940d37d6c0c0e25b4e7df31eb3e56d4c9b3fdb97..bad21d498146bc1d0b1f166138cb5d28148422d9 100644
+--- a/ios/components/images/MLRNImageLoader.h
++++ b/ios/components/images/MLRNImageLoader.h
+@@ -20,7 +20,11 @@ NS_ASSUME_NONNULL_BEGIN
+ + (void)fetchImages:(MLNStyle *)style
+             objects:(NSDictionary<NSString *, id> *)objects
+         forceUpdate:(BOOL)forceUpdate
+-           callback:(void (^)(void))callback;
++          applyGuard:(BOOL (^)(MLNStyle *style))applyGuard
++           callback:(void (^)(NSUInteger requestedImageCount,
++                              NSUInteger loadedImageCount,
++                              NSUInteger appliedImageCount,
++                              BOOL currentStyle))callback;
+
+ @end
+
+diff --git a/ios/components/images/MLRNImageLoader.m b/ios/components/images/MLRNImageLoader.m
+index d12c0cf0a05fef42b8b6def84add771e60741e63..678508b0b3e666469bc14b1ccdfa257dce2880ca 100644
+--- a/ios/components/images/MLRNImageLoader.m
++++ b/ios/components/images/MLRNImageLoader.m
+@@ -28,26 +28,37 @@ + (void)fetchImage:(NSString *)url
+ + (void)fetchImages:(MLNStyle *)style
+             objects:(NSDictionary<NSString *, id> *)objects
+         forceUpdate:(BOOL)forceUpdate
+-           callback:(void (^)(void))callback {
++          applyGuard:(BOOL (^)(MLNStyle *style))applyGuard
++           callback:(void (^)(NSUInteger requestedImageCount,
++                              NSUInteger loadedImageCount,
++                              NSUInteger appliedImageCount,
++                              BOOL currentStyle))callback {
+   if (objects == nil) {
+-    callback();
++    callback(0, 0, 0, NO);
+     return;
+   }
+
+   NSArray<NSString *> *imageNames = objects.allKeys;
+   if (imageNames.count == 0) {
+-    callback();
++    callback(0, 0, 0, NO);
+     return;
+   }
+
++  NSUInteger requestedImageCount = imageNames.count;
+   __block NSUInteger imagesLeftToLoad = imageNames.count;
++  __block NSUInteger loadedImageCount = 0;
++  __block NSUInteger appliedImageCount = 0;
+   __weak MLNStyle *weakStyle = style;
+
+-  void (^imageLoadedBlock)(void) = ^{
++  void (^imageLoadedBlock)(BOOL, BOOL) = ^(BOOL loaded, BOOL applied) {
++    if (loaded) loadedImageCount++;
++    if (applied) appliedImageCount++;
+     imagesLeftToLoad--;
+
+     if (imagesLeftToLoad == 0) {
+-      callback();
++      MLNStyle *currentStyle = weakStyle;
++      BOOL isCurrent = currentStyle != nil && applyGuard(currentStyle);
++      callback(requestedImageCount, loadedImageCount, appliedImageCount, isCurrent);
+     }
+   };
+
+@@ -67,17 +78,27 @@ + (void)fetchImages:(MLNStyle *)style
+                                           sdf:sdf
+                                   imageLoader:[MLRNImageLoader sharedInstance].imageLoader
+                             completionHandler:^(NSError *error, UIImage *img) {
+-                              if (!img) {
+-                                RCTLogWarn(@"Failed to fetch image: %@ error:%@", imageName, error);
+-                              } else {
+-                                dispatch_async(dispatch_get_main_queue(), ^{
+-                                  [weakStyle setImage:img forName:imageName];
+-                                  imageLoadedBlock();
+-                                });
+-                              }
++                              dispatch_async(dispatch_get_main_queue(), ^{
++                                MLNStyle *currentStyle = weakStyle;
++                                BOOL isCurrent = currentStyle != nil && applyGuard(currentStyle);
++                                BOOL applied = NO;
++
++                                if (img && isCurrent) {
++                                  [currentStyle setImage:img forName:imageName];
++                                  applied = YES;
++                                } else if (!img) {
++                                  RCTLogWarn(@"Failed to fetch image");
++                                }
++
++                                imageLoadedBlock(img != nil, applied);
++                              });
+                             }];
+     } else {
+-      imageLoadedBlock();
++      dispatch_async(dispatch_get_main_queue(), ^{
++        MLNStyle *currentStyle = weakStyle;
++        BOOL isCurrent = currentStyle != nil && applyGuard(currentStyle);
++        imageLoadedBlock(YES, isCurrent);
++      });
+     }
+   }
+ }
+diff --git a/ios/components/images/MLRNImageQueueOperation.m b/ios/components/images/MLRNImageQueueOperation.m
+index 8abf502fb37b45dd689ce603ff1034339fa0b8c7..85f8ac615e1c59b6eeea90ae0b475ed351366694 100644
+--- a/ios/components/images/MLRNImageQueueOperation.m
++++ b/ios/components/images/MLRNImageQueueOperation.m
+@@ -3,3 +3,4 @@
+ #import <React/RCTImageLoader.h>
+-
++#import <math.h>
++
+ typedef NS_ENUM(NSInteger, MLRNImageQueueOperationState) {
+@@ -129,6 +130,18 @@
+                                    // No-op
+                                  }
+                                  completionBlock:^void(NSError *error, UIImage *image) {
++                                   if (image) {
++                                     CGFloat requestedScale = strongSelf.scale;
++                                     CGFloat imageScale =
++                                         isfinite(requestedScale) && requestedScale > 0.0
++                                         ? requestedScale
++                                         : 1.0;
++                                     UIImageRenderingMode renderingMode = image.renderingMode;
++                                     image = [[UIImage imageWithCGImage:image.CGImage
++                                                                 scale:imageScale
++                                                           orientation:image.imageOrientation]
++                                         imageWithRenderingMode:renderingMode];
++                                   }
+                                    if (image && strongSelf.sdf) {
+                                      image = [image
+                                          imageWithRenderingMode:UIImageRenderingModeAlwaysTemplate];
+diff --git a/ios/components/images/MLRNImages.h b/ios/components/images/MLRNImages.h
+index a8d7ee97afc528bd0cb27fb8b0280c64aa6baad5..323163fad2a0f56b8541ad07e066e345a6825b2d 100644
+--- a/ios/components/images/MLRNImages.h
++++ b/ios/components/images/MLRNImages.h
+@@ -11,8 +11,10 @@
+ @property (nonatomic, strong, nonnull) NSMutableArray<id<RCTComponent>> *reactSubviews;
+
+ @property (nonatomic, strong, nonnull) NSDictionary *images;
++@property (nonatomic, copy, nullable) NSString *registrationId;
+
+ @property (nonatomic, copy, nullable) RCTDirectEventBlock onImageMissing;
++@property (nonatomic, copy, nullable) RCTDirectEventBlock onImageRegistration;
+
+ - (void)addToMap;
+ - (void)removeFromMap;
+diff --git a/ios/components/images/MLRNImages.m b/ios/components/images/MLRNImages.m
+index 8ab57eb85c0f55bfc1a75e3916e94dbc47f3ad90..5f1d31bee14f6c32f292b49fb75d8a1645f1c864 100644
+--- a/ios/components/images/MLRNImages.m
++++ b/ios/components/images/MLRNImages.m
+@@ -6,6 +6,21 @@
+ #import "MLRNMapView.h"
+ #import "MLRNUtils.h"
+
++@interface MLRNMapView (MLRNImagesRegistration)
++
++- (void)getStyle:(void (^)(MLNStyle *style))onStyleLoaded;
++
++@end
++
++@interface MLRNImages ()
++
++@property (nonatomic, assign) NSUInteger registrationGeneration;
++@property (nonatomic, assign) NSUInteger registrationScheduledGeneration;
++@property (nonatomic, assign) NSUInteger registrationStartedGeneration;
++@property (nonatomic, assign) NSUInteger registrationTerminalGeneration;
++
++@end
++
+ @implementation MLRNImages : UIView
+
+ static UIImage *_placeHolderImage;
+@@ -13,10 +28,83 @@ @implementation MLRNImages : UIView
+ - (instancetype)initWithFrame:(CGRect)frame {
+   if (self = [super initWithFrame:frame]) {
+     _reactSubviews = [[NSMutableArray alloc] init];
++    _registrationScheduledGeneration = NSNotFound;
++    _registrationStartedGeneration = NSNotFound;
++    _registrationTerminalGeneration = NSNotFound;
+   }
+   return self;
+ }
+
++- (void)setMap:(MLRNMapView *)map {
++  if (_map == map) return;
++
++  if (_map != nil) {
++    [self _failCurrentRegistration];
++  }
++
++  _registrationGeneration++;
++  _registrationScheduledGeneration = NSNotFound;
++  _registrationStartedGeneration = NSNotFound;
++  _registrationTerminalGeneration = NSNotFound;
++  _map = map;
++  [self _scheduleRegistration];
++}
++
++- (void)setImages:(NSDictionary *)images {
++  if ((_images == images) || [_images isEqualToDictionary:images]) return;
++
++  _images = images;
++  [self _scheduleRegistration];
++}
++
++- (void)setRegistrationId:(NSString *)registrationId {
++  if ((_registrationId == registrationId) || [_registrationId isEqualToString:registrationId]) {
++    return;
++  }
++
++  [self _failCurrentRegistration];
++  _registrationGeneration++;
++  _registrationId = [registrationId copy];
++  _registrationScheduledGeneration = NSNotFound;
++  _registrationStartedGeneration = NSNotFound;
++  _registrationTerminalGeneration = NSNotFound;
++  [self _scheduleRegistration];
++}
++
++- (void)_scheduleRegistration {
++  MLRNMapView *map = self.map;
++  NSString *registrationId = self.registrationId;
++  NSUInteger generation = self.registrationGeneration;
++
++  if (map == nil || registrationId == nil || self.images.count == 0 ||
++      self.registrationScheduledGeneration == generation ||
++      self.registrationTerminalGeneration == generation) {
++    return;
++  }
++
++  self.registrationScheduledGeneration = generation;
++  __weak MLRNImages *weakSelf = self;
++  [map getStyle:^(MLNStyle *style) {
++    MLRNImages *strongSelf = weakSelf;
++    if (strongSelf == nil || strongSelf.map != map ||
++        strongSelf.registrationGeneration != generation ||
++        ![strongSelf.registrationId isEqualToString:registrationId] ||
++        strongSelf.registrationTerminalGeneration == generation) {
++      return;
++    }
++
++    if (strongSelf.map.style != style) {
++      [strongSelf _finishRegistration:registrationId
++                           generation:generation
++                  requestedImageCount:strongSelf.images.count
++                                ready:NO];
++      return;
++    }
++
++    [strongSelf _processRegistration:strongSelf.images];
++  }];
++}
++
+ #pragma clang diagnostic push
+ #pragma clang diagnostic ignored "-Wobjc-missing-super-calls"
+ - (void)insertReactSubview:(id<RCTComponent>)subview atIndex:(NSInteger)atIndex {
+@@ -46,6 +134,8 @@ - (void)addToMap {
+ }
+
+ - (void)removeFromMap {
++  [self _failCurrentRegistration];
++  _registrationGeneration++;
+   if (self.map.style == nil) {
+     return;
+   }
+@@ -69,6 +159,11 @@ - (BOOL)_isNativeImageString:(NSString *)value {
+ - (void)_processImages:(NSDictionary *)images {
+   if (!images || images.count == 0) return;
+
++  if (self.registrationId != nil) {
++    [self _processRegistration:images];
++    return;
++  }
++
+   NSMutableDictionary *nativeAssets = [NSMutableDictionary new];
+   NSMutableDictionary *remoteImages = [NSMutableDictionary new];
+
+@@ -99,6 +194,7 @@ - (void)_processImages:(NSDictionary *)images {
+ }
+
+ - (BOOL)addMissingImageToStyle:(NSString *)imageName {
++  if (self.registrationId != nil) return self.images[imageName] != nil;
+   if (_images == nil) return false;
+
+   id value = _images[imageName];
+@@ -173,11 +269,140 @@ - (void)_addRemoteImages:(NSDictionary *)remoteImages {
+     [MLRNImageLoader fetchImages:self.map.style
+                          objects:missingImages
+                      forceUpdate:true
+-                        callback:^{
++                       applyGuard:^BOOL(MLNStyle *style) {
++                         return YES;
++                       }
++                        callback:^(NSUInteger requestedImageCount,
++                                   NSUInteger loadedImageCount,
++                                   NSUInteger appliedImageCount,
++                                   BOOL currentStyle) {
+                         }];
+   }
+ }
+
++- (void)_processRegistration:(NSDictionary *)registrationImages {
++  NSString *currentRegistrationId = self.registrationId;
++  NSUInteger generation = self.registrationGeneration;
++  NSUInteger requestedImageCount = registrationImages.count;
++
++  if (currentRegistrationId == nil || self.registrationStartedGeneration == generation) return;
++  self.registrationStartedGeneration = generation;
++
++  MLNStyle *style = self.map.style;
++  if (style == nil || requestedImageCount == 0) {
++    [self _finishRegistration:currentRegistrationId
++                   generation:generation
++          requestedImageCount:requestedImageCount
++                        ready:NO];
++    return;
++  }
++
++  NSMutableDictionary *remoteImages = [NSMutableDictionary new];
++  __block NSUInteger synchronousAppliedCount = 0;
++
++  for (NSString *imageName in registrationImages.allKeys) {
++    if ([style imageForName:imageName] != nil) {
++      [self _finishRegistration:currentRegistrationId
++                     generation:generation
++            requestedImageCount:requestedImageCount
++                          ready:NO];
++      return;
++    }
++
++    id value = registrationImages[imageName];
++    if ([value isKindOfClass:[NSString class]] && [self _isNativeImageString:value]) {
++      UIImage *image = [UIImage imageNamed:value];
++      if (image == nil) {
++        [self _finishRegistration:currentRegistrationId
++                       generation:generation
++              requestedImageCount:requestedImageCount
++                            ready:NO];
++        return;
++      }
++      [style setImage:image forName:imageName];
++      synchronousAppliedCount++;
++    } else if ([value isKindOfClass:[NSString class]]) {
++      remoteImages[imageName] = @{ @"uri" : value };
++      [style setImage:[MLRNImages placeholderImage] forName:imageName];
++    } else if ([value isKindOfClass:[NSDictionary class]]) {
++      remoteImages[imageName] = value;
++      [style setImage:[MLRNImages placeholderImage] forName:imageName];
++    } else {
++      [self _finishRegistration:currentRegistrationId
++                     generation:generation
++            requestedImageCount:requestedImageCount
++                          ready:NO];
++      return;
++    }
++  }
++
++  if (remoteImages.count == 0) {
++    [self _finishRegistration:currentRegistrationId
++                   generation:generation
++          requestedImageCount:requestedImageCount
++                        ready:synchronousAppliedCount == requestedImageCount];
++    return;
++  }
++
++  __weak MLRNImages *weakSelf = self;
++  [MLRNImageLoader fetchImages:style
++                       objects:remoteImages
++                   forceUpdate:YES
++                    applyGuard:^BOOL(MLNStyle *candidateStyle) {
++                      MLRNImages *strongSelf = weakSelf;
++                      return strongSelf != nil &&
++                          strongSelf.registrationGeneration == generation &&
++                          strongSelf.registrationTerminalGeneration != generation &&
++                          [strongSelf.registrationId isEqualToString:currentRegistrationId] &&
++                          strongSelf.map.style == candidateStyle && candidateStyle == style;
++                    }
++                      callback:^(NSUInteger remoteRequestedCount,
++                                 NSUInteger remoteLoadedCount,
++                                 NSUInteger remoteAppliedCount,
++                                 BOOL currentStyle) {
++                        MLRNImages *strongSelf = weakSelf;
++                        if (strongSelf == nil) return;
++
++                        BOOL ready = currentStyle &&
++                            remoteRequestedCount == remoteImages.count &&
++                            remoteLoadedCount == remoteImages.count &&
++                            remoteAppliedCount == remoteImages.count &&
++                            synchronousAppliedCount + remoteAppliedCount == requestedImageCount;
++                        [strongSelf _finishRegistration:currentRegistrationId
++                                             generation:generation
++                                    requestedImageCount:requestedImageCount
++                                                  ready:ready];
++                      }];
++}
++
++- (void)_failCurrentRegistration {
++  if (self.registrationId == nil) return;
++  [self _finishRegistration:self.registrationId
++                 generation:self.registrationGeneration
++        requestedImageCount:self.images.count
++                      ready:NO];
++}
++
++- (void)_finishRegistration:(NSString *)expectedRegistrationId
++                  generation:(NSUInteger)expectedGeneration
++         requestedImageCount:(NSUInteger)requestedImageCount
++                       ready:(BOOL)ready {
++  if (![self.registrationId isEqualToString:expectedRegistrationId] ||
++      self.registrationGeneration != expectedGeneration ||
++      self.registrationTerminalGeneration == expectedGeneration) {
++    return;
++  }
++
++  self.registrationTerminalGeneration = expectedGeneration;
++  if (self.onImageRegistration) {
++    self.onImageRegistration(@{
++      @"registrationId" : expectedRegistrationId,
++      @"status" : ready ? @"ready" : @"failed",
++      @"requestedImageCount" : @(requestedImageCount),
++    });
++  }
++}
++
+ + (UIImage *)placeholderImage {
+   if (_placeHolderImage) return _placeHolderImage;
+   UIGraphicsBeginImageContextWithOptions(CGSizeMake(1, 1), NO, 0.0);
+diff --git a/ios/components/images/MLRNImagesComponentView.mm b/ios/components/images/MLRNImagesComponentView.mm
+index acff6512f3671d3ce5ac18008ab6ec7cdfabe6d6..6334cc79702eb80d9f39b1dd19d84ab5e2f5ca06 100644
+--- a/ios/components/images/MLRNImagesComponentView.mm
++++ b/ios/components/images/MLRNImagesComponentView.mm
+@@ -54,6 +54,25 @@ - (void)prepareView {
+     }
+   }];
+
++  [_view setOnImageRegistration:^(NSDictionary *event) {
++    __typeof__(self) strongSelf = weakSelf;
++    if (strongSelf != nullptr && strongSelf->_eventEmitter != nullptr) {
++      const auto eventEmitter =
++          std::static_pointer_cast<const MLRNImagesEventEmitter>(strongSelf->_eventEmitter);
++
++      NSString *registrationId = event[@"registrationId"];
++      NSString *status = event[@"status"];
++      NSNumber *requestedImageCount = event[@"requestedImageCount"];
++      facebook::react::MLRNImagesEventEmitter::OnImageRegistration data = {
++          .registrationId = std::string([registrationId UTF8String]),
++          .status = std::string([status UTF8String]),
++          .requestedImageCount = [requestedImageCount intValue],
++      };
++
++      eventEmitter->onImageRegistration(data);
++    }
++  }];
++
+   self.contentView = _view;
+ }
+
+@@ -71,6 +90,10 @@ - (void)updateProps:(const Props::Shared &)props oldProps:(const Props::Shared &
+   const auto &oldViewProps = *std::static_pointer_cast<const MLRNImagesProps>(_props);
+   const auto &newViewProps = *std::static_pointer_cast<const MLRNImagesProps>(props);
+
++  if (oldViewProps.registrationId != newViewProps.registrationId) {
++    _view.registrationId = RCTNSStringFromStringNilIfEmpty(newViewProps.registrationId);
++  }
++
+   if (oldViewProps.images != newViewProps.images) {
+     _view.images = convertFollyDynamicToId(newViewProps.images);
+   }
+diff --git a/lib/commonjs/components/images/Images.js b/lib/commonjs/components/images/Images.js
+index 46db8c919a36ce57cca573f7bb248bd797be1242..d87e787938a2d3bf41ceccf5172ee0844f655787 100644
+--- a/lib/commonjs/components/images/Images.js
++++ b/lib/commonjs/components/images/Images.js
+@@ -28,6 +28,8 @@ function _interopRequireDefault(e) { return e && e.__esModule ? e : { default: e
+ const Images = ({
+   testID,
+   images,
++  registrationId,
++  onImageRegistration,
+   onImageMissing
+ }) => {
+   const nativeImages = (0, _react.useMemo)(() => {
+@@ -51,6 +53,8 @@ const Images = ({
+   return /*#__PURE__*/(0, _jsxRuntime.jsx)(_ImagesNativeComponent.default, {
+     testID: testID,
+     images: nativeImages,
++    registrationId: registrationId,
++    onImageRegistration: onImageRegistration,
+     onImageMissing: onImageMissing
+   });
+ };
+diff --git a/lib/commonjs/components/images/ImagesNativeComponent.ts b/lib/commonjs/components/images/ImagesNativeComponent.ts
+index 22c6cf91e9b2f8d2c62f7da7988dc2e95c86ab39..dc79956eff41645fdd86d08583c8553de3651045 100644
+--- a/lib/commonjs/components/images/ImagesNativeComponent.ts
++++ b/lib/commonjs/components/images/ImagesNativeComponent.ts
+@@ -11,6 +11,12 @@ type ImageMissingEvent = {
+   image: string;
+ };
+
++type ImageRegistrationEvent = {
++  registrationId: string;
++  status: string;
++  requestedImageCount: CodegenTypes.Int32;
++};
++
+ export type NativeImageEntry = {
+   uri: string;
+   scale?: CodegenTypes.Double;
+@@ -19,6 +25,8 @@ export type NativeImageEntry = {
+
+ export interface NativeProps extends ViewProps {
+   images?: UnsafeMixed<Record<string, NativeImageEntry>>;
++  registrationId?: string;
++  onImageRegistration?: CodegenTypes.DirectEventHandler<ImageRegistrationEvent>;
+   onImageMissing?: CodegenTypes.DirectEventHandler<ImageMissingEvent>;
+ }
+
+diff --git a/lib/module/components/images/Images.js b/lib/module/components/images/Images.js
+index a7f1cd85c4d2117fc5bd43c388c125cffab8c401..fd3700daf5d4ad2c0666fce1c2fd1e8cfbce6cc9 100644
+--- a/lib/module/components/images/Images.js
++++ b/lib/module/components/images/Images.js
+@@ -23,6 +23,8 @@ import { jsx as _jsx } from "react/jsx-runtime";
+ export const Images = ({
+   testID,
+   images,
++  registrationId,
++  onImageRegistration,
+   onImageMissing
+ }) => {
+   const nativeImages = useMemo(() => {
+@@ -46,6 +48,8 @@ export const Images = ({
+   return /*#__PURE__*/_jsx(ImagesNativeComponent, {
+     testID: testID,
+     images: nativeImages,
++    registrationId: registrationId,
++    onImageRegistration: onImageRegistration,
+     onImageMissing: onImageMissing
+   });
+ };
+diff --git a/lib/module/components/images/ImagesNativeComponent.ts b/lib/module/components/images/ImagesNativeComponent.ts
+index 22c6cf91e9b2f8d2c62f7da7988dc2e95c86ab39..dc79956eff41645fdd86d08583c8553de3651045 100644
+--- a/lib/module/components/images/ImagesNativeComponent.ts
++++ b/lib/module/components/images/ImagesNativeComponent.ts
+@@ -11,6 +11,12 @@ type ImageMissingEvent = {
+   image: string;
+ };
+
++type ImageRegistrationEvent = {
++  registrationId: string;
++  status: string;
++  requestedImageCount: CodegenTypes.Int32;
++};
++
+ export type NativeImageEntry = {
+   uri: string;
+   scale?: CodegenTypes.Double;
+@@ -19,6 +25,8 @@ export type NativeImageEntry = {
+
+ export interface NativeProps extends ViewProps {
+   images?: UnsafeMixed<Record<string, NativeImageEntry>>;
++  registrationId?: string;
++  onImageRegistration?: CodegenTypes.DirectEventHandler<ImageRegistrationEvent>;
+   onImageMissing?: CodegenTypes.DirectEventHandler<ImageMissingEvent>;
+ }
+
+diff --git a/lib/typescript/commonjs/components/images/Images.d.ts b/lib/typescript/commonjs/components/images/Images.d.ts
+index 473e240b3fac4b00d8a0dabc447bdb9d5b76abb2..f573679a1cca18c8d0f4c84f7dc056c788b1a2ec 100644
+--- a/lib/typescript/commonjs/components/images/Images.d.ts
++++ b/lib/typescript/commonjs/components/images/Images.d.ts
+@@ -13,6 +13,11 @@ export type ImageSourceWithSdf = {
+  * {@link ImageSourceWithSdf} object.
+  */
+ export type ImageEntry = string | ImageRequireSource | ImageSourceWithSdf;
++export type ImageRegistrationEvent = {
++    registrationId: string;
++    status: "ready" | "failed";
++    requestedImageCount: number;
++};
+ export interface ImagesProps extends BaseProps {
+     /**
+      * Specifies the images in key-value pairs required for the style. Keys are
+@@ -41,6 +46,8 @@ export interface ImagesProps extends BaseProps {
+     images: {
+         [key: string]: ImageEntry;
+     };
++    registrationId?: string;
++    onImageRegistration?: (event: NativeSyntheticEvent<ImageRegistrationEvent>) => void;
+     /**
+      * Called when a layer references an image that is not present in the style. You
+      * can use this to dynamically add images on demand.
+@@ -65,5 +72,5 @@ export interface ImagesProps extends BaseProps {
+  * Use this component to add images to the map style that can be referenced by
+  * symbol layers using the `iconImage` property.
+  */
+-export declare const Images: ({ testID, images, onImageMissing }: ImagesProps) => import("react/jsx-runtime").JSX.Element;
++export declare const Images: ({ testID, images, registrationId, onImageRegistration, onImageMissing }: ImagesProps) => import("react/jsx-runtime").JSX.Element;
+ //# sourceMappingURL=Images.d.ts.map
+\ No newline at end of file
+diff --git a/lib/typescript/commonjs/components/images/ImagesNativeComponent.d.ts b/lib/typescript/commonjs/components/images/ImagesNativeComponent.d.ts
+index be48e99e2e94a227864c18db1f99d07c018474e6..8bf686e7cce55c99936366b96bc779199e4acf3f 100644
+--- a/lib/typescript/commonjs/components/images/ImagesNativeComponent.d.ts
++++ b/lib/typescript/commonjs/components/images/ImagesNativeComponent.d.ts
+@@ -3,6 +3,11 @@ import type { UnsafeMixed } from "../../types/codegen/UnsafeMixed";
+ type ImageMissingEvent = {
+     image: string;
+ };
++type ImageRegistrationEvent = {
++    registrationId: string;
++    status: string;
++    requestedImageCount: CodegenTypes.Int32;
++};
+ export type NativeImageEntry = {
+     uri: string;
+     scale?: CodegenTypes.Double;
+@@ -10,6 +15,8 @@ export type NativeImageEntry = {
+ };
+ export interface NativeProps extends ViewProps {
+     images?: UnsafeMixed<Record<string, NativeImageEntry>>;
++    registrationId?: string;
++    onImageRegistration?: CodegenTypes.DirectEventHandler<ImageRegistrationEvent>;
+     onImageMissing?: CodegenTypes.DirectEventHandler<ImageMissingEvent>;
+ }
+ declare const _default: HostComponent<NativeProps>;
+diff --git a/lib/typescript/module/components/images/Images.d.ts b/lib/typescript/module/components/images/Images.d.ts
+index 473e240b3fac4b00d8a0dabc447bdb9d5b76abb2..f573679a1cca18c8d0f4c84f7dc056c788b1a2ec 100644
+--- a/lib/typescript/module/components/images/Images.d.ts
++++ b/lib/typescript/module/components/images/Images.d.ts
+@@ -13,6 +13,11 @@ export type ImageSourceWithSdf = {
+  * {@link ImageSourceWithSdf} object.
+  */
+ export type ImageEntry = string | ImageRequireSource | ImageSourceWithSdf;
++export type ImageRegistrationEvent = {
++    registrationId: string;
++    status: "ready" | "failed";
++    requestedImageCount: number;
++};
+ export interface ImagesProps extends BaseProps {
+     /**
+      * Specifies the images in key-value pairs required for the style. Keys are
+@@ -41,6 +46,8 @@ export interface ImagesProps extends BaseProps {
+     images: {
+         [key: string]: ImageEntry;
+     };
++    registrationId?: string;
++    onImageRegistration?: (event: NativeSyntheticEvent<ImageRegistrationEvent>) => void;
+     /**
+      * Called when a layer references an image that is not present in the style. You
+      * can use this to dynamically add images on demand.
+@@ -65,5 +72,5 @@ export interface ImagesProps extends BaseProps {
+  * Use this component to add images to the map style that can be referenced by
+  * symbol layers using the `iconImage` property.
+  */
+-export declare const Images: ({ testID, images, onImageMissing }: ImagesProps) => import("react/jsx-runtime").JSX.Element;
++export declare const Images: ({ testID, images, registrationId, onImageRegistration, onImageMissing }: ImagesProps) => import("react/jsx-runtime").JSX.Element;
+ //# sourceMappingURL=Images.d.ts.map
+\ No newline at end of file
+diff --git a/lib/typescript/module/components/images/ImagesNativeComponent.d.ts b/lib/typescript/module/components/images/ImagesNativeComponent.d.ts
+index be48e99e2e94a227864c18db1f99d07c018474e6..8bf686e7cce55c99936366b96bc779199e4acf3f 100644
+--- a/lib/typescript/module/components/images/ImagesNativeComponent.d.ts
++++ b/lib/typescript/module/components/images/ImagesNativeComponent.d.ts
+@@ -3,6 +3,11 @@ import type { UnsafeMixed } from "../../types/codegen/UnsafeMixed";
+ type ImageMissingEvent = {
+     image: string;
+ };
++type ImageRegistrationEvent = {
++    registrationId: string;
++    status: string;
++    requestedImageCount: CodegenTypes.Int32;
++};
+ export type NativeImageEntry = {
+     uri: string;
+     scale?: CodegenTypes.Double;
+@@ -10,6 +15,8 @@ export type NativeImageEntry = {
+ };
+ export interface NativeProps extends ViewProps {
+     images?: UnsafeMixed<Record<string, NativeImageEntry>>;
++    registrationId?: string;
++    onImageRegistration?: CodegenTypes.DirectEventHandler<ImageRegistrationEvent>;
+     onImageMissing?: CodegenTypes.DirectEventHandler<ImageMissingEvent>;
+ }
+ declare const _default: HostComponent<NativeProps>;
+diff --git a/src/components/images/Images.tsx b/src/components/images/Images.tsx
+index 6c890166ba0d83e5bcdfcff81faeb66554936aa0..70a3826cc5677917fdda76a5c318cbcf80998bb0 100644
+--- a/src/components/images/Images.tsx
++++ b/src/components/images/Images.tsx
+@@ -26,6 +26,12 @@ export type ImageSourceWithSdf = {
+  */
+ export type ImageEntry = string | ImageRequireSource | ImageSourceWithSdf;
+
++export type ImageRegistrationEvent = {
++  registrationId: string;
++  status: "ready" | "failed";
++  requestedImageCount: number;
++};
++
+ export interface ImagesProps extends BaseProps {
+   /**
+    * Specifies the images in key-value pairs required for the style. Keys are
+@@ -53,6 +59,18 @@ export interface ImagesProps extends BaseProps {
+    */
+   images: { [key: string]: ImageEntry };
+
++  /**
++   * Optional caller-owned identifier for one image registration batch. When
++   * provided, native emits exactly one sanitized terminal event after every
++   * requested bitmap replaced its placeholder in the current style, or after
++   * the batch failed or became stale.
++   */
++  registrationId?: string;
++
++  onImageRegistration?: (
++    event: NativeSyntheticEvent<ImageRegistrationEvent>,
++  ) => void;
++
+   /**
+    * Called when a layer references an image that is not present in the style. You
+    * can use this to dynamically add images on demand.
+@@ -76,7 +94,13 @@ export interface ImagesProps extends BaseProps {
+  * Use this component to add images to the map style that can be referenced by
+  * symbol layers using the `iconImage` property.
+  */
+-export const Images = ({ testID, images, onImageMissing }: ImagesProps) => {
++export const Images = ({
++  testID,
++  images,
++  registrationId,
++  onImageRegistration,
++  onImageMissing,
++}: ImagesProps) => {
+   const nativeImages = useMemo(() => {
+     const result: Record<string, NativeImageEntry> = {};
+
+@@ -105,6 +129,8 @@ export const Images = ({ testID, images, onImageMissing }: ImagesProps) => {
+     <ImagesNativeComponent
+       testID={testID}
+       images={nativeImages}
++      registrationId={registrationId}
++      onImageRegistration={onImageRegistration}
+       onImageMissing={onImageMissing}
+     />
+   );
+diff --git a/src/components/images/ImagesNativeComponent.ts b/src/components/images/ImagesNativeComponent.ts
+index 22c6cf91e9b2f8d2c62f7da7988dc2e95c86ab39..dc79956eff41645fdd86d08583c8553de3651045 100644
+--- a/src/components/images/ImagesNativeComponent.ts
++++ b/src/components/images/ImagesNativeComponent.ts
+@@ -11,6 +11,12 @@ type ImageMissingEvent = {
+   image: string;
+ };
+
++type ImageRegistrationEvent = {
++  registrationId: string;
++  status: string;
++  requestedImageCount: CodegenTypes.Int32;
++};
++
+ export type NativeImageEntry = {
+   uri: string;
+   scale?: CodegenTypes.Double;
+@@ -19,6 +25,8 @@ export type NativeImageEntry = {
+
+ export interface NativeProps extends ViewProps {
+   images?: UnsafeMixed<Record<string, NativeImageEntry>>;
++  registrationId?: string;
++  onImageRegistration?: CodegenTypes.DirectEventHandler<ImageRegistrationEvent>;
+   onImageMissing?: CodegenTypes.DirectEventHandler<ImageMissingEvent>;
+ }
+

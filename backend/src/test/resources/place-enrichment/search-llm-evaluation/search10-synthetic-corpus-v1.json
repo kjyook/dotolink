@@ -1,0 +1,37 @@
+{
+  "version": "search10-synthetic-corpus.v1",
+  "cases": [
+    {
+      "caseId": "P03-safe-stop",
+      "purpose": "A different branch and partial identity never trigger Extract, Flash Lite, or Judge."
+    },
+    {
+      "caseId": "P06-menu-price",
+      "purpose": "Representative menu coverage stays separate from exact menu-name and price preservation."
+    },
+    {
+      "caseId": "P08-coverage-loss",
+      "purpose": "FULL, PARTIAL, UNKNOWN, and BLOCKED coverage do not become one usability boolean."
+    },
+    {
+      "caseId": "P09-bounded-retry",
+      "purpose": "A retry-eligible Basic failure permits at most one deadline-bounded Advanced attempt."
+    },
+    {
+      "caseId": "P12-content-invalid",
+      "purpose": "Provider success containing only boilerplate is not usable content."
+    },
+    {
+      "caseId": "P13-wrong-target",
+      "purpose": "Explicit other-place identity is reported separately from no exact URL."
+    },
+    {
+      "caseId": "source-mismatch-fallback",
+      "purpose": "Mismatched Extract content is excluded while validated Search evidence remains available."
+    },
+    {
+      "caseId": "single-candidate-judge",
+      "purpose": "One blinded candidate is judged once without provider, model, cost, or latency labels."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+packages:
+  - 'frontend/apps/*'
+  - 'frontend/packages/*'
+engineStrict: true
+pmOnFail: error
+allowBuilds:
+  '@shopify/react-native-skia': true
+  sharp: true
+  unrs-resolver: true
+patchedDependencies:
+  '@maplibre/maplibre-react-native@11.3.6': patches/maplibre-react-native-11.3.6.patch

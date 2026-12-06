@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["places"],
+  "properties": {
+    "places": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["placeName", "address", "businessHours", "description"],
+        "properties": {
+          "placeName": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": {"type": ["string", "null"]},
+              "evidenceQuote": {"type": ["string", "null"]}
+            }
+          },
+          "address": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": {"type": ["string", "null"]},
+              "evidenceQuote": {"type": ["string", "null"]}
+            }
+          },
+          "businessHours": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": {"type": ["string", "null"]},
+              "evidenceQuote": {"type": ["string", "null"]}
+            }
+          },
+          "description": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": {"type": ["string", "null"]},
+              "evidenceQuote": {"type": ["string", "null"]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

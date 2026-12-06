@@ -1,0 +1,46 @@
+{
+  "revision": "dotolink-forest-materials-v2",
+  "generator": "OpenAI built-in image_gen; C forest-story art reference; Lanczos 256 square with alpha retained",
+  "entries": [
+    {
+      "id": "dotolink-forest-grass-v2",
+      "role": "grass",
+      "file": "grass-v2.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 1,
+      "encodedBytes": 121386,
+      "sha256": "0788fe3090f4537100046d029883130030e3b83884a02bd4a53364fde8b1c1c2"
+    },
+    {
+      "id": "dotolink-forest-canopy-light-v2",
+      "role": "canopy-light",
+      "file": "canopy-light-v2.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 4,
+      "encodedBytes": 74496,
+      "sha256": "28b9e1bb118a90e3ccadb3122cf5f7d35c71302e8b5d863a4739826f1cbc0358"
+    },
+    {
+      "id": "dotolink-forest-canopy-dark-v2",
+      "role": "canopy-dark",
+      "file": "canopy-dark-v2.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 4,
+      "encodedBytes": 57134,
+      "sha256": "29266c05feceef58e1d7dbe387f7110cb7fd8d598628885e7828f19acee92c1d"
+    },
+    {
+      "id": "dotolink-forest-shrub-v2",
+      "role": "shrub",
+      "file": "shrub-v2.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 4,
+      "encodedBytes": 55791,
+      "sha256": "efb380d00237c109bf65223e6085fd379e75ed6f7abc1be4c86bf3b53a09f609"
+    }
+  ]
+}

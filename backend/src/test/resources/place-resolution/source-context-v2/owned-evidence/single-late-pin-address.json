@@ -1,0 +1,304 @@
+{
+  "id": "single-late-pin-address",
+  "caption": "[광고] 😀 피자가 담백할 정도로 고소해요.\n1. 치즈피자\n2. 버터쿠키\n📍 달빛피자\n서울 마포구 동교로 18 2층\n영업 12:00 - 20:00",
+  "expectedPlaces": 1,
+  "expectedAddresses": 1,
+  "expectedBranches": 0,
+  "narrow": {
+    "collectionContext": {
+      "collectionRegionText": {
+        "value": null,
+        "evidenceQuote": null
+      },
+      "declaredPlaceCount": {
+        "value": null,
+        "evidenceQuote": null
+      }
+    },
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": {
+        "value": null,
+        "evidenceQuotes": []
+      },
+      "tags": []
+    },
+    "sharedPlaceClaims": [],
+    "places": [
+      {
+        "placeName": {
+          "value": "달빛피자",
+          "evidenceQuote": "달빛피자"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "addressHint": {
+          "value": "서울 마포구 동교로 18 2층",
+          "evidenceQuote": "서울 마포구 동교로 18 2층"
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "AVAILABLE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": "피자가 담백하고 고소해요.",
+          "evidenceQuotes": [
+            "피자가 담백할 정도로 고소해요."
+          ]
+        },
+        "keywords": [],
+        "mentionedItems": [
+          {
+            "type": "MENU_ITEM",
+            "text": "치즈피자",
+            "evidenceQuote": "치즈피자"
+          }
+        ],
+        "businessHours": [
+          {
+            "text": "12:00 - 20:00",
+            "evidenceQuote": "영업 12:00 - 20:00"
+          }
+        ]
+      }
+    ]
+  },
+  "broad": {
+    "collectionContext": {
+      "collectionRegionText": {
+        "value": null,
+        "evidenceQuote": null
+      },
+      "declaredPlaceCount": {
+        "value": null,
+        "evidenceQuote": null
+      }
+    },
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": {
+        "value": null,
+        "evidenceQuotes": []
+      },
+      "tags": []
+    },
+    "sharedPlaceClaims": [],
+    "places": [
+      {
+        "placeName": {
+          "value": "달빛피자",
+          "evidenceQuote": "[광고] 😀 피자가 담백할 정도로 고소해요.\n1. 치즈피자\n2. 버터쿠키\n📍 달빛피자\n서울 마포구 동교로 18 2층\n영업 12:00 - 20:00"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "addressHint": {
+          "value": "서울 마포구 동교로 18 2층",
+          "evidenceQuote": "[광고] 😀 피자가 담백할 정도로 고소해요.\n1. 치즈피자\n2. 버터쿠키\n📍 달빛피자\n서울 마포구 동교로 18 2층\n영업 12:00 - 20:00"
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "AVAILABLE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": "피자가 담백하고 고소해요.",
+          "evidenceQuotes": [
+            "피자가 담백할 정도로 고소해요."
+          ]
+        },
+        "keywords": [],
+        "mentionedItems": [
+          {
+            "type": "MENU_ITEM",
+            "text": "치즈피자",
+            "evidenceQuote": "[광고] 😀 피자가 담백할 정도로 고소해요.\n1. 치즈피자\n2. 버터쿠키\n📍 달빛피자\n서울 마포구 동교로 18 2층\n영업 12:00 - 20:00"
+          }
+        ],
+        "businessHours": [
+          {
+            "text": "12:00 - 20:00",
+            "evidenceQuote": "영업 12:00 - 20:00"
+          }
+        ]
+      }
+    ]
+  },
+  "wire": {
+    "schemaVersion": "instagram-place-candidate-resolution.v3",
+    "requestId": "req-contract-fixture",
+    "processingPolicy": "PUBLIC_URL_TRANSIENT_KAKAO_RESOLUTION_WITH_SOURCE_PRESENTATION_AND_SAVE_PROOF_V2",
+    "input": {
+      "platform": "INSTAGRAM",
+      "normalizedUrl": "https://www.instagram.com/p/Abcde12345/",
+      "inputRouteKind": "POST"
+    },
+    "access": {
+      "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+      "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+    },
+    "document": {
+      "sourceUrl": "https://www.instagram.com/p/Abcde12345/",
+      "shortcode": "Abcde12345",
+      "resolvedContentType": "POST",
+      "caption": {
+        "text": "[광고] 😀 피자가 담백할 정도로 고소해요.\n1. 치즈피자\n2. 버터쿠키\n📍 달빛피자\n서울 마포구 동교로 18 2층\n영업 12:00 - 20:00",
+        "status": "COLLECTED",
+        "omittedReason": null,
+        "byteLength": 163
+      },
+      "coverage": {
+        "overall": "PARTIAL",
+        "channels": {
+          "caption": {
+            "status": "COLLECTED",
+            "omittedReason": null
+          },
+          "body": {
+            "status": "OMITTED",
+            "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+          },
+          "visibleText": {
+            "status": "OMITTED",
+            "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+          }
+        }
+      },
+      "provenance": {
+        "method": "APIFY_ACTOR",
+        "actorId": "apify/instagram-scraper",
+        "configuredBuild": "3.1.24",
+        "returnedBuild": "3.1.24",
+        "profileVersion": "apify-instagram-caption-public-derived-cache-v1",
+        "collectedAt": "2026-08-09T00:00:00.000Z"
+      },
+      "previewImageUrl": "https://scontent.cdninstagram.com/v/t51.29350-15/synthetic.jpg?fixture=1"
+    },
+    "acquisition": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": []
+    },
+    "cleanup": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": []
+    },
+    "contextExtraction": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": [],
+      "origin": "GEMINI_CURRENT_REQUEST"
+    },
+    "collectionContext": {
+      "regionText": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "declaredPlaceCount": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "multiPlaceIntent": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    "places": [
+      {
+        "placeContextId": "pc-1",
+        "placeName": {
+          "value": "달빛피자",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "달빛피자",
+            "startCodePoint": 43,
+            "endCodePoint": 47
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": "서울 마포구 동교로 18 2층",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "서울 마포구 동교로 18 2층",
+            "startCodePoint": 48,
+            "endCodePoint": 64
+          },
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      }
+    ],
+    "saveProof": null,
+    "status": "NO_CANDIDATE",
+    "reasonCode": "NO_MATCHING_CANDIDATE",
+    "warningCodes": [],
+    "retryable": false,
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": null,
+      "tags": []
+    }
+  }
+}

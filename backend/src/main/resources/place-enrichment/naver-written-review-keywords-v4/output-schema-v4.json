@@ -1,0 +1,499 @@
+{
+  "type": "object",
+  "properties": {
+    "applicability": {
+      "type": "string",
+      "enum": [
+        "FOOD",
+        "NON_FOOD",
+        "UNKNOWN"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sourceId": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "TARGET",
+              "SAME_BRAND_OTHER_BRANCH",
+              "UNRELATED",
+              "UNKNOWN"
+            ]
+          },
+          "venueAddress": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "observedId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "relation"
+        ]
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "MENU",
+              "PRICE",
+              "PARKING",
+              "BUSINESS_HOURS",
+              "FEATURE_REVIEW"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PRESENT",
+              "PARTIAL"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "value",
+          "sourceIds"
+        ]
+      },
+      "description": "Keywords use FEATURE_REVIEW here; otherwise only genuinely unstructured requested practical values. Empty array is valid."
+    },
+    "fieldSummaries": {
+      "type": "object",
+      "properties": {
+        "MENU": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "sourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sourceIds"
+          ]
+        },
+        "PRICE": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "sourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sourceIds"
+          ]
+        },
+        "PARKING": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "sourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sourceIds"
+          ]
+        },
+        "BUSINESS_HOURS": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "sourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sourceIds"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "description": "One Korean display line per supported requested field, each with its own actual document sourceIds. Unknown fields omitted."
+    },
+    "practicalDetails": {
+      "type": "object",
+      "properties": {
+        "MENU": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "menuName": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "PRESENT",
+                  "PARTIAL"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "menuName",
+              "sourceIds"
+            ]
+          }
+        },
+        "PRICE": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "menuName": {
+                "type": "string"
+              },
+              "priceText": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "PRESENT",
+                  "PARTIAL"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "menuName",
+              "priceText",
+              "sourceIds"
+            ]
+          }
+        },
+        "PARKING": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "PRESENT",
+                  "PARTIAL"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "value",
+              "sourceIds"
+            ]
+          }
+        },
+        "BUSINESS_HOURS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "PRESENT",
+                  "PARTIAL"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "value",
+              "sourceIds"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "description": "Full supported details as objects, never strings. Keep all useful prices/conditions, not only the representative three."
+    },
+    "introductionObservations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "VENUE_FACT",
+              "REVIEW_OBSERVATION"
+            ]
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "AMENITY",
+              "SEATING",
+              "ATMOSPHERE",
+              "USAGE",
+              "VISIT_EXPERIENCE",
+              "DISTINCTIVE_FEATURE"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "topic",
+          "value",
+          "sourceIds"
+        ]
+      }
+    },
+    "photos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sourceId": {
+            "type": "string"
+          },
+          "listKind": {
+            "type": "string",
+            "enum": [
+              "TOP_PHOTOS",
+              "PHOTOS",
+              "IMAGES",
+              "IMAGE_URL"
+            ]
+          },
+          "order": {
+            "type": "integer"
+          },
+          "url": {
+            "type": "string"
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mediaType": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contentType": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "originalUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "imageUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "width": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "height": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "originalUrl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "imageUrl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "type": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "mediaType": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "contentType": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "width": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "listKind",
+          "order",
+          "url"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "applicability",
+    "sources",
+    "facts",
+    "fieldSummaries",
+    "practicalDetails",
+    "introductionObservations",
+    "photos"
+  ]
+}

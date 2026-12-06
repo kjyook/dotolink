@@ -1,0 +1,7 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": { "modules": ["PinPopWalkingRoutePermissionModule"] },
+  "android": {
+    "modules": ["expo.modules.pinpopwalkingroutepermission.PinPopWalkingRoutePermissionModule"]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "도토링크",
+    "slug": "native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/branding/app-logo.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/branding/app-logo.png",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.native",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "현재 위치를 지도에 표시하고 선택한 저장 장소까지의 도보 경로를 계산하기 위해 사용합니다."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FDEEB9",
+        "foregroundImage": "./assets/branding/app-logo.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.xnative",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      "@maplibre/maplibre-react-native"
+    ],
+    "web": {
+      "favicon": "./assets/branding/app-logo.png"
+    }
+  }
+}

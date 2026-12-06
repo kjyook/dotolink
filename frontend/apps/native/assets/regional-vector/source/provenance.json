@@ -1,0 +1,35 @@
+{
+  "acquiredDate": "2026-09-30",
+  "source": "OpenStreetMap public API snapshot",
+  "sourceBounds": [
+    127.0285,
+    37.5365,
+    127.065,
+    37.5532
+  ],
+  "detailBounds": [
+    127.0298,
+    37.53744728314696,
+    127.0642,
+    37.5526
+  ],
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "copyrightUrl": "https://www.openstreetmap.org/copyright",
+  "upstream": [
+    {
+      "file": "osm-area.osm",
+      "sha256": "a921e1445f1f394dc2585ddfb8d55569b02c3a8b15e1fe8893ea08363e061366"
+    },
+    {
+      "file": "osm-water-152336.osm",
+      "sha256": "08d72dfe0bd0c5a7d668267b6d54a71d87157f2439c1aaaffe7c42760202130a"
+    },
+    {
+      "file": "osm-water-16259781.osm",
+      "sha256": "7e223b05ea134d3cc33d0021143c12d9158f082b3143aadeb3601fcb71b3bb25"
+    }
+  ],
+  "snapshotSha256": "d8a917d38d325a1a4ed44e4886bedc28501ff2c70ebd50fcaa930dcb97368772",
+  "normalization": "OSM ways and complete multipolygons; holes preserved; invalid or incomplete geometry omitted; cropped with 0.0001 degree margin. Only geometry, public OSM ID/version, category and conservative road width retained. This is an OSM-derived database, not MapTiler data."
+}

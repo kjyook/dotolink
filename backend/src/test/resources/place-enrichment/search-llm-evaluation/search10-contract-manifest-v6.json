@@ -1,0 +1,98 @@
+{
+  "artifactVersion": "search10-select3-extract3-contract.v6",
+  "baseArtifactVersion": "place-enrichment-search-llm-judge.v5",
+  "searchRequestProfile": "search10-request-profile.v2",
+  "searchResponseGate": "search10-response-gate.v1",
+  "includePublishedDate": true,
+  "searchMetadataMapper": "search10-live-search-mapper.v3",
+  "targetSelection": "search10-name-branch-target.v3",
+  "sourceSelection": "search10-select3.v2",
+  "extractRequestProfile": "search10-extract-request.v1",
+  "extractContract": "search10-extract-fallback.v1",
+  "candidateProfile": "search10-candidate-profile.v5",
+  "candidateWireRequest": "search10-gemini-candidate-wire.v5",
+  "candidateSystem": "search10-candidate-system.v5",
+  "candidateSchema": "search10-candidate-output-schema.v2",
+  "candidatePolicy": "search10-conflict-priority-policy.v1",
+  "qualityContract": "search10-quality-loss.v1",
+  "singleCandidateJudge": "search10-single-candidate-judge.v1",
+  "candidateModel": "gemini-3.5-flash-lite",
+  "judgeModel": "gemini-3.1-pro-preview",
+  "searchResultCap": 10,
+  "searchDecompressedResponseByteCap": 33554432,
+  "selectedSourceCap": 3,
+  "basicExtractCallsPerSelectedUrl": 1,
+  "advancedExtractRetriesPerEligibleUrl": 1,
+  "defaultRetryBackoffMillis": 1000,
+  "retryEligible": [
+    "TIMEOUT",
+    "SERVER_ERROR",
+    "RATE_LIMIT"
+  ],
+  "terminalExtractFailures": [
+    "LOGIN_REQUIRED",
+    "PRIVATE_CONTENT",
+    "POLICY_BLOCKED",
+    "CHALLENGE_REQUIRED",
+    "RESPONSE_TOO_LARGE",
+    "UNSUPPORTED_CONTENT_TYPE"
+  ],
+  "selectionPriority": [
+    "FIRST_TARGET_ELIGIBLE",
+    "TARGET_ELIGIBLE_MARGINAL_FIELD_COVERAGE",
+    "REFERENCE_MARGINAL_FIELD_COVERAGE_IF_NEEDED",
+    "TARGET_ELIGIBLE_EXPLORATION_IF_STILL_MISSING",
+    "SOURCE_TIER",
+    "REQUESTED_FIELD_SIGNAL_COUNT",
+    "VALID_PUBLISHED_DATE_DESC",
+    "UNSEEN_HOST",
+    "PROVIDER_ORDER",
+    "CANONICAL_URL",
+    "SOURCE_ID"
+  ],
+  "identityRule": "base store name required; Hangul internal whitespace equivalent; target branch optional; address never gates selection",
+  "branchReferencePolicy": "when target branch is present, branch-unmarked and other-branch sources are conditional reference-only and never seed target facts, usable, or coverage",
+  "branchlessTargetPolicy": "same base-name sources from any branch are eligible; retain source branch provenance and conflicts",
+  "select3Meaning": "maximum three; stop at one or two when requested field signals are covered; never pad solely to reach three",
+  "listPageEligible": "only model recovery with no usable individual source",
+  "detailWithoutFieldKeywordEligible": true,
+  "evidenceLayerOrder": [
+    "EXTRACT",
+    "SEARCH"
+  ],
+  "conflictRule": "model-declared same-field subject and time alternatives with exact target-eligible raw quotes; preserve alternatives and actually replace the candidate value and evidence",
+  "conflictPriority": [
+    "VERIFIED_OFFICIAL",
+    "COMPARABLE_LATEST_DATE",
+    "SEARCH_SCORE",
+    "PROVIDER_ORDER"
+  ],
+  "missingDateRule": "skip date ranking unless all remaining same-tier alternatives have valid nonfuture calendar dates; support ISO, RFC1123 and epoch timestamps",
+  "officialPriorityRule": "target-store operator business registration number quoted from successful Extract only; older publication does not revoke official priority; no platform owner, guessed tier, title, score or other branch",
+  "sameSourceConflictRule": "incompatible same-period alternatives within the winning source remain unresolved; never use model array order",
+  "parkingEquivalence": [
+    "주차 없음",
+    "주차 불가능"
+  ],
+  "representativeMenuCap": 3,
+  "representativeMenuUnit": "distinct dish type; size or serving-count variants count as one",
+  "inputLimitRecovery": false,
+  "outputLimitRecoveryGroups": [
+    "FEATURES_REVIEWS",
+    "MENU_PRICES",
+    "PARKING_HOURS"
+  ],
+  "judgeMaximumCalls": 1,
+  "judgeRetry": false,
+  "judgeRepair": false,
+  "judgeFallback": false,
+  "correctnessAuthorities": [
+    "INDEPENDENT_GROUND_TRUTH",
+    "CHAT_AGENT_RAW_REVIEW"
+  ],
+  "ownerFinalApproval": "separate report-based quality, cost and latency decision",
+  "judgeOnlyCorrectness": "UNSCORABLE",
+  "selectionRecovery": "search10-source-selection-recovery.v1",
+  "selectionRecoveryMaximumCalls": 1,
+  "selectionRecoveryEvidence": "exact owner source IDs and quotes; model alias and page-kind judgment is not proven semantic correctness"
+}

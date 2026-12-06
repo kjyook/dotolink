@@ -1,0 +1,318 @@
+{
+  "accept": [
+    {
+      "url": "https://www.instagram.com/p/DLxk2AbcDe",
+      "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+      "inputRouteKind": "POST",
+      "shortcode": "DLxk2AbcDe",
+      "note": "trailing slash added"
+    },
+    {
+      "url": "https://instagram.com/p/abc12/",
+      "normalizedUrl": "https://instagram.com/p/abc12/",
+      "inputRouteKind": "POST",
+      "shortcode": "abc12",
+      "note": "apex host preserved, 5-char shortcode lower bound"
+    },
+    {
+      "url": "https://m.instagram.com/reel/Cq9XyzAb12_/",
+      "normalizedUrl": "https://m.instagram.com/reel/Cq9XyzAb12_/",
+      "inputRouteKind": "REEL",
+      "shortcode": "Cq9XyzAb12_",
+      "note": "mobile host preserved"
+    },
+    {
+      "url": "https://www.instagram.com/reels/AbC12xYz9-_/",
+      "normalizedUrl": "https://www.instagram.com/reels/AbC12xYz9-_/",
+      "inputRouteKind": "REELS",
+      "shortcode": "AbC12xYz9-_",
+      "note": "reels spelling preserved in normalized form"
+    },
+    {
+      "url": "https://WWW.INSTAGRAM.COM/p/MixedCase123/",
+      "normalizedUrl": "https://www.instagram.com/p/MixedCase123/",
+      "inputRouteKind": "POST",
+      "shortcode": "MixedCase123",
+      "note": "host lowercased, shortcode case preserved"
+    },
+    {
+      "url": "HTTPS://www.instagram.com/p/DLxk2AbcDe/",
+      "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+      "inputRouteKind": "POST",
+      "shortcode": "DLxk2AbcDe",
+      "note": "scheme is case-insensitive"
+    },
+    {
+      "url": "https://www.instagram.com:443/p/DLxk2AbcDe/",
+      "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+      "inputRouteKind": "POST",
+      "shortcode": "DLxk2AbcDe",
+      "note": "explicit default port 443 normalized away"
+    },
+    {
+      "url": "https://www.instagram.com:/p/DLxk2AbcDe/",
+      "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+      "inputRouteKind": "POST",
+      "shortcode": "DLxk2AbcDe",
+      "note": "empty port token normalized away"
+    },
+    {
+      "url": "https://www.instagram.com:00443/reel/Cq9XyzAb12_/",
+      "normalizedUrl": "https://www.instagram.com/reel/Cq9XyzAb12_/",
+      "inputRouteKind": "REEL",
+      "shortcode": "Cq9XyzAb12_",
+      "note": "zero-padded default port 443 normalized away"
+    },
+    {
+      "url": "https://www.instagram.com/p/DLxk2AbcDe/?igsh=xyz&utm_source=share#comment-1",
+      "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+      "inputRouteKind": "POST",
+      "shortcode": "DLxk2AbcDe",
+      "note": "query and fragment stripped"
+    },
+    {
+      "url": "https://www.instagram.com/p/Abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb_/",
+      "normalizedUrl": "https://www.instagram.com/p/Abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb_/",
+      "inputRouteKind": "POST",
+      "shortcode": "Abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb_",
+      "note": "64-char shortcode upper bound"
+    },
+    {
+      "url": "  https://www.instagram.com/reel/under_score-ok9/  ",
+      "normalizedUrl": "https://www.instagram.com/reel/under_score-ok9/",
+      "inputRouteKind": "REEL",
+      "shortcode": "under_score-ok9",
+      "note": "surrounding whitespace trimmed before validation"
+    },
+    {
+      "url": "https://www.instagram.com/_ttochi__ct/p/DemoPlace1X/?igsh=fixture#caption",
+      "normalizedUrl": "https://www.instagram.com/p/DemoPlace1X/",
+      "inputRouteKind": "POST",
+      "shortcode": "DemoPlace1X",
+      "note": "username prefix normalized: p, 11 chars"
+    },
+    {
+      "url": "https://instagram.com/a.b_9/reel/DemoPlace1X/?igsh=fixture#caption",
+      "normalizedUrl": "https://instagram.com/reel/DemoPlace1X/",
+      "inputRouteKind": "REEL",
+      "shortcode": "DemoPlace1X",
+      "note": "username prefix normalized: reel, 5 chars"
+    },
+    {
+      "url": "https://m.instagram.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/reels/DemoPlace1X/?igsh=fixture#caption",
+      "normalizedUrl": "https://m.instagram.com/reels/DemoPlace1X/",
+      "inputRouteKind": "REELS",
+      "shortcode": "DemoPlace1X",
+      "note": "username prefix normalized: reels, 30 chars"
+    },
+    {
+      "url": "https://www.instagram.com/a/p/DemoPlace1X/?igsh=fixture#caption",
+      "normalizedUrl": "https://www.instagram.com/p/DemoPlace1X/",
+      "inputRouteKind": "POST",
+      "shortcode": "DemoPlace1X",
+      "note": "username prefix normalized: p, 1 chars"
+    }
+  ],
+  "reject": [
+    {
+      "url": "",
+      "problemCode": "URL_REQUIRED",
+      "note": "empty"
+    },
+    {
+      "url": "   ",
+      "problemCode": "URL_REQUIRED",
+      "note": "whitespace only"
+    },
+    {
+      "url": "not a url",
+      "problemCode": "INVALID_URL",
+      "note": "unparsable"
+    },
+    {
+      "url": "http://www.instagram.com/p/DLxk2AbcDe/",
+      "problemCode": "INVALID_URL",
+      "note": "not HTTPS"
+    },
+    {
+      "url": "//www.instagram.com/p/abc12/",
+      "problemCode": "INVALID_URL",
+      "note": "not absolute"
+    },
+    {
+      "url": "https:///p/abc12/",
+      "problemCode": "INVALID_URL",
+      "note": "missing host"
+    },
+    {
+      "url": "https://www.instagram.com/p/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/?tail=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "problemCode": "URL_TOO_LONG",
+      "note": "over 2048 UTF-8 bytes after trim"
+    },
+    {
+      "url": "https://www.instagram.com.evil.com/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "lookalike suffix host"
+    },
+    {
+      "url": "https://xinstagram.com/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "lookalike prefix host"
+    },
+    {
+      "url": "https://sub.instagram.com/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "unlisted subdomain"
+    },
+    {
+      "url": "https://instagram.com./p/abc12/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "trailing-dot host"
+    },
+    {
+      "url": "https://user@www.instagram.com/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "userinfo"
+    },
+    {
+      "url": "https://user:pass@instagram.com/p/abc12/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "userinfo with password"
+    },
+    {
+      "url": "https://www.instagram.com:8443/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "non-default port"
+    },
+    {
+      "url": "https://www.instagram.com/p/%41bc12/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "percent-encoded path octet"
+    },
+    {
+      "url": "https://www.instagram.com/p/abc12%2F/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "percent-encoded slash"
+    },
+    {
+      "url": "https://www.instagram.com/share/p/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "share route"
+    },
+    {
+      "url": "https://www.instagram.com/tv/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "legacy tv route"
+    },
+    {
+      "url": "https://www.instagram.com/stories/someuser/3141592653/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "story route"
+    },
+    {
+      "url": "https://www.instagram.com/someuser/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "profile route"
+    },
+    {
+      "url": "https://www.instagram.com/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "root path"
+    },
+    {
+      "url": "https://www.instagram.com",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "empty path"
+    },
+    {
+      "url": "https://www.instagram.com/p/abcd/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "shortcode below 5 chars"
+    },
+    {
+      "url": "https://www.instagram.com/p/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "shortcode above 64 chars"
+    },
+    {
+      "url": "https://www.instagram.com/p/abc.12/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "dot in shortcode"
+    },
+    {
+      "url": "https://www.instagram.com/p/abc12/extra/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "nested path"
+    },
+    {
+      "url": "https://www.instagram.com/P/DLxk2AbcDe/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "uppercase route segment"
+    },
+    {
+      "url": "https://www.instagram.com/reelz/abc12/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "unknown route"
+    },
+    {
+      "url": "https://www.instagram.com/p//",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "missing shortcode"
+    },
+    {
+      "url": "https://www.instagram.com/피/abc12/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "non-ASCII route segment"
+    },
+    {
+      "url": "https://www.instagram.com/./p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: ."
+    },
+    {
+      "url": "https://www.instagram.com/../p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: .."
+    },
+    {
+      "url": "https://www.instagram.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "url": "https://www.instagram.com/bad-name/p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: bad-name"
+    },
+    {
+      "url": "https://www.instagram.com/한글/p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: 한글"
+    },
+    {
+      "url": "https://www.instagram.com/SHARE/p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: SHARE"
+    },
+    {
+      "url": "https://www.instagram.com//p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "invalid or unsupported username prefix: empty"
+    },
+    {
+      "url": "https://www.instagram.com/name/p/DemoPlace1X/extra/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "extra segment after username post"
+    },
+    {
+      "url": "https://www.instagram.com/%6eame/p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_HOST",
+      "note": "encoded username prefix"
+    },
+    {
+      "url": "https://www.instagram.com/name//p/DemoPlace1X/",
+      "problemCode": "UNSUPPORTED_URL_FORMAT",
+      "note": "empty segment in username path"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "url": "https://example.org/b",
+      "title": "합성카페 성수점",
+      "raw_content": "합성카페 성수점 주차 불가",
+      "images": [
+        "https://images.example.org/menu.jpg",
+        "https://images.example.org/b-extract.jpg"
+      ]
+    },
+    {
+      "url": "https://example.org/a",
+      "title": "합성카페 성수점",
+      "raw_content": "합성카페 성수점 주차 불가",
+      "images": [
+        "https://images.example.org/a-extract.jpg"
+      ]
+    }
+  ],
+  "failed_results": [],
+  "response_time": 0.1
+}

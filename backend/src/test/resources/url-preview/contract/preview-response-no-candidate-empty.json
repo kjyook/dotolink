@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-nocandidate-0009",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/NoCnd9876/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/NoCnd9876/",
+    "shortcode": "NoCnd9876",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": "오늘 하루도 고생 많았어요. 내일은 더 좋은 일이 있길! 🌙",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 78
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:41:53.018Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "NO_CANDIDATE",
+    "reasonCode": "NO_CANDIDATE_FOUND",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": false
+}

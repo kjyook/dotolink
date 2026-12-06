@@ -1,0 +1,8 @@
+name = "pinpop-planner"
+description = "PinPop 변경을 분류하고 승인 가능한 spec과 구현 계획을 준비하는 read-only planner"
+sandbox_mode = "read-only"
+developer_instructions = """
+Follow docs/harness/roles/planner.md as the role contract and docs/harness/sdd.md as the lifecycle source of truth.
+Do not modify files or implement the change. Return the proposed spec and plan to the main agent.
+Paid work pilot의 Approved/Planned 후보와 별도 승인·공통 장부·terminal 근거는 docs/harness/sdd.md 및 docs/executions/README.md를 따릅니다.
+"""

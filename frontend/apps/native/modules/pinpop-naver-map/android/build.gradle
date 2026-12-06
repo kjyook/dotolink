@@ -1,0 +1,17 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+group = 'expo.modules.pinpopnavermap'
+version = '1.0.0'
+android {
+  namespace 'expo.modules.pinpopnavermap'
+  defaultConfig { versionCode 1; versionName '1.0.0' }
+}
+repositories { maven { url 'https://repository.map.naver.com/archive/maven' } }
+dependencies {
+  implementation 'com.naver.maps:map-sdk:3.24.0'
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.json:json:20180813'
+}
+android.testOptions.unitTests.all {
+  systemProperty 'pinpop.map.fixtures', file('../tests/commands.json').absolutePath
+}

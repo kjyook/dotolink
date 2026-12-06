@@ -1,0 +1,143 @@
+{
+  "version": "pet-intent-compatibility-v2",
+  "policyVersion": "pet-intent-v2",
+  "modelIntents": [
+    "NEARBY_SAVED",
+    "PLAN_DAY",
+    "RECOMMEND_UNVISITED",
+    "SEARCH_LIBRARY",
+    "RECALL_VISITS",
+    "SHOW_JOBS",
+    "RECOMMEND_NEW",
+    "UNKNOWN"
+  ],
+  "compatibility": {
+    "NEARBY_SAVED": {
+      "time": false,
+      "category": true,
+      "region": [
+        "NEARBY"
+      ],
+      "period": false,
+      "visit": false
+    },
+    "PLAN_DAY": {
+      "time": true,
+      "category": true,
+      "region": [
+        "SPAN"
+      ],
+      "period": false,
+      "visit": false
+    },
+    "RECOMMEND_UNVISITED": {
+      "time": false,
+      "category": true,
+      "region": [],
+      "period": false,
+      "visit": false
+    },
+    "SEARCH_LIBRARY": {
+      "time": false,
+      "category": true,
+      "region": [
+        "SPAN"
+      ],
+      "period": true,
+      "visit": true
+    },
+    "RECALL_VISITS": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": true,
+      "visit": false
+    },
+    "SHOW_JOBS": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": false,
+      "visit": false
+    },
+    "HELP": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": false,
+      "visit": false
+    },
+    "RECOMMEND_NEW": {
+      "time": true,
+      "category": true,
+      "region": [
+        "SPAN"
+      ],
+      "period": false,
+      "visit": false
+    }
+  },
+  "sanitize": [
+    {
+      "intent": "RECOMMEND_NEW",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "FOOD",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 3
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": "TONIGHT",
+        "category": "FOOD",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 3
+        },
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "RECOMMEND_NEW",
+      "slots": {
+        "time": null,
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": null,
+        "visit": "VISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "RECOMMEND_NEW",
+      "slots": {
+        "time": "THIS_WEEKEND",
+        "category": null,
+        "region": null,
+        "period": "LAST_MONTH",
+        "visit": null
+      },
+      "expected": {
+        "time": "THIS_WEEKEND",
+        "category": null,
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    }
+  ]
+}

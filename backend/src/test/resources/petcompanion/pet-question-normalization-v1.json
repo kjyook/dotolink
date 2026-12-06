@@ -1,0 +1,419 @@
+{
+  "version": "pet-question-normalization-v1",
+  "policyVersion": "pet-intent-v1",
+  "normalization": [
+    {
+      "name": "plain",
+      "input": "\uADFC\uCC98 \uCE74\uD398 \uC5B4\uB514 \uC788\uC5B4?",
+      "output": "\uADFC\uCC98 \uCE74\uD398 \uC5B4\uB514 \uC788\uC5B4?"
+    },
+    {
+      "name": "collapse-and-trim",
+      "input": "  \uC624\uB298   \uC800\uB141\t\uB9DB\uC9D1\n\uCD94\uCC9C\uD574\uC918  ",
+      "output": "\uC624\uB298 \uC800\uB141 \uB9DB\uC9D1 \uCD94\uCC9C\uD574\uC918"
+    },
+    {
+      "name": "nfc-compose",
+      "input": "\u1100\u1161\u11A8 \uCE74\uD398",
+      "output": "\uAC01 \uCE74\uD398"
+    },
+    {
+      "name": "nfc-angstrom",
+      "input": "\u212B \uC804\uC2DC",
+      "output": "\u00C5 \uC804\uC2DC"
+    },
+    {
+      "name": "ideographic-space",
+      "input": "\uC131\uC218\u3000\uCE74\uD398",
+      "output": "\uC131\uC218 \uCE74\uD398"
+    },
+    {
+      "name": "no-break-space",
+      "input": "\u00A0\uC548 \uAC00\uBCF8 \uACF3\u00A0",
+      "output": "\uC548 \uAC00\uBCF8 \uACF3"
+    },
+    {
+      "name": "line-separator",
+      "input": "\uC9C0\uB09C\uC8FC\uC5D0\u2028\uAC14\uB358 \uACF3",
+      "output": "\uC9C0\uB09C\uC8FC\uC5D0 \uAC14\uB358 \uACF3"
+    },
+    {
+      "name": "next-line-is-white-space",
+      "input": "\uCE74\uD398\u0085\uCD94\uCC9C",
+      "output": "\uCE74\uD398 \uCD94\uCC9C"
+    },
+    {
+      "name": "carriage-return-line-feed",
+      "input": "\r\n\uC774\uBC88 \uC8FC\uB9D0 \uC131\uC218\uC5D0\uC11C \uB370\uC774\uD2B8 \uCF54\uC2A4 \uC9DC\uC918\r\n",
+      "output": "\uC774\uBC88 \uC8FC\uB9D0 \uC131\uC218\uC5D0\uC11C \uB370\uC774\uD2B8 \uCF54\uC2A4 \uC9DC\uC918"
+    },
+    {
+      "name": "fullwidth-not-folded",
+      "input": "\uFF23\uFF41\uFF46\uFF45",
+      "output": "\uFF23\uFF41\uFF46\uFF45"
+    },
+    {
+      "name": "chip-recommend-unvisited",
+      "input": "\uC548 \uAC00\uBCF8 \uACF3 \uC911\uC5D0 \uCD94\uCC9C\uBC1B\uAE30",
+      "output": "\uC548 \uAC00\uBCF8 \uACF3 \uC911\uC5D0 \uCD94\uCC9C\uBC1B\uAE30"
+    },
+    {
+      "name": "max-200",
+      "input": "\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00",
+      "output": "\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00"
+    },
+    {
+      "name": "max-200-astral",
+      "input": "\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00",
+      "output": "\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00\uD83D\uDE00"
+    },
+    {
+      "name": "over-200",
+      "input": "\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00",
+      "output": null
+    },
+    {
+      "name": "over-200-after-trim-is-fine",
+      "input": " \uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00 ",
+      "output": "\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00\uAC00"
+    },
+    {
+      "name": "empty",
+      "input": "",
+      "output": null
+    },
+    {
+      "name": "white-space-only",
+      "input": " \t\u3000\n ",
+      "output": null
+    },
+    {
+      "name": "zero-width-space",
+      "input": "\uCE74\uD398\u200B\uCD94\uCC9C",
+      "output": null
+    },
+    {
+      "name": "byte-order-mark",
+      "input": "\uFEFF\uCE74\uD398",
+      "output": null
+    },
+    {
+      "name": "soft-hyphen",
+      "input": "\uCE74\u00ADpe",
+      "output": null
+    },
+    {
+      "name": "nul",
+      "input": "\uCE74\uD398\u0000",
+      "output": null
+    },
+    {
+      "name": "escape-control",
+      "input": "\uCE74\uD398\u001b[0m",
+      "output": null
+    },
+    {
+      "name": "delete-control",
+      "input": "\uCE74\uD398\u007F",
+      "output": null
+    },
+    {
+      "name": "lone-high-surrogate",
+      "input": "\ud800\uCE74\uD398",
+      "output": null
+    },
+    {
+      "name": "lone-low-surrogate",
+      "input": "\uCE74\uD398\udc00",
+      "output": null
+    }
+  ],
+  "sanitize": [
+    {
+      "intent": "NEARBY_SAVED",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "NEARBY_SAVED",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "PLAN_DAY",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "PLAN_DAY",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "RECOMMEND_UNVISITED",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "RECOMMEND_UNVISITED",
+      "slots": {
+        "time": null,
+        "category": null,
+        "region": null,
+        "period": null,
+        "visit": null
+      },
+      "expected": {
+        "time": null,
+        "category": null,
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "SEARCH_LIBRARY",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      }
+    },
+    {
+      "intent": "SEARCH_LIBRARY",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": "CAFE",
+        "region": null,
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      }
+    },
+    {
+      "intent": "RECALL_VISITS",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": null,
+        "region": null,
+        "period": "LAST_WEEK",
+        "visit": null
+      }
+    },
+    {
+      "intent": "SHOW_JOBS",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "SPAN",
+          "start": 0,
+          "end": 2
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": null,
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    },
+    {
+      "intent": "HELP",
+      "slots": {
+        "time": "TONIGHT",
+        "category": "CAFE",
+        "region": {
+          "kind": "NEARBY"
+        },
+        "period": "LAST_WEEK",
+        "visit": "UNVISITED"
+      },
+      "expected": {
+        "time": null,
+        "category": null,
+        "region": null,
+        "period": null,
+        "visit": null
+      }
+    }
+  ],
+  "compatibility": {
+    "NEARBY_SAVED": {
+      "time": false,
+      "category": true,
+      "region": [
+        "NEARBY"
+      ],
+      "period": false,
+      "visit": false
+    },
+    "PLAN_DAY": {
+      "time": true,
+      "category": true,
+      "region": [
+        "SPAN"
+      ],
+      "period": false,
+      "visit": false
+    },
+    "RECOMMEND_UNVISITED": {
+      "time": false,
+      "category": true,
+      "region": [],
+      "period": false,
+      "visit": false
+    },
+    "SEARCH_LIBRARY": {
+      "time": false,
+      "category": true,
+      "region": [
+        "SPAN"
+      ],
+      "period": true,
+      "visit": true
+    },
+    "RECALL_VISITS": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": true,
+      "visit": false
+    },
+    "SHOW_JOBS": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": false,
+      "visit": false
+    },
+    "HELP": {
+      "time": false,
+      "category": false,
+      "region": [],
+      "period": false,
+      "visit": false
+    }
+  }
+}

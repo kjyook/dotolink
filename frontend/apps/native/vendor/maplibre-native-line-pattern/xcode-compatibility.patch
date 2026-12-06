@@ -1,0 +1,23 @@
+diff --git a/platform/ios/BUILD.bazel b/platform/ios/BUILD.bazel
+index a1aa24b2..61985993 100644
+--- a/platform/ios/BUILD.bazel
++++ b/platform/ios/BUILD.bazel
+@@ -159 +159 @@ apple_xcframework(
+-    minimum_os_versions = {"ios": "12.0"},
++    minimum_os_versions = {"ios": "15.0"},
+diff --git a/platform/ios/test/common/BUILD.bazel b/platform/ios/test/common/BUILD.bazel
+index 1d796ee9..18c5ea66 100644
+--- a/platform/ios/test/common/BUILD.bazel
++++ b/platform/ios/test/common/BUILD.bazel
+@@ -45,2 +45 @@ ios_application(
+-    minimum_os_version = "13.0",
+-    provisioning_profile = "//platform/ios:xcode_profile",
++    minimum_os_version = "15.0",
+diff --git a/render-test/ios/BUILD.bazel b/render-test/ios/BUILD.bazel
+index d691a16d..51724f31 100644
+--- a/render-test/ios/BUILD.bazel
++++ b/render-test/ios/BUILD.bazel
+@@ -55,2 +55 @@ ios_unit_test(
+-    minimum_os_version = "13.0",
+-    provisioning_profile = "//platform/ios:xcode_profile",
++    minimum_os_version = "15.0",

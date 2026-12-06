@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "tag": "ios-v6.26.0",
+    "commit": "29f90974f05991752f8c40354ed8adc73b116b52"
+  },
+  "files": {
+    "rendererPatchSha256": "861f731881067487ec95da599d108dce470fe6cf60d86f79834185d950d92c52",
+    "compatibilityPatchSha256": "59d8ca5999ff3b773c523e966ddab5a78aeb9283010b768ca9244962c3031b5e",
+    "licenseSha256": "88adc1c42d7b0656580d8f42d81fc0f6ec1ab12417b68c7d3a20598d9bbcea19",
+    "packageTemplateSha256": "5838272736d15735780fd30635cdaf3eef6ff87bd2b1e4a95dbfa83b61a17ea8",
+    "fixturesSha256": "28ce4c7a1baff238ae3b93e14da8eedf099ed8ccc51c761f289b95d11ad2595c",
+    "negativeTestsSha256": "c7f5a89343197cba9262c434eff7c2231f69e69ac605f9da0551ce1bcbebb04f",
+    "buildScriptSha256": "b72926cc12e359702a03f1567970c9117d861d067a89bed84fb26ed6b02689e7",
+    "verifyScriptSha256": "823946d1da7dc12bd6188e409f2600a1a42d1ee1ccd21ab012f95aba859eeb7b"
+  },
+  "archive": {
+    "name": "MapLibre.xcframework.zip",
+    "bytes": 11298215,
+    "sha256": "87405b03483cb24fea3138ca48ab9b2e3008948ed7057eb667e2dc2b56828ab7",
+    "entryCount": 273,
+    "entryNamesSha256": "1a7e5cc185fe8a3ddd99099b1791ba6a7494c749c9b502d4ac9bb23e15ef1387",
+    "slices": [
+      {
+        "identifier": "ios-arm64",
+        "architectures": [
+          "arm64"
+        ],
+        "buildVersions": [
+          {
+            "arch": "arm64",
+            "platform": "IOS",
+            "minos": "15.0",
+            "sdk": "27.0"
+          }
+        ],
+        "binarySha256": "441a81b4b5821ff399d727f637f1e568619f53c37a6e7193c614dbd17f9b8016",
+        "framework": {
+          "count": 135,
+          "sha256": "cf635a287aeb5d1f764a8619d714a918de07c22b30225e28d2b8e058eb4c4361"
+        }
+      },
+      {
+        "identifier": "ios-arm64_x86_64-simulator",
+        "architectures": [
+          "arm64",
+          "x86_64"
+        ],
+        "buildVersions": [
+          {
+            "arch": "arm64",
+            "platform": "IOSSIMULATOR",
+            "minos": "15.0",
+            "sdk": "27.0"
+          },
+          {
+            "arch": "x86_64",
+            "platform": "IOSSIMULATOR",
+            "minos": "15.0",
+            "sdk": "27.0"
+          }
+        ],
+        "binarySha256": "df4c0bb393d47fd68ee021843217b27f264d982817002bc2f76583f169f19ccc",
+        "framework": {
+          "count": 135,
+          "sha256": "15905405d4e7c9c69cd06f402dfa82ab9902429a185d458138f91e0b6afa8060"
+        }
+      }
+    ]
+  },
+  "build": {
+    "command": "bazel build -c opt --config=macos //platform/ios:MapLibre.dynamic",
+    "rendererBackend": "drawable/OpenGL",
+    "bazel": "bazel 8.5.0",
+    "xcode": "Xcode 27.0\nBuild version 27A266a",
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "iphoneosSdk": "27.0",
+    "iphonesimulatorSdk": "27.0",
+    "minimumIOSSupportClaim": null
+  }
+}

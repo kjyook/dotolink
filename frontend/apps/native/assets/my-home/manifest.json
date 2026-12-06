@@ -1,0 +1,2707 @@
+{
+  "catalogVersion": "my-home-v1",
+  "artworkStatus": "OWNER_ACCEPTED",
+  "avatarRendering": "complete-image",
+  "avatarCanvas": [
+    512,
+    512
+  ],
+  "roomCanvas": [
+    1024,
+    768
+  ],
+  "maxLayers": 24,
+  "roomSlots": {
+    "floor": [
+      220,
+      535,
+      520,
+      175
+    ],
+    "lighting": [
+      727,
+      250,
+      190,
+      330
+    ],
+    "resting": [
+      130,
+      405,
+      295,
+      235
+    ],
+    "shelf": [
+      458,
+      323,
+      215,
+      200
+    ],
+    "greenery": [
+      819,
+      430,
+      165,
+      190
+    ]
+  },
+  "roomAvatarRect": [
+    468,
+    425,
+    245,
+    245
+  ],
+  "items": {
+    "body.acorn": {
+      "id": "body.acorn",
+      "category": "BODY",
+      "slot": "body",
+      "name": "도토리",
+      "thumbnail": "body.acorn.thumbnail",
+      "layers": []
+    },
+    "body.chestnut": {
+      "id": "body.chestnut",
+      "category": "BODY",
+      "slot": "body",
+      "name": "밤톨",
+      "thumbnail": "body.chestnut.thumbnail",
+      "layers": []
+    },
+    "body.milk-cream": {
+      "id": "body.milk-cream",
+      "category": "BODY",
+      "slot": "body",
+      "name": "우유크림",
+      "thumbnail": "body.milk-cream.thumbnail",
+      "layers": []
+    },
+    "body.black-sesame": {
+      "id": "body.black-sesame",
+      "category": "BODY",
+      "slot": "body",
+      "name": "흑임자",
+      "thumbnail": "body.black-sesame.thumbnail",
+      "layers": []
+    },
+    "body.cookie-patches": {
+      "id": "body.cookie-patches",
+      "category": "BODY",
+      "slot": "body",
+      "name": "얼룩쿠키",
+      "thumbnail": "body.cookie-patches.thumbnail",
+      "layers": []
+    },
+    "body.honey-butter": {
+      "id": "body.honey-butter",
+      "category": "BODY",
+      "slot": "body",
+      "name": "꿀버터",
+      "thumbnail": "body.honey-butter.thumbnail",
+      "layers": []
+    },
+    "body.strawberry-milk": {
+      "id": "body.strawberry-milk",
+      "category": "BODY",
+      "slot": "body",
+      "name": "딸기우유",
+      "thumbnail": "body.strawberry-milk.thumbnail",
+      "layers": []
+    },
+    "body.mint-choco": {
+      "id": "body.mint-choco",
+      "category": "BODY",
+      "slot": "body",
+      "name": "민트초코",
+      "thumbnail": "body.mint-choco.thumbnail",
+      "layers": []
+    },
+    "body.blueberry": {
+      "id": "body.blueberry",
+      "category": "BODY",
+      "slot": "body",
+      "name": "블루베리",
+      "thumbnail": "body.blueberry.thumbnail",
+      "layers": []
+    },
+    "body.matcha-forest": {
+      "id": "body.matcha-forest",
+      "category": "BODY",
+      "slot": "body",
+      "name": "말차숲",
+      "thumbnail": "body.matcha-forest.thumbnail",
+      "layers": []
+    },
+    "body.autumn-maple": {
+      "id": "body.autumn-maple",
+      "category": "BODY",
+      "slot": "body",
+      "name": "단풍",
+      "thumbnail": "body.autumn-maple.thumbnail",
+      "layers": []
+    },
+    "body.starry-night": {
+      "id": "body.starry-night",
+      "category": "BODY",
+      "slot": "body",
+      "name": "별밤",
+      "thumbnail": "body.starry-night.thumbnail",
+      "layers": []
+    },
+    "outfit.moonlight-pajamas": {
+      "id": "outfit.moonlight-pajamas",
+      "category": "OUTFIT",
+      "slot": "outfit",
+      "name": "달빛파자마",
+      "thumbnail": "outfit.moonlight-pajamas.thumbnail",
+      "layers": []
+    },
+    "outfit.honey-bear": {
+      "id": "outfit.honey-bear",
+      "category": "OUTFIT",
+      "slot": "outfit",
+      "name": "꿀곰후드잠옷",
+      "thumbnail": "outfit.honey-bear.thumbnail",
+      "layers": []
+    },
+    "outfit.cloud-bunny": {
+      "id": "outfit.cloud-bunny",
+      "category": "OUTFIT",
+      "slot": "outfit",
+      "name": "구름토끼후드잠옷",
+      "thumbnail": "outfit.cloud-bunny.thumbnail",
+      "layers": []
+    },
+    "furniture.lamp": {
+      "id": "furniture.lamp",
+      "category": "FURNITURE",
+      "slot": "lighting",
+      "name": "램프",
+      "thumbnail": "furniture.lamp.thumbnail",
+      "layers": [
+        "furniture.lamp"
+      ]
+    },
+    "furniture.plant": {
+      "id": "furniture.plant",
+      "category": "FURNITURE",
+      "slot": "greenery",
+      "name": "화분",
+      "thumbnail": "furniture.plant.thumbnail",
+      "layers": [
+        "furniture.plant"
+      ]
+    },
+    "furniture.bookshelf": {
+      "id": "furniture.bookshelf",
+      "category": "FURNITURE",
+      "slot": "shelf",
+      "name": "책장",
+      "thumbnail": "furniture.bookshelf.thumbnail",
+      "layers": [
+        "furniture.bookshelf"
+      ]
+    },
+    "furniture.bed": {
+      "id": "furniture.bed",
+      "category": "FURNITURE",
+      "slot": "resting",
+      "name": "침대",
+      "thumbnail": "furniture.bed.thumbnail",
+      "layers": [
+        "furniture.bed"
+      ]
+    },
+    "furniture.rug": {
+      "id": "furniture.rug",
+      "category": "FURNITURE",
+      "slot": "floor",
+      "name": "러그",
+      "thumbnail": "furniture.rug.thumbnail",
+      "layers": [
+        "furniture.rug"
+      ]
+    },
+    "furniture.hideaway": {
+      "id": "furniture.hideaway",
+      "category": "FURNITURE",
+      "slot": "resting",
+      "name": "아지트",
+      "thumbnail": "furniture.hideaway.thumbnail",
+      "layers": [
+        "furniture.hideaway"
+      ]
+    },
+    "theme.cozy": {
+      "id": "theme.cozy",
+      "category": "THEME",
+      "slot": "theme",
+      "name": "포근한 내 집",
+      "thumbnail": "theme.cozy.thumbnail",
+      "layers": [
+        "theme.cozy"
+      ]
+    },
+    "theme.sunny-forest": {
+      "id": "theme.sunny-forest",
+      "category": "THEME",
+      "slot": "theme",
+      "name": "햇살 숲",
+      "thumbnail": "theme.sunny-forest.thumbnail",
+      "layers": [
+        "theme.sunny-forest"
+      ]
+    },
+    "theme.starry-forest": {
+      "id": "theme.starry-forest",
+      "category": "THEME",
+      "slot": "theme",
+      "name": "별밤 숲",
+      "thumbnail": "theme.starry-forest.thumbnail",
+      "layers": [
+        "theme.starry-forest"
+      ]
+    }
+  },
+  "avatars": {
+    "body.acorn|-": "avatar.acorn.none",
+    "body.acorn|outfit.moonlight-pajamas": "avatar.acorn.moonlight-pajamas",
+    "body.acorn|outfit.honey-bear": "avatar.acorn.honey-bear",
+    "body.acorn|outfit.cloud-bunny": "avatar.acorn.cloud-bunny",
+    "body.chestnut|-": "avatar.chestnut.none",
+    "body.chestnut|outfit.moonlight-pajamas": "avatar.chestnut.moonlight-pajamas",
+    "body.chestnut|outfit.honey-bear": "avatar.chestnut.honey-bear",
+    "body.chestnut|outfit.cloud-bunny": "avatar.chestnut.cloud-bunny",
+    "body.milk-cream|-": "avatar.milk-cream.none",
+    "body.milk-cream|outfit.moonlight-pajamas": "avatar.milk-cream.moonlight-pajamas",
+    "body.milk-cream|outfit.honey-bear": "avatar.milk-cream.honey-bear",
+    "body.milk-cream|outfit.cloud-bunny": "avatar.milk-cream.cloud-bunny",
+    "body.black-sesame|-": "avatar.black-sesame.none",
+    "body.black-sesame|outfit.moonlight-pajamas": "avatar.black-sesame.moonlight-pajamas",
+    "body.black-sesame|outfit.honey-bear": "avatar.black-sesame.honey-bear",
+    "body.black-sesame|outfit.cloud-bunny": "avatar.black-sesame.cloud-bunny",
+    "body.cookie-patches|-": "avatar.cookie-patches.none",
+    "body.cookie-patches|outfit.moonlight-pajamas": "avatar.cookie-patches.moonlight-pajamas",
+    "body.cookie-patches|outfit.honey-bear": "avatar.cookie-patches.honey-bear",
+    "body.cookie-patches|outfit.cloud-bunny": "avatar.cookie-patches.cloud-bunny",
+    "body.honey-butter|-": "avatar.honey-butter.none",
+    "body.honey-butter|outfit.moonlight-pajamas": "avatar.honey-butter.moonlight-pajamas",
+    "body.honey-butter|outfit.honey-bear": "avatar.honey-butter.honey-bear",
+    "body.honey-butter|outfit.cloud-bunny": "avatar.honey-butter.cloud-bunny",
+    "body.strawberry-milk|-": "avatar.strawberry-milk.none",
+    "body.strawberry-milk|outfit.moonlight-pajamas": "avatar.strawberry-milk.moonlight-pajamas",
+    "body.strawberry-milk|outfit.honey-bear": "avatar.strawberry-milk.honey-bear",
+    "body.strawberry-milk|outfit.cloud-bunny": "avatar.strawberry-milk.cloud-bunny",
+    "body.mint-choco|-": "avatar.mint-choco.none",
+    "body.mint-choco|outfit.moonlight-pajamas": "avatar.mint-choco.moonlight-pajamas",
+    "body.mint-choco|outfit.honey-bear": "avatar.mint-choco.honey-bear",
+    "body.mint-choco|outfit.cloud-bunny": "avatar.mint-choco.cloud-bunny",
+    "body.blueberry|-": "avatar.blueberry.none",
+    "body.blueberry|outfit.moonlight-pajamas": "avatar.blueberry.moonlight-pajamas",
+    "body.blueberry|outfit.honey-bear": "avatar.blueberry.honey-bear",
+    "body.blueberry|outfit.cloud-bunny": "avatar.blueberry.cloud-bunny",
+    "body.matcha-forest|-": "avatar.matcha-forest.none",
+    "body.matcha-forest|outfit.moonlight-pajamas": "avatar.matcha-forest.moonlight-pajamas",
+    "body.matcha-forest|outfit.honey-bear": "avatar.matcha-forest.honey-bear",
+    "body.matcha-forest|outfit.cloud-bunny": "avatar.matcha-forest.cloud-bunny",
+    "body.autumn-maple|-": "avatar.autumn-maple.none",
+    "body.autumn-maple|outfit.moonlight-pajamas": "avatar.autumn-maple.moonlight-pajamas",
+    "body.autumn-maple|outfit.honey-bear": "avatar.autumn-maple.honey-bear",
+    "body.autumn-maple|outfit.cloud-bunny": "avatar.autumn-maple.cloud-bunny",
+    "body.starry-night|-": "avatar.starry-night.none",
+    "body.starry-night|outfit.moonlight-pajamas": "avatar.starry-night.moonlight-pajamas",
+    "body.starry-night|outfit.honey-bear": "avatar.starry-night.honey-bear",
+    "body.starry-night|outfit.cloud-bunny": "avatar.starry-night.cloud-bunny"
+  },
+  "layers": {
+    "body.acorn.thumbnail": {
+      "itemId": "body.acorn",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.acorn.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.acorn.webp",
+          "sha256": "e9a032f5f5759b215e92dd1332098d1a6025d8c155793532cad012cd01eeea03"
+        }
+      ]
+    },
+    "body.chestnut.thumbnail": {
+      "itemId": "body.chestnut",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.chestnut.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.chestnut.webp",
+          "sha256": "9284a2cf21dae8d504cf7a5caab254da9eadd3b2357058c5a94859af8b56f7b3"
+        }
+      ]
+    },
+    "body.milk-cream.thumbnail": {
+      "itemId": "body.milk-cream",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.milk-cream.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.milk-cream.webp",
+          "sha256": "0b6a5ef8809b894267e287a57dae38e57927f5c2e5db1d4097b8e1871ea3938f"
+        }
+      ]
+    },
+    "body.black-sesame.thumbnail": {
+      "itemId": "body.black-sesame",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.black-sesame.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.black-sesame.webp",
+          "sha256": "e62a940a1454a40776caac24106bc9e920b0a6d7e290ccaf0573edcfcfc88270"
+        }
+      ]
+    },
+    "body.cookie-patches.thumbnail": {
+      "itemId": "body.cookie-patches",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.cookie-patches.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.cookie-patches.webp",
+          "sha256": "eec580a2423cd722e1783f4302d5a0fe2fbd9b6b84b31e58822adfd41f8abcbb"
+        }
+      ]
+    },
+    "body.honey-butter.thumbnail": {
+      "itemId": "body.honey-butter",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.honey-butter.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.honey-butter.webp",
+          "sha256": "3b10b4d3f834a246a749325942fc0ba940a91282d7568ba4f4923076e94ec113"
+        }
+      ]
+    },
+    "body.strawberry-milk.thumbnail": {
+      "itemId": "body.strawberry-milk",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.strawberry-milk.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.strawberry-milk.webp",
+          "sha256": "93c6c22eab06a500779284c49ccb08d1584341cc98273449b56a2008f274ab1a"
+        }
+      ]
+    },
+    "body.mint-choco.thumbnail": {
+      "itemId": "body.mint-choco",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.mint-choco.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.mint-choco.webp",
+          "sha256": "1b18e6907347fdfafb8dc400c3bcc751a32421dda0e37b23c155c64671197b99"
+        }
+      ]
+    },
+    "body.blueberry.thumbnail": {
+      "itemId": "body.blueberry",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.blueberry.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.blueberry.webp",
+          "sha256": "8324b07a833664f13f43a1ec2306d9278562be3473dd620eebf6f7e36b8e17ce"
+        }
+      ]
+    },
+    "body.matcha-forest.thumbnail": {
+      "itemId": "body.matcha-forest",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.matcha-forest.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.matcha-forest.webp",
+          "sha256": "040711c9efcda9915bfa6ec7cee65afbad8c12c6f1522e6d9856f4b897857daa"
+        }
+      ]
+    },
+    "body.autumn-maple.thumbnail": {
+      "itemId": "body.autumn-maple",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.autumn-maple.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.autumn-maple.webp",
+          "sha256": "3111a5d9bf7b5e25da0ce1c8fa940d3caa3f65a8671bd691c9c8fdad370a3491"
+        }
+      ]
+    },
+    "body.starry-night.thumbnail": {
+      "itemId": "body.starry-night",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/body.starry-night.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "body",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/body.starry-night.webp",
+          "sha256": "550797d6d21d2cd6c4cd5f6768f59bb267375524a76c4db1bbeb990b01b4e83d"
+        }
+      ]
+    },
+    "outfit.moonlight-pajamas.thumbnail": {
+      "itemId": "outfit.moonlight-pajamas",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/outfit.moonlight-pajamas.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "outfit",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/outfit.moonlight-pajamas.webp",
+          "sha256": "aaf1e2c3ca61ec5bec4c5f05ad14d73c61b8728d8a1208971a0ddba6b28b87e9"
+        }
+      ]
+    },
+    "outfit.honey-bear.thumbnail": {
+      "itemId": "outfit.honey-bear",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/outfit.honey-bear.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "outfit",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/outfit.honey-bear.webp",
+          "sha256": "8a71269889c82c937f98d6a143eeb2165b0f47f34b049cbcc3912df61f029376"
+        }
+      ]
+    },
+    "outfit.cloud-bunny.thumbnail": {
+      "itemId": "outfit.cloud-bunny",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/outfit.cloud-bunny.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "outfit",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/outfit.cloud-bunny.webp",
+          "sha256": "065a863b98668041b6298a9d0d79fc433cd9a4307ed0a083295c5fba6b433d46"
+        }
+      ]
+    },
+    "furniture.lamp": {
+      "itemId": "furniture.lamp",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.lamp.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "lighting",
+      "order": 40,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.lamp.webp",
+          "sha256": "84759b4e4328622e0b3fe1a5783e2952935a4c8cada5faaba14c5e27e41911a2"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.lamp@2x.webp",
+          "sha256": "1359a9164e741674cfc7b5c013cc46fe1cacc8b05826bc7f395057f7b27e3c1a"
+        }
+      ]
+    },
+    "furniture.lamp.thumbnail": {
+      "itemId": "furniture.lamp",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.lamp.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "lighting",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.lamp.webp",
+          "sha256": "4e0e6c46b8b96ed431904a749fcdeca36ff2f41ad25806b1f8413a559d415138"
+        }
+      ]
+    },
+    "furniture.plant": {
+      "itemId": "furniture.plant",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.plant.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "greenery",
+      "order": 50,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.plant.webp",
+          "sha256": "70782fdee2297a1c206aafd3dfc60f000718b9fb427d844c152cc142cd2a7398"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.plant@2x.webp",
+          "sha256": "dd84b82a04ebf2b78fcab51d538bba0c97e9a53d1e5f05e26e0bbbc149bbc2f4"
+        }
+      ]
+    },
+    "furniture.plant.thumbnail": {
+      "itemId": "furniture.plant",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.plant.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "greenery",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.plant.webp",
+          "sha256": "a01d135a5aba956625b41dd30824ddb6c58da0f15a5eed48fe8181ce781086fc"
+        }
+      ]
+    },
+    "furniture.bookshelf": {
+      "itemId": "furniture.bookshelf",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.bookshelf.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "shelf",
+      "order": 20,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.bookshelf.webp",
+          "sha256": "013937aaa2db5e9053737e3cfd31cd8146c124087d7407fb99bccf5b474076a5"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.bookshelf@2x.webp",
+          "sha256": "c7312a2b882ff937fa29c74e4fb990f6fe13a62e4b35f7a20c6248d467bbf1f7"
+        }
+      ]
+    },
+    "furniture.bookshelf.thumbnail": {
+      "itemId": "furniture.bookshelf",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.bookshelf.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "shelf",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.bookshelf.webp",
+          "sha256": "f7d55f922a10addf858ad2e760f40e46b115cfabf0393d0634835135b4020b70"
+        }
+      ]
+    },
+    "furniture.bed": {
+      "itemId": "furniture.bed",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.bed.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "resting",
+      "order": 30,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.bed.webp",
+          "sha256": "6f26a5ff4060c444b1728ef2ca0581fca928ec078152f6ff67a0e105c1ce3308"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.bed@2x.webp",
+          "sha256": "ca357c86a732c6f40572e0dd9eefb7edaa3250588b2f7203ece4602b11a123d5"
+        }
+      ]
+    },
+    "furniture.bed.thumbnail": {
+      "itemId": "furniture.bed",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.bed.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "resting",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.bed.webp",
+          "sha256": "7c9b0c1e821a6162832bfd658f057808ccbdc2eb4771485d26117542c838d4af"
+        }
+      ]
+    },
+    "furniture.rug": {
+      "itemId": "furniture.rug",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.rug.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "floor",
+      "order": 10,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.rug.webp",
+          "sha256": "6b30973d86d6e58dd4796000a36db6932c8ebeee44fbf15ea6095a64943cfdab"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.rug@2x.webp",
+          "sha256": "ddbdcfb62f0d669985801b4aff7f4871ddfe38492304bef5c5627d03db3802dc"
+        }
+      ]
+    },
+    "furniture.rug.thumbnail": {
+      "itemId": "furniture.rug",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.rug.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "floor",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.rug.webp",
+          "sha256": "55dd3665fae785a77c0017225131740f7b69f10003810883daf44f7e0731bdbf"
+        }
+      ]
+    },
+    "furniture.hideaway": {
+      "itemId": "furniture.hideaway",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/furniture.hideaway.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "resting",
+      "order": 30,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/furniture.hideaway.webp",
+          "sha256": "4444125de319c6479a322841e01b0f129b6d323bf76f585311ccf835bdb186f3"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/furniture.hideaway@2x.webp",
+          "sha256": "42b41a9edae5bf23b00739689135c8a867bbb0b89bd96148d16cd16fcabb488f"
+        }
+      ]
+    },
+    "furniture.hideaway.thumbnail": {
+      "itemId": "furniture.hideaway",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/furniture.hideaway.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "resting",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/furniture.hideaway.webp",
+          "sha256": "3831eaa648a4ebee0a3bacc5175e3253b3be8eb9f338b725590ae580494d9f2f"
+        }
+      ]
+    },
+    "theme.cozy": {
+      "itemId": "theme.cozy",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/theme.cozy.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/theme.cozy.webp",
+          "sha256": "39abb85c4314853302f3246b6aa7613e7bb52cbc76c64182d80cdb6356068d06"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/theme.cozy@2x.webp",
+          "sha256": "bb7e28c7b13ee46052074b7b4371b0e35b5f7feb8ef6f77f8ec7e0f566f89d2e"
+        }
+      ]
+    },
+    "theme.cozy.thumbnail": {
+      "itemId": "theme.cozy",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/theme.cozy.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/theme.cozy.webp",
+          "sha256": "15ed950c70ac927fa5227102d82b1284a636b8376c82311288afe6335a335543"
+        }
+      ]
+    },
+    "theme.sunny-forest": {
+      "itemId": "theme.sunny-forest",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/theme.sunny-forest.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/theme.sunny-forest.webp",
+          "sha256": "47adff9e1f2af016f2701c92405f79c2561259e908529e111be324de36fdce66"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/theme.sunny-forest@2x.webp",
+          "sha256": "25d30fc5b4b580f1fe0e440df77ccc28d553c42a8f0ce572113a020d08f64373"
+        }
+      ]
+    },
+    "theme.sunny-forest.thumbnail": {
+      "itemId": "theme.sunny-forest",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/theme.sunny-forest.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/theme.sunny-forest.webp",
+          "sha256": "9ec9f2363d90c795265635a2fa281ab09cf67fbb5290f3b8172d92c137111bd4"
+        }
+      ]
+    },
+    "theme.starry-forest": {
+      "itemId": "theme.starry-forest",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "room",
+      "file": "runtime/theme.starry-forest.webp",
+      "width": 1024,
+      "height": 768,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        512,
+        700
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/theme.starry-forest.webp",
+          "sha256": "d93179a52c842a00aa1b8e9124a37c05f82600b817204e9a25629d0aafbe65e7"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/theme.starry-forest@2x.webp",
+          "sha256": "19d6f044d98e27a2ea9db80425bfd90f6011d6985487fab8320a4a97d70bb63e"
+        }
+      ]
+    },
+    "theme.starry-forest.thumbnail": {
+      "itemId": "theme.starry-forest",
+      "bodyId": null,
+      "outfitId": null,
+      "space": "thumbnail",
+      "file": "thumbnails/theme.starry-forest.webp",
+      "width": 128,
+      "height": 128,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "anchor": "theme",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "thumbnails/theme.starry-forest.webp",
+          "sha256": "0c25a8f853f1c42adbf65e6ee44deb4f7538f967791be44a42898a9ead161cf6"
+        }
+      ]
+    },
+    "avatar.acorn.none": {
+      "itemId": null,
+      "bodyId": "body.acorn",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.acorn.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.acorn.none.webp",
+          "sha256": "678c244ede893a85f3721aca50a6d4fae7d70ad5141d91e7fde6ad8000ecd23f"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.acorn.none@2x.webp",
+          "sha256": "9b1dcbddadddc356d9680b1db4ae50e7f8bf3ad138f6940cf920ff85d94c89ff"
+        }
+      ]
+    },
+    "avatar.acorn.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.acorn.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.acorn.moonlight-pajamas.webp",
+          "sha256": "c616dd8d7dffc80bc717899ab4f93a77014c7240f2948509ce7642144a5471e1"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.acorn.moonlight-pajamas@2x.webp",
+          "sha256": "164b87bf9bf27380c867f47a249ac7657f1748bdf7bdb113c15181903cf91b8c"
+        }
+      ]
+    },
+    "avatar.acorn.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.acorn.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.acorn.honey-bear.webp",
+          "sha256": "9b32d1ebdb7eff9528772382906eafc62438c1b99cc31b287c7e8df33e68f1ec"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.acorn.honey-bear@2x.webp",
+          "sha256": "8cb4220d3ca923617d576844ba35d2749d941814152d360e35bbc17feebb3de4"
+        }
+      ]
+    },
+    "avatar.acorn.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.acorn",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.acorn.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.acorn.cloud-bunny.webp",
+          "sha256": "913dce490551ca32a2abd452caf572c9d0e45c57ab1286d32472f254670a42e8"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.acorn.cloud-bunny@2x.webp",
+          "sha256": "d07758ae62d440599f25cee72abde811dba660ea12d7fabbedf5e98c875c393d"
+        }
+      ]
+    },
+    "avatar.chestnut.none": {
+      "itemId": null,
+      "bodyId": "body.chestnut",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.chestnut.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.chestnut.none.webp",
+          "sha256": "37430a9d474c9119a69c62f7de6b57cf41b30a6acfc160185495e66ec0c87336"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.chestnut.none@2x.webp",
+          "sha256": "32f1ecb0ac5b1ebc7e98e833beb7c189fa33e16b2f778c0f1562146aabab649a"
+        }
+      ]
+    },
+    "avatar.chestnut.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.chestnut.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.chestnut.moonlight-pajamas.webp",
+          "sha256": "102262437de963ec1fa3941dbc27a4ba08ce04b37e4da56d6dacda90dcd91925"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.chestnut.moonlight-pajamas@2x.webp",
+          "sha256": "9733ed6bcb0cfee0be4a078003b43b3510fcb3e0c5246982c74623cb54e6543c"
+        }
+      ]
+    },
+    "avatar.chestnut.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.chestnut.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.chestnut.honey-bear.webp",
+          "sha256": "2f0b0b834506ac6b824bfc4a3bce8d53bb1b68bb69290d2e7154e72cf7128b5c"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.chestnut.honey-bear@2x.webp",
+          "sha256": "594e98c3ee07e23428bb8d97f83f8d528dedb7030cd9b2c58e991ed73501553d"
+        }
+      ]
+    },
+    "avatar.chestnut.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.chestnut",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.chestnut.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.chestnut.cloud-bunny.webp",
+          "sha256": "2ed67d20b163b718f8a43226ca715cff3031a4d6adbba79cdce2926661f3007f"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.chestnut.cloud-bunny@2x.webp",
+          "sha256": "8a21f78d61630346804f4c719353ba5d643081065380d5a4c0e6365d703f5203"
+        }
+      ]
+    },
+    "avatar.milk-cream.none": {
+      "itemId": null,
+      "bodyId": "body.milk-cream",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.milk-cream.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.milk-cream.none.webp",
+          "sha256": "33c0801934ded28060ae2a018453516a937eabe4b2548b0b6ff713fee48a2276"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.milk-cream.none@2x.webp",
+          "sha256": "39ccf82792c80f3fc72bd4aa755d758272efe01c74cd337cc85e3d71c98cd328"
+        }
+      ]
+    },
+    "avatar.milk-cream.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.milk-cream.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.milk-cream.moonlight-pajamas.webp",
+          "sha256": "ac155f3673bc6aadf3b20ddf5fe4f5b1fc9e808ff94edb6025f4d4867b46d3b1"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.milk-cream.moonlight-pajamas@2x.webp",
+          "sha256": "06c3a15e55a236342f9416943303317b8e6279b21fc9ceb87c7a1c968c8bf010"
+        }
+      ]
+    },
+    "avatar.milk-cream.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.milk-cream.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.milk-cream.honey-bear.webp",
+          "sha256": "1d44b69e794db37b0f37e2b86b8c5791cc69a7dcaf0eab851361fc8eb13dad9a"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.milk-cream.honey-bear@2x.webp",
+          "sha256": "cdb1b31fff07c9087a37c134e42d40d076c1f68c6b1af3adefbb622ce18e87ab"
+        }
+      ]
+    },
+    "avatar.milk-cream.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.milk-cream",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.milk-cream.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.milk-cream.cloud-bunny.webp",
+          "sha256": "1d364f9abff159666fc01a30e76f3cfb6f0cab0eeb5ab73e2dadc0ed72d191eb"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.milk-cream.cloud-bunny@2x.webp",
+          "sha256": "6be0483986c3031c30a4d0b6550f9c142b0f2fd14b82f17321681d407c2c880c"
+        }
+      ]
+    },
+    "avatar.black-sesame.none": {
+      "itemId": null,
+      "bodyId": "body.black-sesame",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.black-sesame.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.black-sesame.none.webp",
+          "sha256": "544c9e0a2b94018afbce07ab701286d7053480985d283d438e93ecdebb47acc4"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.black-sesame.none@2x.webp",
+          "sha256": "d2a0643a0edf83d944f53dd8be90d31a120568c52f1512c031639283c9afe22c"
+        }
+      ]
+    },
+    "avatar.black-sesame.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.black-sesame.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.black-sesame.moonlight-pajamas.webp",
+          "sha256": "59a6f49a01a47c4b385ca72e642d07724b370194a1336e0aeaa6b268c628259f"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.black-sesame.moonlight-pajamas@2x.webp",
+          "sha256": "dfd446c41164912971fc18ed4f5e6af8ed4a50fb653a1a7d15af159803883bd5"
+        }
+      ]
+    },
+    "avatar.black-sesame.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.black-sesame.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.black-sesame.honey-bear.webp",
+          "sha256": "6ea6d6570cc5281872c0e595824c20b5d822771f5a09fef43b916ad0bb8acb06"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.black-sesame.honey-bear@2x.webp",
+          "sha256": "2af088aab2c0763fa30bb54175168cb7543b6448b3d64fa99a79a731b9cd6ac2"
+        }
+      ]
+    },
+    "avatar.black-sesame.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.black-sesame",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.black-sesame.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.black-sesame.cloud-bunny.webp",
+          "sha256": "0f629de5b77a043a3d67a0a3ffa76e4060ec8fc1d9738a9fb754003593bc5c73"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.black-sesame.cloud-bunny@2x.webp",
+          "sha256": "89c790f17352e412a47ea28156c72eb7fb4f9feec4b70d1aa0501055ab2d1957"
+        }
+      ]
+    },
+    "avatar.cookie-patches.none": {
+      "itemId": null,
+      "bodyId": "body.cookie-patches",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.cookie-patches.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.cookie-patches.none.webp",
+          "sha256": "b9ec5176987b6d45ca9601ab85510b3a9f32b52dd964adc4414b62874c490110"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.cookie-patches.none@2x.webp",
+          "sha256": "856a3445380d3752769c37b68e8a6fdcb459d680363f01be8e3c4e792b2f0b98"
+        }
+      ]
+    },
+    "avatar.cookie-patches.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.cookie-patches.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.cookie-patches.moonlight-pajamas.webp",
+          "sha256": "d7c65bf5d749add2a4944b324bcc04ab6494ad031394fe06283ccec1210279dc"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.cookie-patches.moonlight-pajamas@2x.webp",
+          "sha256": "dc83a7bcd00059f5e445a450c341dc6400dea90a0f418b6e1110e3108e269459"
+        }
+      ]
+    },
+    "avatar.cookie-patches.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.cookie-patches.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.cookie-patches.honey-bear.webp",
+          "sha256": "4781d9d782e0179b34e6fbc98a29cea5c2795b3a964fd8a3622a725f29b7ac7c"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.cookie-patches.honey-bear@2x.webp",
+          "sha256": "540705631fd6c289cb52e6dad3ff8b60cd5c8ed982df4865b804964da1d57115"
+        }
+      ]
+    },
+    "avatar.cookie-patches.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.cookie-patches",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.cookie-patches.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.cookie-patches.cloud-bunny.webp",
+          "sha256": "2550dc0ad303544a32f003121e9802ef90b0ce103062c50419832902d8e3d4e0"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.cookie-patches.cloud-bunny@2x.webp",
+          "sha256": "be1544f8bb7e3eaef35cb6fd7d4df287b24053856e009aafdf433e1c6b49b8de"
+        }
+      ]
+    },
+    "avatar.honey-butter.none": {
+      "itemId": null,
+      "bodyId": "body.honey-butter",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.honey-butter.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.honey-butter.none.webp",
+          "sha256": "f855ea29026f59249c27a6a395afa07a652da766c07fb046901271268e23b281"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.honey-butter.none@2x.webp",
+          "sha256": "4365f949935a28c1aed18689bdbb4742f0377ae4c7a6c6f5556b754ef4b0f58a"
+        }
+      ]
+    },
+    "avatar.honey-butter.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.honey-butter.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.honey-butter.moonlight-pajamas.webp",
+          "sha256": "59b2463bdcfe4a8cc40ce578f524d203acb2ecbd9c4ca7e669803a226bc05ae9"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.honey-butter.moonlight-pajamas@2x.webp",
+          "sha256": "d51e327d04689ad9d157337911d7dd73d7f4b4e9aae59f7c89654355a918770c"
+        }
+      ]
+    },
+    "avatar.honey-butter.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.honey-butter.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.honey-butter.honey-bear.webp",
+          "sha256": "af4f5ef318ebd678aa4d6ec0b7d8ca9b94cbc36d7cbdcaa361634d249f121c62"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.honey-butter.honey-bear@2x.webp",
+          "sha256": "9d0b5cf7450190275207e646e279af4842d63f8a7d0f27a175667b2dd46226ee"
+        }
+      ]
+    },
+    "avatar.honey-butter.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.honey-butter",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.honey-butter.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.honey-butter.cloud-bunny.webp",
+          "sha256": "96ad531ffe885535e8f622392a9ced8d9470bab474652c06f01e9419b428e139"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.honey-butter.cloud-bunny@2x.webp",
+          "sha256": "dd64268718f32d48d902da9cbfde8bf1cde742d63489663fcc9e6b63065c5b18"
+        }
+      ]
+    },
+    "avatar.strawberry-milk.none": {
+      "itemId": null,
+      "bodyId": "body.strawberry-milk",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.strawberry-milk.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.strawberry-milk.none.webp",
+          "sha256": "de652ad7bd612243cb58c5e108c1824d72d12223465a9410cc8f41c509e46148"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.strawberry-milk.none@2x.webp",
+          "sha256": "21d64b73883517d5f8964e016337cd761f9c74c9c144387683102a52d5cea03b"
+        }
+      ]
+    },
+    "avatar.strawberry-milk.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.strawberry-milk.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.strawberry-milk.moonlight-pajamas.webp",
+          "sha256": "a48568ac3b517835251d5f482707a262d0d88d218fc89f2e1e6ee9e6fb4d2c4e"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.strawberry-milk.moonlight-pajamas@2x.webp",
+          "sha256": "face11a385914740a4cae695a8b9468da4eab616feb6b8fd1f7b71b3a897894f"
+        }
+      ]
+    },
+    "avatar.strawberry-milk.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.strawberry-milk.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.strawberry-milk.honey-bear.webp",
+          "sha256": "268db7ad01ac49a4b502a4751fd0b917802216260985e0bfa5e80c32b582dfe5"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.strawberry-milk.honey-bear@2x.webp",
+          "sha256": "c4c181fba3323d98385dec575c9553680ae1ac81109d787b0d776562b12bbf94"
+        }
+      ]
+    },
+    "avatar.strawberry-milk.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.strawberry-milk",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.strawberry-milk.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.strawberry-milk.cloud-bunny.webp",
+          "sha256": "32666a488045d313958dd7917f86a7914943d25958e22eefb37e87300578d315"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.strawberry-milk.cloud-bunny@2x.webp",
+          "sha256": "f26e5cc9bb7ad5f85e548b048feb0d59c7799d58421624fff7cc186d6d036408"
+        }
+      ]
+    },
+    "avatar.mint-choco.none": {
+      "itemId": null,
+      "bodyId": "body.mint-choco",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.mint-choco.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.mint-choco.none.webp",
+          "sha256": "f60fca2665db3379bf13d06c5add52f6554d8b505d4dee2689e3b0acf6dadd0d"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.mint-choco.none@2x.webp",
+          "sha256": "f5d040c45f266b59b7fad5e1aa64498ed231280549e6f4e1d68d27dfd5f75a79"
+        }
+      ]
+    },
+    "avatar.mint-choco.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.mint-choco.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.mint-choco.moonlight-pajamas.webp",
+          "sha256": "cefde783a714a0f804ec4e07d30d891eb1c80063bc5dc9af0508385f5c3e309b"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.mint-choco.moonlight-pajamas@2x.webp",
+          "sha256": "f52f9747386c803f6f02111f6732e6bf70ba256aa0b1dd61315e66f5bc1ff20c"
+        }
+      ]
+    },
+    "avatar.mint-choco.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.mint-choco.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.mint-choco.honey-bear.webp",
+          "sha256": "61d0b56bf5789753dea6ea2792a2c15f256019c301ed5c01f43e6e6bb8baaa93"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.mint-choco.honey-bear@2x.webp",
+          "sha256": "5fb86331f552bc9fd9d58e83afd7c7063d8af500fde2c04fce081f3255fd02f4"
+        }
+      ]
+    },
+    "avatar.mint-choco.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.mint-choco",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.mint-choco.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.mint-choco.cloud-bunny.webp",
+          "sha256": "9e3cf9f4e883f72571d949a499aaa8dc33cf04d562cda059f516d5ad8a4bb7bc"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.mint-choco.cloud-bunny@2x.webp",
+          "sha256": "4287d0ca894bba6994298e91ad2b50e1e1d651c22df1248f3795eb01ae3c6635"
+        }
+      ]
+    },
+    "avatar.blueberry.none": {
+      "itemId": null,
+      "bodyId": "body.blueberry",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.blueberry.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.blueberry.none.webp",
+          "sha256": "1fff5274c1ef6adecf421bd3030e6a73372db27becffa93bd777a592149945ef"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.blueberry.none@2x.webp",
+          "sha256": "135b4b35316583e1fe734875c6020611cf2a5ba9fb3638c7222d628836413cf3"
+        }
+      ]
+    },
+    "avatar.blueberry.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.blueberry.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.blueberry.moonlight-pajamas.webp",
+          "sha256": "0137553e8e742d08375d2c6b3fae4b83d092e3f64f85b83d2d23abbf521f8202"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.blueberry.moonlight-pajamas@2x.webp",
+          "sha256": "995dbf06894bf936fb873bfcbd858f4b92d9b4984f346971aa288ba92ab15a81"
+        }
+      ]
+    },
+    "avatar.blueberry.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.blueberry.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.blueberry.honey-bear.webp",
+          "sha256": "3e2a0554b5c41bd68002ff81b46255810fa3430e46c91af19b67852b96a545ea"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.blueberry.honey-bear@2x.webp",
+          "sha256": "78dfb65db408dfeabd66d5414ec37c9f9dc1ce77235b355e36f0ef3973022389"
+        }
+      ]
+    },
+    "avatar.blueberry.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.blueberry",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.blueberry.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.blueberry.cloud-bunny.webp",
+          "sha256": "e824b61cd7c898f23d7a0a480a5adef01c96731311f9f0a1e3cfb8fe891c9b30"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.blueberry.cloud-bunny@2x.webp",
+          "sha256": "089ad3f7105366d5119f6e40f719acea9ac8d13fef0b335ec4ebff2aeb3e92db"
+        }
+      ]
+    },
+    "avatar.matcha-forest.none": {
+      "itemId": null,
+      "bodyId": "body.matcha-forest",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.matcha-forest.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.matcha-forest.none.webp",
+          "sha256": "c23e7508418357c8421b4e1f671994282209dc301a547c98ba09ba8a8d51acdc"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.matcha-forest.none@2x.webp",
+          "sha256": "15583a6492a2eb39cd4213a6560c082248841bbc26809918e6a145a188addffe"
+        }
+      ]
+    },
+    "avatar.matcha-forest.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.matcha-forest.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.matcha-forest.moonlight-pajamas.webp",
+          "sha256": "5a308a0906f4755bc81cbf892b2ee596db83886835773149cc8543dd575dac0d"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.matcha-forest.moonlight-pajamas@2x.webp",
+          "sha256": "7261485579e8bc974ac7f5fea1cf3fdefba2b59a1e723e88f32d7418801fbd70"
+        }
+      ]
+    },
+    "avatar.matcha-forest.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.matcha-forest.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.matcha-forest.honey-bear.webp",
+          "sha256": "35a282ee6d5687759e01b2b8f7af1b29f160520965d65d9756f49aba0197704d"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.matcha-forest.honey-bear@2x.webp",
+          "sha256": "b3b09e7252060f7ef7daba920e82a047ee270b1c88f532e9cfd720e993e5865a"
+        }
+      ]
+    },
+    "avatar.matcha-forest.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.matcha-forest",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.matcha-forest.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.matcha-forest.cloud-bunny.webp",
+          "sha256": "2847d1956e6488228e571df99df8f611be3d551e53bdcdd58c8998a927fdb933"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.matcha-forest.cloud-bunny@2x.webp",
+          "sha256": "4cc06445fee3e5e834baac6e13e62d94943cb114392e21f8529fc134a9860193"
+        }
+      ]
+    },
+    "avatar.autumn-maple.none": {
+      "itemId": null,
+      "bodyId": "body.autumn-maple",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.autumn-maple.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.autumn-maple.none.webp",
+          "sha256": "f7db8f3ea7ae67668d831800a544cc66a5d0932136357fcd6ad600cbf28dc231"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.autumn-maple.none@2x.webp",
+          "sha256": "9cb598624e3f8bc3ece0314c0ed4fa74ac929712b84cd4f5dd4da8ce91b28d72"
+        }
+      ]
+    },
+    "avatar.autumn-maple.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.autumn-maple.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.autumn-maple.moonlight-pajamas.webp",
+          "sha256": "06f8c5bb1efc0ec6b20786e17edb52b4374608423b47128dba204d6c615e68cc"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.autumn-maple.moonlight-pajamas@2x.webp",
+          "sha256": "fde58f273a75b2c75544f5403a455ee19495a15392af4abef7454052eddac768"
+        }
+      ]
+    },
+    "avatar.autumn-maple.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.autumn-maple.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.autumn-maple.honey-bear.webp",
+          "sha256": "5a01cc1cab4a8284a9dd56c8f2dd0fb1cb1aef4f75801c0460c16edf517e12d0"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.autumn-maple.honey-bear@2x.webp",
+          "sha256": "fb5230fe0a3c565e0a43eeacb9b23560123b55ac5020451b314650dd87472fa9"
+        }
+      ]
+    },
+    "avatar.autumn-maple.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.autumn-maple",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.autumn-maple.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.autumn-maple.cloud-bunny.webp",
+          "sha256": "8c2ac714175c600416872a4ab837e1ec5abfaf52dd600806fbabbbabb62918cf"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.autumn-maple.cloud-bunny@2x.webp",
+          "sha256": "b22320b03c5b6193689bd548ff924546896ed138f485aa45a8875db8fb461bdd"
+        }
+      ]
+    },
+    "avatar.starry-night.none": {
+      "itemId": null,
+      "bodyId": "body.starry-night",
+      "outfitId": null,
+      "space": "avatar",
+      "file": "runtime/avatar.starry-night.none.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.starry-night.none.webp",
+          "sha256": "d3c00a62924053bb9ff2516022eb570fda6c0d69f32464b47fd3af8002d63cd8"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.starry-night.none@2x.webp",
+          "sha256": "bf89140076c788b8665e2255f503f89a1344bb1d84fc24c23bccfb740d630293"
+        }
+      ]
+    },
+    "avatar.starry-night.moonlight-pajamas": {
+      "itemId": null,
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.moonlight-pajamas",
+      "space": "avatar",
+      "file": "runtime/avatar.starry-night.moonlight-pajamas.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.starry-night.moonlight-pajamas.webp",
+          "sha256": "663e2cfd96cb67e77bc14d9f4b5087f8c5383e66e340debfe0da7255011bc33f"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.starry-night.moonlight-pajamas@2x.webp",
+          "sha256": "2a994fac45cbeff733b8dc3ce1e86b06d72cf30755006c778c0167903f24081f"
+        }
+      ]
+    },
+    "avatar.starry-night.honey-bear": {
+      "itemId": null,
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.honey-bear",
+      "space": "avatar",
+      "file": "runtime/avatar.starry-night.honey-bear.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.starry-night.honey-bear.webp",
+          "sha256": "b4ee73c39a0b3525e3762f9e1301e3e4fbba7bd41f8d1663ce7bffe26e86ad23"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.starry-night.honey-bear@2x.webp",
+          "sha256": "e75387c4ef711dcc882bef9fe98a2e86849611a91e2aac3e1d6ccca51c620fea"
+        }
+      ]
+    },
+    "avatar.starry-night.cloud-bunny": {
+      "itemId": null,
+      "bodyId": "body.starry-night",
+      "outfitId": "outfit.cloud-bunny",
+      "space": "avatar",
+      "file": "runtime/avatar.starry-night.cloud-bunny.webp",
+      "width": 512,
+      "height": 512,
+      "origin": [
+        0,
+        0
+      ],
+      "pivot": [
+        256,
+        484
+      ],
+      "anchor": "avatar",
+      "order": 0,
+      "files": [
+        {
+          "scale": 1,
+          "file": "runtime/avatar.starry-night.cloud-bunny.webp",
+          "sha256": "6be69802932664f8cf721f14bdf0d48355e9387206815a4def3c84b663ea7cca"
+        },
+        {
+          "scale": 2,
+          "file": "runtime/avatar.starry-night.cloud-bunny@2x.webp",
+          "sha256": "0e9c1b5404f8e8c66b9b3794ef53d5d0cf91cfad2fac490852ba46982094eff5"
+        }
+      ]
+    }
+  }
+}

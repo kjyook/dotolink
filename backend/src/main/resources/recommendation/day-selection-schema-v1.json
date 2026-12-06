@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "selections": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "properties": {
+          "candidateId": {
+            "type": "string",
+            "maxLength": 16
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "arrivalTime": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "stayMinutes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 1440
+          }
+        },
+        "required": [
+          "candidateId",
+          "reason",
+          "arrivalTime",
+          "stayMinutes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "selections"
+  ],
+  "additionalProperties": false
+}

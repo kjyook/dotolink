@@ -1,0 +1,5 @@
+{
+  "CFBundleDisplayName": "Dotolink",
+  "NSLocationWhenInUseUsageDescription": "Used to show your current location on the map and to calculate a walking route to the saved place you choose.",
+  "NSLocalNetworkUsageDescription": "Uses the local network to connect to the PinPop server running on your Mac during development."
+}

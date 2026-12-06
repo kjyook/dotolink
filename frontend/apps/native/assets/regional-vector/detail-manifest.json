@@ -1,0 +1,32 @@
+{
+  "revision": "dotolink-seongsu-vector-v1",
+  "bounds": [
+    127.0298,
+    37.53744728314696,
+    127.0642,
+    37.5526
+  ],
+  "origin": [
+    127.047,
+    37.545
+  ],
+  "metersPerDegree": [
+    88262.8422773353,
+    111320
+  ],
+  "cellMeters": 160,
+  "snapshotSha256": "d8a917d38d325a1a4ed44e4886bedc28501ff2c70ebd50fcaa930dcb97368772",
+  "generatorSha256": "b7bb7b3ea65fc35bacc397e596e49d966fb2b060b0a191235188387d3c9c4bed",
+  "generatorRuntime": "Python 3 + Shapely 2.1.2",
+  "runtimeSha256": "f275a49602fce4b305d84c8d1720e0442ba1655141cb7771c1e1cfaad1dab026",
+  "encodedBytes": 1506809,
+  "featureCount": 4599,
+  "coordinateCount": 14077,
+  "counts": {
+    "roof": 1564,
+    "ridge": 1450,
+    "tree": 1585
+  },
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors"
+}

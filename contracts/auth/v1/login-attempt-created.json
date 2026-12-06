@@ -1,0 +1,1 @@
+{"authorizationUrl":"https://kauth.kakao.com/oauth/authorize?client_id=1234567890&redirect_uri=https%3A%2F%2Fpinpop.example%2Fapi%2Fv1%2Fauth%2Fkakao%2Fcallback&response_type=code&scope=account_email%2Cname&state=cGlucG9wLWZpeHR1cmUtc3RhdGUAAAAAAAAAAAAAAAA&code_challenge=cGlucG9wLWZpeHR1cmUtY2hhbGxlbmdlAAAAAAAAAAA&code_challenge_method=S256","expiresAt":"2026-08-15T07:40:00Z"}

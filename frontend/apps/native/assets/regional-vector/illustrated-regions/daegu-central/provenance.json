@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "region": "daegu-central",
+  "bounds": [
+    128.585,
+    35.855,
+    128.617,
+    35.879
+  ],
+  "status": "Provisional candidate; owner acceptance/CDN publication/signed preview pending",
+  "source": {
+    "file": "source/complete-geometry.json",
+    "sha256": "d7e974a55b1e276c11ac9d1a7cc7bca298f24bea8727e5cf8d38c6b9e5535acf",
+    "license": "OpenStreetMap ODbL; Overture buildings ODbL; Qian Shi et al. East Asian Buildings CC BY 4.0",
+    "acquisitionReceipts": [
+      {
+        "file": "source/acquisition.json",
+        "sha256": "c6e8301800658669bea74bddaa08c31f1d839756923f50e9b9e77811e966ae65"
+      },
+      {
+        "file": "source/building-supplement.json",
+        "sha256": "3587e828f66857fa2d3890dc106e956bc78529105d2d3e194949010c5c85179a"
+      }
+    ]
+  },
+  "acquiredAt": "2026-10-03T11:37:35.544121Z",
+  "rawSnapshot": {
+    "sha256": "f269793063acaa666dc3ea0a5ae4ae86994ce28754078094a6dbed19b8208f5c",
+    "encodedBytes": 11191435
+  },
+  "buildingSupplement": {
+    "release": "2026-09-23.1",
+    "acquiredAt": "2026-10-03T18:31:14.223610+00:00",
+    "sha256": "c65674f6e707d26cfc48a797ce09ce6b454ad8cf60bc3e243fe5b8eff3f37309",
+    "encodedBytes": 5507083,
+    "addedBuildings": 3877,
+    "omissions": {
+      "already-OSM": 5302,
+      "invalid-or-outside": 3
+    },
+    "precision": "Public modeled footprints, not a current survey"
+  },
+  "archive": {
+    "sha256": "074c7fdc12263cfed3807b7bec3c7998719ac15ce97b9422a14992928e385415",
+    "encodedBytes": 1160089481,
+    "files": 4816,
+    "inputLedgerSha256": "d6466806b27e9e203b1eeafb81129c5cfcecb5f88a66946a5f9f94b6e9f47692",
+    "verification": "all archive members read and bytes/SHA compared to actual authoring inputs"
+  },
+  "archiveFileName": "daegu-central-2b6aa8e621cb2d63-source.tar.gz",
+  "master": {
+    "inputSha256": "b171a70a62edccbef0ab115e4bf1852f463f7f38702dfa82a8be2c38f2262f48",
+    "completedPaintingReceiptSha256": "a9bf6f725f8b58fd1318bcb3f414fd2065c300c727a315254f46eace7bacc78c",
+    "sha256": "2b6aa8e621cb2d63a24d6e8c78a7bc8ed39a8dedc867d26e8b53616469fe10ca",
+    "size": [
+      9072,
+      8396
+    ],
+    "mercatorBounds": [
+      14314016.723653084,
+      4280687.894432988,
+      14317578.947358465,
+      4283984.706237258
+    ],
+    "paintedOriginals": 64,
+    "originalSizes": [
+      [
+        1296,
+        1213
+      ],
+      [
+        1297,
+        1212
+      ],
+      [
+        1297,
+        1213
+      ]
+    ],
+    "originalPitchGroundMetersRange": [
+      [
+        0.31820222422877137,
+        0.31807316425463206
+      ],
+      [
+        0.3184477506363553,
+        0.3180731642552543
+      ]
+    ],
+    "wholeObjectRepairs": 537,
+    "contextRepairs": 1,
+    "method": "Built-in imagegen originals and complete-object edits; one complete world-grid painting; lossless integer crops with neighbor context; no runtime vector roofs/trees; no invented resampling detail",
+    "promptRetention": "Exact prompts/inputs/guides are retained for every selected original and whole-object generation, including rejected versions.",
+    "selectedGeneratedWholeObjectEdits": 48,
+    "completeOriginalContextCrops": 489
+  },
+  "export": {
+    "revision": "ec964eb022f667ef0f03c9cf333bb41b1a6500b03d991b1d1d8a6e23008d16bb",
+    "inventorySha256": "4a3d0cc450eba1293367410519e1718f4e0fa78050ae68e4e5c0e496bbe42d62",
+    "releaseSha256": "19a2ea012a6054c44c2d6be9c1b4df0b0fe39f4959cac8d5a546e03dc76085ff",
+    "tilejsonSha256": "8fa44edbc6bc1ca94c91e8e7c0ecec04a7db2f310e4ff105cc597ccd3b3ed507",
+    "objects": 2877,
+    "tileObjects": 2876,
+    "encodedBytes": 323757371,
+    "perZoomEncodedBytes": {
+      "19": 191393356,
+      "18": 80732488,
+      "17": 31653147,
+      "16": 13261156,
+      "15": 5096579,
+      "14": 1620153
+    },
+    "mimeCounts": {
+      "image/png": 352,
+      "image/jpeg": 2524,
+      "application/json": 1
+    },
+    "provenance": {
+      "method": "painted-image-composition-world-grid",
+      "profile": {
+        "id": "daegu-central",
+        "bounds": [
+          128.585,
+          35.855,
+          128.617,
+          35.879
+        ],
+        "maxzoom": 19,
+        "attribution": "© OpenStreetMap contributors · ODbL; Overture Maps Foundation; Qian Shi et al., East Asian Buildings (2023), doi:10.5281/zenodo.8174931 · CC BY 4.0"
+      },
+      "masterInputSha256": "b171a70a62edccbef0ab115e4bf1852f463f7f38702dfa82a8be2c38f2262f48",
+      "logicalMasterSha256": "950feb5e248696174a53de811b4365c92d1be15d772d37a41a25ebb0623fd665",
+      "sourceSnapshotSha256": "d7e974a55b1e276c11ac9d1a7cc7bca298f24bea8727e5cf8d38c6b9e5535acf",
+      "sourceProvenance": {
+        "file": "source/complete-geometry.json",
+        "sha256": "d7e974a55b1e276c11ac9d1a7cc7bca298f24bea8727e5cf8d38c6b9e5535acf",
+        "license": "OpenStreetMap ODbL; Overture buildings ODbL; Qian Shi et al. East Asian Buildings CC BY 4.0",
+        "acquisitionReceipts": [
+          {
+            "file": "source/acquisition.json",
+            "sha256": "c6e8301800658669bea74bddaa08c31f1d839756923f50e9b9e77811e966ae65"
+          },
+          {
+            "file": "source/building-supplement.json",
+            "sha256": "3587e828f66857fa2d3890dc106e956bc78529105d2d3e194949010c5c85179a"
+          }
+        ]
+      },
+      "sourceDetail": "Resampling preserves the authored painting; it does not create new original detail.",
+      "exporterSha256": "e22db5e5353d07aaf5d094472408da9081c35461f40baad554987dc0a5688f5c",
+      "tileEncoderSha256": "63b13f57530365f74a54b76348bfb9ffcbc9c99224e62af03e96c293d4d9bd54",
+      "jsonEncoderHelperSha256": "fba17ba0663a169d0f5f6deaf257af9ac1118a14694d2e0ab1584094306dc851",
+      "encoder": {
+        "pillow": "12.0.0",
+        "jpeg": "6.2",
+        "zlib": "1.3.1.zlib-ng",
+        "jpegTurbo": "3.1.2"
+      },
+      "encodedTilesSha256": "0cba52f6808923f2137dfee25cab6b7de91beb0e0fd0095fb97cfde110c2ce92"
+    },
+    "audit": "All actual output entries checked for bytes/SHA/MIME/512px/zxy/coverage/transparency, all core coverage and five control-point roundtrips; input/archive existence/digests checked. This does not assert every painted pixel is surveyed geography."
+  },
+  "newEmbeddedArtworkBytes": 0,
+  "finalDeliveryZip": "Owner-gated; not produced"
+}

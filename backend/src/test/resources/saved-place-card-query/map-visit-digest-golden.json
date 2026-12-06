@@ -1,0 +1,9 @@
+{
+  "ownerId": "19000000-0000-4000-8000-000000000001",
+  "cardId": "19000000-0000-4000-8000-000000000006",
+  "resultId": "map:19000000-0000-4000-8000-000000000002:place:123",
+  "proof": "opaque-map-proof-합성",
+  "proofSha256": "fe69ce7e4af25f6fc73991d2a8b9b327f83bc6c44cd43c3296cf9b4e1b14b32f",
+  "mapSaveSha256": "732ef4de9bde4fbc3a17392a6e579e568e6c9625dfccec263edc7f2edcbf17ba",
+  "visitSha256": "9b207da07a0e913ab303420c89e8bf68d80eeb1436510bd6a3c4d33916fb1109"
+}

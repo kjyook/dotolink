@@ -1,0 +1,21 @@
+{
+  "data": {
+    "id": "run123",
+    "status": "SUCCEEDED",
+    "buildNumber": "1.2.3",
+    "options": {
+      "maxTotalChargeUsd": 0.05
+    },
+    "pricingInfo": {
+      "pricingModel": "PAY_PER_EVENT"
+    },
+    "stats": {
+      "restartCount": 0,
+      "rebootCount": 0,
+      "resurrectCount": 0
+    },
+    "defaultDatasetId": "dataset123",
+    "defaultKeyValueStoreId": "store123",
+    "defaultRequestQueueId": "queue123"
+  }
+}

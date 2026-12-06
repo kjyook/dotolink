@@ -1,0 +1,11 @@
+def networkDenyAgent = System.getenv('PINPOP_AUTH_NETWORK_DENY_AGENT_JAR')
+if (networkDenyAgent == null || networkDenyAgent.isBlank()) {
+    throw new GradleException('PINPOP_AUTH_NETWORK_DENY_AGENT_JAR is required')
+}
+
+allprojects {
+    tasks.withType(org.gradle.api.tasks.testing.Test).configureEach {
+        jvmArgs("-javaagent:${networkDenyAgent}")
+        environment('PINPOP_AUTH_NETWORK_DENY_REQUIRED', 'true')
+    }
+}

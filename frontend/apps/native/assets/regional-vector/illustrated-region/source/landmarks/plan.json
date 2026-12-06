@@ -1,0 +1,58 @@
+[
+  {
+    "id": "eungbong",
+    "crop": [
+      2040,
+      818,
+      3474,
+      2961
+    ],
+    "osmIds": [
+      "way/405481028",
+      "way/405481030"
+    ],
+    "mode": "whole-object-painted-retouch",
+    "prompt": "station-prompt.txt"
+  },
+  {
+    "id": "ttukseom",
+    "crop": [
+      9346,
+      3368,
+      11116,
+      4500
+    ],
+    "osmIds": [
+      "way/574636020"
+    ],
+    "mode": "whole-object-painted-retouch",
+    "prompt": "station-prompt.txt"
+  },
+  {
+    "id": "seongsu",
+    "crop": [
+      14404,
+      5350,
+      16202,
+      6441
+    ],
+    "osmIds": [
+      "way/574636021"
+    ],
+    "mode": "whole-object-painted-retouch",
+    "prompt": "station-prompt.txt"
+  },
+  {
+    "id": "cut-roofs",
+    "crop": [
+      1000,
+      2500,
+      2400,
+      3300
+    ],
+    "osmIds": [],
+    "mode": "whole-object-painted-retouch",
+    "prompt": "cut-roofs-prompt.txt",
+    "reason": "Remove three clipped roof fragments drawn on paths without corresponding building footprints in the pinned guide."
+  }
+]

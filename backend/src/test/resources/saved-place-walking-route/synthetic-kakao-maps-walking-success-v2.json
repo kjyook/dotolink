@@ -1,0 +1,18 @@
+{
+  "_fixtureNotice": "SYNTHETIC_NON_USER_REPOSITORY_FIXED_PP_236",
+  "status": "OK",
+  "route": {
+    "properties": {
+      "totalDistance": 1234,
+      "totalTime": 987,
+      "landingUrl": "https://map.kakao.com/synthetic-only"
+    },
+    "legs": [
+      { "steps": [
+        { "properties": { "guidance": "synthetic-only" },
+          "path": { "points": [[127.1, 37.2], [127.15, 37.25]] } },
+        { "path": { "points": [[127.2, 37.3]] } }
+      ] }
+    ]
+  }
+}

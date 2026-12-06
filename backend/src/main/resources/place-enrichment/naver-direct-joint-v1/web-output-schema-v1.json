@@ -1,0 +1,255 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "applicability",
+    "applicabilityEvidence",
+    "facts",
+    "sources",
+    "introductionObservations"
+  ],
+  "properties": {
+    "applicability": {
+      "type": "string",
+      "enum": [
+        "FOOD",
+        "NON_FOOD",
+        "UNKNOWN"
+      ]
+    },
+    "applicabilityEvidence": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "ref",
+          "quote"
+        ],
+        "properties": {
+          "sourceId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "maxItems": 48,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "factId",
+          "field",
+          "status",
+          "value",
+          "menuRef",
+          "evidence"
+        ],
+        "properties": {
+          "factId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "field": {
+            "type": "string",
+            "enum": [
+              "FEATURE_REVIEW",
+              "MENU",
+              "PRICE",
+              "PARKING",
+              "BUSINESS_HOURS"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PRESENT",
+              "PARTIAL"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "menuRef": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 96
+          },
+          "evidence": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sourceId",
+                "ref",
+                "quote"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              }
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "relation",
+          "venueAddress",
+          "addressQuote"
+        ],
+        "properties": {
+          "sourceId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "TARGET",
+              "SAME_BRAND_OTHER_BRANCH",
+              "UNRELATED",
+              "UNKNOWN"
+            ]
+          },
+          "venueAddress": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 1024
+          },
+          "addressQuote": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 4096
+          }
+        }
+      }
+    },
+    "introductionObservations": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "topic",
+          "value",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "VENUE_FACT",
+              "REVIEW_OBSERVATION"
+            ]
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "AMENITY",
+              "SEATING",
+              "ATMOSPHERE",
+              "USAGE",
+              "VISIT_EXPERIENCE",
+              "DISTINCTIVE_FEATURE"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sourceId",
+                "ref",
+                "quote"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1024
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

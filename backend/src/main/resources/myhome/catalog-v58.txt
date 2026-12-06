@@ -1,0 +1,176 @@
+column|myhome_account|10|floor|text|false|||
+column|myhome_account|11|created_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_account|12|updated_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_account|1|owner_id|uuid|true|||
+column|myhome_account|2|revision|bigint|true|||0
+column|myhome_account|3|body_id|text|true|||
+column|myhome_account|4|outfit_id|text|false|||
+column|myhome_account|5|theme_id|text|true|||
+column|myhome_account|6|resting|text|false|||
+column|myhome_account|7|lighting|text|false|||
+column|myhome_account|8|greenery|text|false|||
+column|myhome_account|9|shelf|text|false|||
+column|myhome_activity|10|neutral_reward_group_id|uuid|false|||
+column|myhome_activity|1|id|uuid|true|||
+column|myhome_activity|2|owner_id|uuid|true|||
+column|myhome_activity|3|kind|text|true|||
+column|myhome_activity|4|reward_identity|text|true|||
+column|myhome_activity|5|source_card_id|uuid|false|||
+column|myhome_activity|6|provider_place_id|uuid|false|||
+column|myhome_activity|7|occurred_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_activity|8|economy_version|text|true|||
+column|myhome_activity|9|processed_at|timestamp with time zone|false|||
+column|myhome_daily_reward|1|owner_id|uuid|true|||
+column|myhome_daily_reward|2|kind|text|true|||
+column|myhome_daily_reward|3|reward_date|date|true|||
+column|myhome_daily_reward|4|counter|integer|true|||
+column|myhome_inventory|1|owner_id|uuid|true|||
+column|myhome_inventory|2|item_id|text|true|||
+column|myhome_inventory|3|acquired_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_ledger|1|owner_id|uuid|true|||
+column|myhome_ledger|2|business_key|text|true|||
+column|myhome_ledger|3|delta|bigint|true|||
+column|myhome_ledger|4|reason|text|true|||
+column|myhome_ledger|5|occurred_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_quest|1|owner_id|uuid|true|||
+column|myhome_quest|2|quest_id|text|true|||
+column|myhome_quest|3|period_key|text|true|||
+column|myhome_quest|4|goal|integer|true|||
+column|myhome_quest|5|progress|integer|true|||0
+column|myhome_quest|6|reward_amount|integer|true|||
+column|myhome_quest|7|economy_version|text|true|||
+column|myhome_quest|8|claim_until|timestamp with time zone|false|||
+column|myhome_quest|9|claimed_at|timestamp with time zone|false|||
+column|myhome_release|1|singleton|boolean|true|||true
+column|myhome_release|2|catalog_version|text|true|||
+column|myhome_release|3|economy_version|text|true|||
+column|myhome_release|4|cutover_at|timestamp with time zone|false|||
+column|myhome_release|5|quest_policy_started_at|timestamp with time zone|true|||
+column|myhome_request|1|owner_id|uuid|true|||
+column|myhome_request|2|request_id|uuid|true|||
+column|myhome_request|3|operation|text|true|||
+column|myhome_request|4|body_digest|text|true|||
+column|myhome_request|5|terminal_status|integer|true|||
+column|myhome_request|6|terminal_body|bytea|true|||
+column|myhome_request|7|created_at|timestamp with time zone|true|||clock_timestamp()
+column|myhome_wallet|1|owner_id|uuid|true|||
+column|myhome_wallet|2|balance|bigint|true|||
+column|myhome_wallet|3|updated_at|timestamp with time zone|true|||clock_timestamp()
+constraint|myhome_account|myhome_account_body_id_not_null|n|false|false|true|true|NOT NULL body_id
+constraint|myhome_account|myhome_account_body|c|false|false|true|true|CHECK (body_id = ANY (ARRAY['body.acorn'::text, 'body.chestnut'::text, 'body.milk-cream'::text, 'body.black-sesame'::text, 'body.cookie-patches'::text, 'body.honey-butter'::text, 'body.strawberry-milk'::text, 'body.mint-choco'::text, 'body.blueberry'::text, 'body.matcha-forest'::text, 'body.autumn-maple'::text, 'body.starry-night'::text]))
+constraint|myhome_account|myhome_account_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|myhome_account|myhome_account_outfit|c|false|false|true|true|CHECK (outfit_id = ANY (ARRAY['outfit.moonlight-pajamas'::text, 'outfit.honey-bear'::text, 'outfit.cloud-bunny'::text, 'outfit.clover-frog'::text, 'outfit.forest-mushroom'::text, 'outfit.butter-chick'::text, 'outfit.peach-mochi'::text, 'outfit.baby-dinosaur'::text, 'outfit.honey-bee'::text, 'outfit.strawberry-mochi'::text, 'outfit.baby-penguin'::text, 'outfit.lavender-lamb'::text]))
+constraint|myhome_account|myhome_account_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|myhome_account|myhome_account_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_account|myhome_account_pkey|p|false|false|true|true|PRIMARY KEY (owner_id)
+constraint|myhome_account|myhome_account_revision_not_null|n|false|false|true|true|NOT NULL revision
+constraint|myhome_account|myhome_account_revision|c|false|false|true|true|CHECK (revision >= 0 AND revision <= '9007199254740991'::bigint)
+constraint|myhome_account|myhome_account_slots|c|false|false|true|true|CHECK (resting IS NULL AND lighting IS NULL AND greenery IS NULL AND shelf IS NULL AND floor IS NULL)
+constraint|myhome_account|myhome_account_theme_id_not_null|n|false|false|true|true|NOT NULL theme_id
+constraint|myhome_account|myhome_account_theme|c|false|false|true|true|CHECK (theme_id = ANY (ARRAY['theme.cozy'::text, 'theme.sunny-forest'::text, 'theme.starry-forest'::text, 'theme.cozy-attic'::text, 'theme.rainy-bookroom'::text]))
+constraint|myhome_account|myhome_account_time|c|false|false|true|true|CHECK (updated_at >= created_at)
+constraint|myhome_account|myhome_account_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+constraint|myhome_activity|myhome_activity_economy_version_not_null|n|false|false|true|true|NOT NULL economy_version
+constraint|myhome_activity|myhome_activity_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|myhome_activity|myhome_activity_identity|u|false|false|true|true|UNIQUE (owner_id, kind, reward_identity)
+constraint|myhome_activity|myhome_activity_kind_not_null|n|false|false|true|true|NOT NULL kind
+constraint|myhome_activity|myhome_activity_kind|c|false|false|true|true|CHECK (kind = ANY (ARRAY['CHECK_IN'::text, 'SAVE'::text, 'VISIT'::text]))
+constraint|myhome_activity|myhome_activity_neutral_reward_fk|f|false|false|true|true|FOREIGN KEY (neutral_reward_group_id, owner_id) REFERENCES place_reward_groups(id, owner_id)
+constraint|myhome_activity|myhome_activity_occurred_at_not_null|n|false|false|true|true|NOT NULL occurred_at
+constraint|myhome_activity|myhome_activity_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|myhome_activity|myhome_activity_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_activity|myhome_activity_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|myhome_activity|myhome_activity_reward_identity_not_null|n|false|false|true|true|NOT NULL reward_identity
+constraint|myhome_activity|myhome_activity_source|c|false|false|true|true|CHECK ((kind = 'CHECK_IN'::text AND source_card_id IS NULL AND provider_place_id IS NULL AND neutral_reward_group_id IS NULL AND reward_identity ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'::text OR (kind = ANY (ARRAY['SAVE'::text, 'VISIT'::text])) AND source_card_id IS NOT NULL AND (provider_place_id IS NOT NULL AND neutral_reward_group_id IS NULL AND reward_identity = ('KAKAO:'::text || provider_place_id::text) OR provider_place_id IS NULL AND neutral_reward_group_id IS NOT NULL AND reward_identity = ('NEUTRAL:'::text || neutral_reward_group_id::text))) IS TRUE)
+constraint|myhome_activity|myhome_activity_time|c|false|false|true|true|CHECK (processed_at IS NULL OR processed_at >= occurred_at)
+constraint|myhome_activity|myhome_activity_version|c|false|false|true|true|CHECK (economy_version = 'acorn-v1'::text)
+constraint|myhome_daily_reward|myhome_daily_reward_counter_not_null|n|false|false|true|true|NOT NULL counter
+constraint|myhome_daily_reward|myhome_daily_reward_counter|c|false|false|true|true|CHECK (counter >= 0 AND counter <=
+CASE
+    WHEN kind = 'CHECK_IN'::text THEN 1
+    ELSE 3
+END)
+constraint|myhome_daily_reward|myhome_daily_reward_kind_not_null|n|false|false|true|true|NOT NULL kind
+constraint|myhome_daily_reward|myhome_daily_reward_kind|c|false|false|true|true|CHECK (kind = ANY (ARRAY['CHECK_IN'::text, 'SAVE'::text, 'VISIT'::text]))
+constraint|myhome_daily_reward|myhome_daily_reward_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|myhome_daily_reward|myhome_daily_reward_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_daily_reward|myhome_daily_reward_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, kind, reward_date)
+constraint|myhome_daily_reward|myhome_daily_reward_reward_date_not_null|n|false|false|true|true|NOT NULL reward_date
+constraint|myhome_inventory|myhome_inventory_acquired_at_not_null|n|false|false|true|true|NOT NULL acquired_at
+constraint|myhome_inventory|myhome_inventory_item_id_not_null|n|false|false|true|true|NOT NULL item_id
+constraint|myhome_inventory|myhome_inventory_item|c|false|false|true|true|CHECK (item_id = ANY (ARRAY['body.acorn'::text, 'body.chestnut'::text, 'body.milk-cream'::text, 'body.black-sesame'::text, 'body.cookie-patches'::text, 'body.honey-butter'::text, 'body.strawberry-milk'::text, 'body.mint-choco'::text, 'body.blueberry'::text, 'body.matcha-forest'::text, 'body.autumn-maple'::text, 'body.starry-night'::text, 'outfit.moonlight-pajamas'::text, 'outfit.honey-bear'::text, 'outfit.cloud-bunny'::text, 'outfit.clover-frog'::text, 'outfit.forest-mushroom'::text, 'outfit.butter-chick'::text, 'outfit.peach-mochi'::text, 'outfit.baby-dinosaur'::text, 'outfit.honey-bee'::text, 'outfit.strawberry-mochi'::text, 'outfit.baby-penguin'::text, 'outfit.lavender-lamb'::text, 'theme.cozy'::text, 'theme.sunny-forest'::text, 'theme.starry-forest'::text, 'theme.cozy-attic'::text, 'theme.rainy-bookroom'::text]))
+constraint|myhome_inventory|myhome_inventory_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|myhome_inventory|myhome_inventory_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_inventory|myhome_inventory_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, item_id)
+constraint|myhome_ledger|myhome_ledger_business_key_not_null|n|false|false|true|true|NOT NULL business_key
+constraint|myhome_ledger|myhome_ledger_delta_not_null|n|false|false|true|true|NOT NULL delta
+constraint|myhome_ledger|myhome_ledger_delta|c|false|false|true|true|CHECK (reason = 'PURCHASE'::text AND delta < 0 OR reason <> 'PURCHASE'::text AND delta > 0)
+constraint|myhome_ledger|myhome_ledger_key|c|false|false|true|true|CHECK (business_key ~ '^[!-~]{1,160}$'::text)
+constraint|myhome_ledger|myhome_ledger_occurred_at_not_null|n|false|false|true|true|NOT NULL occurred_at
+constraint|myhome_ledger|myhome_ledger_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|myhome_ledger|myhome_ledger_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_ledger|myhome_ledger_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, business_key)
+constraint|myhome_ledger|myhome_ledger_reason_not_null|n|false|false|true|true|NOT NULL reason
+constraint|myhome_ledger|myhome_ledger_reason|c|false|false|true|true|CHECK (reason = ANY (ARRAY['STARTER'::text, 'CHECK_IN'::text, 'SAVE'::text, 'VISIT'::text, 'PURCHASE'::text, 'QUEST'::text]))
+constraint|myhome_quest|myhome_quest_definition|c|false|false|true|true|CHECK (quest_id = 'onboarding.check-in'::text AND goal = 1 AND reward_amount = 10 OR quest_id = 'onboarding.save'::text AND goal = 1 AND reward_amount = 20 OR quest_id = 'onboarding.visit'::text AND goal = 1 AND reward_amount = 30 OR quest_id = 'weekly.check-in'::text AND goal = 3 AND reward_amount = 20 OR quest_id = 'weekly.save'::text AND goal = 3 AND reward_amount = 30 OR quest_id = 'weekly.visit'::text AND goal = 2 AND reward_amount = 40 OR quest_id = 'daily.check-in'::text AND goal = 1 AND reward_amount = 10 OR quest_id = 'daily.save'::text AND goal = 1 AND reward_amount = 30 OR quest_id = 'daily.visit'::text AND goal = 1 AND reward_amount = 50 OR quest_id = 'weekly-v2.check-in'::text AND goal = 5 AND reward_amount = 50 OR quest_id = 'weekly-v2.save'::text AND goal = 10 AND reward_amount = 80 OR quest_id = 'weekly-v2.visit'::text AND goal = 3 AND reward_amount = 150)
+constraint|myhome_quest|myhome_quest_economy_version_not_null|n|false|false|true|true|NOT NULL economy_version
+constraint|myhome_quest|myhome_quest_goal_not_null|n|false|false|true|true|NOT NULL goal
+constraint|myhome_quest|myhome_quest_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|myhome_quest|myhome_quest_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_quest|myhome_quest_period_key_not_null|n|false|false|true|true|NOT NULL period_key
+constraint|myhome_quest|myhome_quest_period|c|false|false|true|true|CHECK (quest_id ~~ 'onboarding.%'::text AND period_key = 'once'::text AND claim_until IS NULL OR (quest_id ~~ 'weekly.%'::text OR quest_id ~~ 'weekly-v2.%'::text) AND period_key ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'::text AND claim_until IS NOT NULL AND isfinite(claim_until) AND to_char((claim_until AT TIME ZONE 'Asia/Seoul'::text) - '14 days'::interval, 'YYYY-MM-DD'::text) = period_key AND EXTRACT(isodow FROM (claim_until AT TIME ZONE 'Asia/Seoul'::text)) = 1::numeric AND (claim_until AT TIME ZONE 'Asia/Seoul'::text)::time without time zone = '00:00:00'::time without time zone OR quest_id ~~ 'daily.%'::text AND period_key ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'::text AND claim_until IS NOT NULL AND isfinite(claim_until) AND to_char((claim_until AT TIME ZONE 'Asia/Seoul'::text) - '2 days'::interval, 'YYYY-MM-DD'::text) = period_key AND (claim_until AT TIME ZONE 'Asia/Seoul'::text)::time without time zone = '00:00:00'::time without time zone)
+constraint|myhome_quest|myhome_quest_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, quest_id, period_key)
+constraint|myhome_quest|myhome_quest_progress_not_null|n|false|false|true|true|NOT NULL progress
+constraint|myhome_quest|myhome_quest_progress|c|false|false|true|true|CHECK (progress >= 0 AND progress <= goal AND (claimed_at IS NULL OR progress = goal))
+constraint|myhome_quest|myhome_quest_quest_id_not_null|n|false|false|true|true|NOT NULL quest_id
+constraint|myhome_quest|myhome_quest_reward_amount_not_null|n|false|false|true|true|NOT NULL reward_amount
+constraint|myhome_quest|myhome_quest_version|c|false|false|true|true|CHECK (economy_version = 'acorn-v1'::text)
+constraint|myhome_release|myhome_release_catalog_version_not_null|n|false|false|true|true|NOT NULL catalog_version
+constraint|myhome_release|myhome_release_contract|c|false|false|true|true|CHECK (singleton AND catalog_version = 'my-home-v4'::text AND economy_version = 'acorn-v1'::text)
+constraint|myhome_release|myhome_release_economy_version_not_null|n|false|false|true|true|NOT NULL economy_version
+constraint|myhome_release|myhome_release_pkey|p|false|false|true|true|PRIMARY KEY (singleton)
+constraint|myhome_release|myhome_release_quest_policy_started_at_not_null|n|false|false|true|true|NOT NULL quest_policy_started_at
+constraint|myhome_release|myhome_release_quest_policy_started|c|false|false|true|true|CHECK (isfinite(quest_policy_started_at))
+constraint|myhome_release|myhome_release_singleton_not_null|n|false|false|true|true|NOT NULL singleton
+constraint|myhome_request|myhome_request_body_digest_not_null|n|false|false|true|true|NOT NULL body_digest
+constraint|myhome_request|myhome_request_body|c|false|false|true|true|CHECK (octet_length(terminal_body) >= 2 AND octet_length(terminal_body) <= 16384)
+constraint|myhome_request|myhome_request_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|myhome_request|myhome_request_digest|c|false|false|true|true|CHECK (body_digest ~ '^[0-9a-f]{64}$'::text)
+constraint|myhome_request|myhome_request_id|c|false|false|true|true|CHECK (request_id::text ~ '^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$'::text)
+constraint|myhome_request|myhome_request_operation_not_null|n|false|false|true|true|NOT NULL operation
+constraint|myhome_request|myhome_request_operation|c|false|false|true|true|CHECK (operation = ANY (ARRAY['CUSTOMIZATION'::text, 'ATTENDANCE'::text, 'PURCHASE'::text, 'QUEST_CLAIM'::text]))
+constraint|myhome_request|myhome_request_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|myhome_request|myhome_request_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_request|myhome_request_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, request_id)
+constraint|myhome_request|myhome_request_request_id_not_null|n|false|false|true|true|NOT NULL request_id
+constraint|myhome_request|myhome_request_status|c|false|false|true|true|CHECK (terminal_status = ANY (ARRAY[200, 404, 409]))
+constraint|myhome_request|myhome_request_terminal_body_not_null|n|false|false|true|true|NOT NULL terminal_body
+constraint|myhome_request|myhome_request_terminal_status_not_null|n|false|false|true|true|NOT NULL terminal_status
+constraint|myhome_wallet|myhome_wallet_balance_not_null|n|false|false|true|true|NOT NULL balance
+constraint|myhome_wallet|myhome_wallet_balance|c|false|false|true|true|CHECK (balance >= 0 AND balance <= 2147483647)
+constraint|myhome_wallet|myhome_wallet_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|myhome_wallet|myhome_wallet_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|myhome_wallet|myhome_wallet_pkey|p|false|false|true|true|PRIMARY KEY (owner_id)
+constraint|myhome_wallet|myhome_wallet_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+index|myhome_account|myhome_account_pkey|true|true|CREATE UNIQUE INDEX myhome_account_pkey ON pinpop.myhome_account USING btree (owner_id)
+index|myhome_activity|myhome_activity_identity|true|true|CREATE UNIQUE INDEX myhome_activity_identity ON pinpop.myhome_activity USING btree (owner_id, kind, reward_identity)
+index|myhome_activity|myhome_activity_pending|true|true|CREATE INDEX myhome_activity_pending ON pinpop.myhome_activity USING btree (owner_id, occurred_at, id) WHERE (processed_at IS NULL)
+index|myhome_activity|myhome_activity_pkey|true|true|CREATE UNIQUE INDEX myhome_activity_pkey ON pinpop.myhome_activity USING btree (id)
+index|myhome_daily_reward|myhome_daily_reward_pkey|true|true|CREATE UNIQUE INDEX myhome_daily_reward_pkey ON pinpop.myhome_daily_reward USING btree (owner_id, kind, reward_date)
+index|myhome_inventory|myhome_inventory_pkey|true|true|CREATE UNIQUE INDEX myhome_inventory_pkey ON pinpop.myhome_inventory USING btree (owner_id, item_id)
+index|myhome_ledger|myhome_ledger_owner_time|true|true|CREATE INDEX myhome_ledger_owner_time ON pinpop.myhome_ledger USING btree (owner_id, occurred_at)
+index|myhome_ledger|myhome_ledger_pkey|true|true|CREATE UNIQUE INDEX myhome_ledger_pkey ON pinpop.myhome_ledger USING btree (owner_id, business_key)
+index|myhome_quest|myhome_quest_owner_deadline|true|true|CREATE INDEX myhome_quest_owner_deadline ON pinpop.myhome_quest USING btree (owner_id, claim_until) WHERE (claimed_at IS NULL)
+index|myhome_quest|myhome_quest_pkey|true|true|CREATE UNIQUE INDEX myhome_quest_pkey ON pinpop.myhome_quest USING btree (owner_id, quest_id, period_key)
+index|myhome_release|myhome_release_pkey|true|true|CREATE UNIQUE INDEX myhome_release_pkey ON pinpop.myhome_release USING btree (singleton)
+index|myhome_request|myhome_request_pkey|true|true|CREATE UNIQUE INDEX myhome_request_pkey ON pinpop.myhome_request USING btree (owner_id, request_id)
+index|myhome_wallet|myhome_wallet_pkey|true|true|CREATE UNIQUE INDEX myhome_wallet_pkey ON pinpop.myhome_wallet USING btree (owner_id)
+table|myhome_account|r|false|false
+table|myhome_activity|r|false|false
+table|myhome_daily_reward|r|false|false
+table|myhome_inventory|r|false|false
+table|myhome_ledger|r|false|false
+table|myhome_quest|r|false|false
+table|myhome_release|r|false|false
+table|myhome_request|r|false|false
+table|myhome_wallet|r|false|false

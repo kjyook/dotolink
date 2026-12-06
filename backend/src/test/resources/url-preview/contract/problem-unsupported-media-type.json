@@ -1,0 +1,7 @@
+{
+  "type": "about:blank",
+  "title": "지원하지 않는 요청 미디어 타입입니다.",
+  "status": 415,
+  "code": "UNSUPPORTED_REQUEST_MEDIA_TYPE",
+  "requestId": "req-problem-0415"
+}

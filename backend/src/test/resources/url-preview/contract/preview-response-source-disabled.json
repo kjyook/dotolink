@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-disabled-0005",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/FlagOff001/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "NOT_EVALUATED",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": null,
+  "acquisition": {
+    "status": "DISABLED",
+    "reasonCode": "FEATURE_DISABLED",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "NOT_APPLICABLE",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "NOT_STARTED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": false
+}

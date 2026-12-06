@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["referenceFacts", "candidateVerdicts"],
+  "properties": {
+    "referenceFacts": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["referenceFactId", "field", "statement", "sourceIds"],
+        "properties": {
+          "referenceFactId": {"type": "string", "minLength": 1, "maxLength": 96},
+          "field": {
+            "type": "string",
+            "enum": ["FEATURE_REVIEW", "MENU", "PRICE", "PARKING", "BUSINESS_HOURS"]
+          },
+          "statement": {"type": "string", "minLength": 1, "maxLength": 4096},
+          "sourceIds": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {"type": "string", "minLength": 1, "maxLength": 96}
+          }
+        }
+      }
+    },
+    "candidateVerdicts": {
+      "type": "array",
+      "maxItems": 144,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidateId", "candidateFactId", "referenceFactId", "verdict", "reason"],
+        "properties": {
+          "candidateId": {"type": "string", "enum": ["candidate-1", "candidate-2", "candidate-3"]},
+          "candidateFactId": {"type": "string", "minLength": 1, "maxLength": 96},
+          "referenceFactId": {
+            "type": ["string", "null"],
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "verdict": {
+            "type": "string",
+            "enum": ["SUPPORTED", "CONTRADICTED", "INSUFFICIENT", "WRONG_TARGET", "AMBIGUOUS"]
+          },
+          "reason": {"type": "string", "minLength": 1, "maxLength": 1024}
+        }
+      }
+    }
+  }
+}

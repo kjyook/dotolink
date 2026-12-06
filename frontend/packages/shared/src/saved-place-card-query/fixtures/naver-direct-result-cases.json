@@ -1,0 +1,1802 @@
+{
+  "ready": {
+    "status": "READY",
+    "policyVersion": "naver-direct-enrichment.v1",
+    "researchedAt": "2026-10-17T00:00:00Z",
+    "reason": null,
+    "fields": {
+      "MENU": {
+        "applicability": "NOT_APPLICABLE",
+        "status": "NOT_APPLICABLE",
+        "factIds": []
+      },
+      "PRICE": {
+        "applicability": "NOT_APPLICABLE",
+        "status": "NOT_APPLICABLE",
+        "factIds": []
+      },
+      "PARKING": {
+        "applicability": "APPLICABLE",
+        "status": "PRESENT",
+        "factIds": [
+          "20000000-0000-4000-8000-000000000001"
+        ]
+      },
+      "BUSINESS_HOURS": {
+        "applicability": "APPLICABLE",
+        "status": "PRESENT",
+        "factIds": [
+          "20000000-0000-4000-8000-000000000002"
+        ]
+      }
+    },
+    "facts": [
+      {
+        "id": "20000000-0000-4000-8000-000000000001",
+        "field": "PARKING",
+        "value": "주차 불가",
+        "citationIds": [
+          "10000000-0000-4000-8000-000000000001"
+        ]
+      },
+      {
+        "id": "20000000-0000-4000-8000-000000000002",
+        "field": "BUSINESS_HOURS",
+        "value": "매일 10:00–18:00",
+        "citationIds": [
+          "10000000-0000-4000-8000-000000000001"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "10000000-0000-4000-8000-000000000001",
+        "sourceKind": "NAVER_PLACE_OBSERVATION",
+        "retrievalMethod": "NAVER_DIRECT_HTTP",
+        "sourceOrigin": "https://m.place.naver.com",
+        "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "observedAt": "2026-10-17T00:00:00Z",
+        "publishedAt": null
+      }
+    ],
+    "keywords": [
+      {
+        "id": "30000000-0000-4000-8000-000000000001",
+        "text": "여유로운 공간",
+        "citationIds": [
+          "10000000-0000-4000-8000-000000000001"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "warnings": [],
+    "description": null
+  },
+  "valid": [
+    {
+      "name": "PENDING",
+      "result": {
+        "status": "PENDING",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PROCESSING",
+      "result": {
+        "status": "PROCESSING",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "RETRY_WAIT",
+      "result": {
+        "status": "RETRY_WAIT",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "READY without mandatory keywords",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PARTIAL",
+      "result": {
+        "status": "PARTIAL",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PARTIAL",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED SOURCE_INCOMPLETE",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED IDENTITY_UNVERIFIED",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "IDENTITY_UNVERIFIED",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED ACCESS_BLOCKED",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "ACCESS_BLOCKED",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED PROVIDER_UNAVAILABLE",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "PROVIDER_UNAVAILABLE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED BUDGET_EXHAUSTED",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "BUDGET_EXHAUSTED",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED ATTEMPT_EXHAUSTED",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "ATTEMPT_EXHAUSTED",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED DEADLINE",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "DEADLINE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED INTERNAL_FAILURE",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "INTERNAL_FAILURE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "SKIPPED STALE_TARGET",
+      "result": {
+        "status": "SKIPPED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": "STALE_TARGET",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "SKIPPED CAPABILITY_EXPIRED",
+      "result": {
+        "status": "SKIPPED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": "CAPABILITY_EXPIRED",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "SKIPPED OWNER_INACTIVE",
+      "result": {
+        "status": "SKIPPED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": "OWNER_INACTIVE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "READY reason",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "READY null date",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "READY missing field",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PARTIAL",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PARTIAL with complete fields",
+      "result": {
+        "status": "PARTIAL",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PARTIAL no practical fact",
+      "result": {
+        "status": "PARTIAL",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED with fact",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "SOURCE_INCOMPLETE",
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED null reason",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "FAILED hard stop reason",
+      "result": {
+        "status": "FAILED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "STALE_TARGET",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "SKIPPED researchedAt",
+      "result": {
+        "status": "SKIPPED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": "STALE_TARGET",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "SKIPPED failed reason",
+      "result": {
+        "status": "SKIPPED",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": "DEADLINE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PENDING reason",
+      "result": {
+        "status": "PENDING",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": "DEADLINE",
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "PENDING warning",
+      "result": {
+        "status": "PENDING",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [
+          {
+            "code": "SKIPPED",
+            "field": null
+          }
+        ],
+        "description": null
+      }
+    },
+    {
+      "name": "PENDING fields",
+      "result": {
+        "status": "PENDING",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": null,
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "APPLICABLE",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "UNKNOWN",
+            "status": "UNKNOWN",
+            "factIds": []
+          }
+        },
+        "facts": [],
+        "citations": [],
+        "keywords": [],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "future observed",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-18T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "future published",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": "2026-10-18T00:00:00Z"
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "wrong field ref",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "source method mismatch",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "주차 불가",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "TAVILY_SEARCH",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    },
+    {
+      "name": "URL fact",
+      "result": {
+        "status": "READY",
+        "policyVersion": "naver-direct-enrichment.v1",
+        "researchedAt": "2026-10-17T00:00:00Z",
+        "reason": null,
+        "fields": {
+          "MENU": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PRICE": {
+            "applicability": "NOT_APPLICABLE",
+            "status": "NOT_APPLICABLE",
+            "factIds": []
+          },
+          "PARKING": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000001"
+            ]
+          },
+          "BUSINESS_HOURS": {
+            "applicability": "APPLICABLE",
+            "status": "PRESENT",
+            "factIds": [
+              "20000000-0000-4000-8000-000000000002"
+            ]
+          }
+        },
+        "facts": [
+          {
+            "id": "20000000-0000-4000-8000-000000000001",
+            "field": "PARKING",
+            "value": "https://source.invalid/private",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          },
+          {
+            "id": "20000000-0000-4000-8000-000000000002",
+            "field": "BUSINESS_HOURS",
+            "value": "매일 10:00–18:00",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "10000000-0000-4000-8000-000000000001",
+            "sourceKind": "NAVER_PLACE_OBSERVATION",
+            "retrievalMethod": "NAVER_DIRECT_HTTP",
+            "sourceOrigin": "https://m.place.naver.com",
+            "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "observedAt": "2026-10-17T00:00:00Z",
+            "publishedAt": null
+          }
+        ],
+        "keywords": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "text": "여유로운 공간",
+            "citationIds": [
+              "10000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "description": null
+      }
+    }
+  ]
+}

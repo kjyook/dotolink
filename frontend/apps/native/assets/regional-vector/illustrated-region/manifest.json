@@ -1,0 +1,5251 @@
+{
+  "revision": "dotolink-seongsu-illustrated-region-v7-stations",
+  "bounds": [
+    127.0298,
+    37.53744728314696,
+    127.0642,
+    37.5526
+  ],
+  "mercatorBounds": [
+    14140892.651571382,
+    4514287.132509875,
+    14144722.042054672,
+    4516414.571667256
+  ],
+  "groundSize": [
+    3036.226922893437,
+    1686.7927349387471
+  ],
+  "atlasSize": [
+    20000,
+    11111
+  ],
+  "sourceSnapshotSha256": "d8a917d38d325a1a4ed44e4886bedc28501ff2c70ebd50fcaa930dcb97368772",
+  "gridSha256": "b3b35d24a34675efe15e18a3209834d81fd77bfb35d37d83184c2ef098d82d34",
+  "exporterSha256": "fba17ba0663a169d0f5f6deaf257af9ac1118a14694d2e0ab1584094306dc851",
+  "panels": [
+    {
+      "id": "panel-0-0",
+      "artworkSha256": "4a3818ac109a0992cfd483bbc61855df06ada26a70f8326f6374abca6f03d12e",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "e4e3f694053adfad46ceb5c85fb0541735c03fcfd2c694b75039440d0b21ed13",
+      "mercatorBounds": [
+        14140892.651571382,
+        4515882.71187791,
+        14141849.999192204,
+        4516414.571667256
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54881210953656,
+        127.0384,
+        37.552600000000005
+      ]
+    },
+    {
+      "id": "panel-0-1",
+      "artworkSha256": "f77c4e25a02afecaae6623328b6b53942ed4f9d29009ef9f6cf68630920645a9",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "bd548757678925e7d28ce095dfc3ca1061333a3f9dc084c4c726a3700f4dba1c",
+      "mercatorBounds": [
+        14141849.999192204,
+        4515882.71187791,
+        14142807.346813027,
+        4516414.571667256
+      ],
+      "bounds": [
+        127.0384,
+        37.54881210953656,
+        127.04700000000001,
+        37.552600000000005
+      ]
+    },
+    {
+      "id": "panel-0-2",
+      "artworkSha256": "af96d0ea03c1bef76ec6e5a665b3571af249f208fda811a5dfb6f58b3509e400",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "2e55cc561a32356ee7cee7a8d6e6c26db96e0c5f81ba03c35afc84e06d64c776",
+      "mercatorBounds": [
+        14142807.346813027,
+        4515882.71187791,
+        14143764.69443385,
+        4516414.571667256
+      ],
+      "bounds": [
+        127.04700000000001,
+        37.54881210953656,
+        127.05559999999998,
+        37.552600000000005
+      ]
+    },
+    {
+      "id": "panel-0-3",
+      "artworkSha256": "f3acf5fd41ace7ec77e30c5d1748cbbee2e925a319a9716bb303d408b57ef90b",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "7814b45eba6bfba1cde21e954ecb41c9a7beef1e7612ff55f99225b7b0350b13",
+      "mercatorBounds": [
+        14143764.69443385,
+        4515882.71187791,
+        14144722.042054672,
+        4516414.571667256
+      ],
+      "bounds": [
+        127.05559999999998,
+        37.54881210953656,
+        127.0642,
+        37.552600000000005
+      ]
+    },
+    {
+      "id": "panel-1-0",
+      "artworkSha256": "1fb07c6691e87728c7c1215ea0108d25f4b6b370e84cd40db578812a40899002",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "87914589c0a763924d2c0e73e379e177bc1b15479b719f900a8bfe0f8b461c4f",
+      "mercatorBounds": [
+        14140892.651571382,
+        4515350.852088565,
+        14141849.999192204,
+        4515882.71187791
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.5450240265687,
+        127.0384,
+        37.54881210953656
+      ]
+    },
+    {
+      "id": "panel-1-1",
+      "artworkSha256": "533f3b695de2af06d9d4a8b04a980122d0646062a5236064b95c92c13829b62b",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "a920999ece6557f78fbbdf350abf953c15a5a3f4f631fc468599dcb206e7b683",
+      "mercatorBounds": [
+        14141849.999192204,
+        4515350.852088565,
+        14142807.346813027,
+        4515882.71187791
+      ],
+      "bounds": [
+        127.0384,
+        37.5450240265687,
+        127.04700000000001,
+        37.54881210953656
+      ]
+    },
+    {
+      "id": "panel-1-2",
+      "artworkSha256": "176f13af96fe3c38bb74d6f09c23116cb4cdb2d30002a170e867af2ab2e65c63",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "16321eb08eb05969ff6503dd5e2a295bb8bb857046c8f9dda160cb1b95cf7ca2",
+      "mercatorBounds": [
+        14142807.346813027,
+        4515350.852088565,
+        14143764.69443385,
+        4515882.71187791
+      ],
+      "bounds": [
+        127.04700000000001,
+        37.5450240265687,
+        127.05559999999998,
+        37.54881210953656
+      ]
+    },
+    {
+      "id": "panel-1-3",
+      "artworkSha256": "d0c53f40f166a3e9eddd4fec63bd9393ab959d9cfc59e30b009f595d9386d784",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "cd03a7dd9ceb37966bcb2e38e23de70a1f5803866c70dc490613951fd9cf3b38",
+      "mercatorBounds": [
+        14143764.69443385,
+        4515350.852088565,
+        14144722.042054672,
+        4515882.71187791
+      ],
+      "bounds": [
+        127.05559999999998,
+        37.5450240265687,
+        127.0642,
+        37.54881210953656
+      ]
+    },
+    {
+      "id": "panel-2-0",
+      "artworkSha256": "136b3890effab4cfc18f9491da2fc2717b99cae0dc8a0e4e0d494338474216da",
+      "size": [
+        1682,
+        935
+      ],
+      "guideSha256": "1385ad09e60a1860cef8f8bc34cbba4b30b981949a2622f2032b2fd054750f7c",
+      "mercatorBounds": [
+        14140892.651571382,
+        4514818.9922992205,
+        14141849.999192204,
+        4515350.852088565
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54123575110323,
+        127.0384,
+        37.5450240265687
+      ]
+    },
+    {
+      "id": "panel-2-1",
+      "artworkSha256": "4b064aa0881b947ddf1382bddb2c896e87657b8718b422b0955ebd5ea061e614",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "9270767275f2d47d12c97ad8ff007a876d2cc1f072526271670094793905a56d",
+      "mercatorBounds": [
+        14141849.999192204,
+        4514818.9922992205,
+        14142807.346813027,
+        4515350.852088565
+      ],
+      "bounds": [
+        127.0384,
+        37.54123575110323,
+        127.04700000000001,
+        37.5450240265687
+      ]
+    },
+    {
+      "id": "panel-2-2",
+      "artworkSha256": "3897b3265593faaabc4cf8c8a491351b9afd19ecd8d455958e2188208cf483ef",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "011e8f7dfd4ef872afcabf569f8be56c9b840d86cfdc2fec330ad200e36eb5b1",
+      "mercatorBounds": [
+        14142807.346813027,
+        4514818.9922992205,
+        14143764.69443385,
+        4515350.852088565
+      ],
+      "bounds": [
+        127.04700000000001,
+        37.54123575110323,
+        127.05559999999998,
+        37.5450240265687
+      ]
+    },
+    {
+      "id": "panel-2-3",
+      "artworkSha256": "6fbc3dbabf975c5208a452e9cd1f9990ec26d8b9373238a3d9594e387def0902",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "048bb29347886bdfa05607e847fa7dd513d0a176bf620737bb1e57ce332d70ba",
+      "mercatorBounds": [
+        14143764.69443385,
+        4514818.9922992205,
+        14144722.042054672,
+        4515350.852088565
+      ],
+      "bounds": [
+        127.05559999999998,
+        37.54123575110323,
+        127.0642,
+        37.5450240265687
+      ]
+    },
+    {
+      "id": "panel-3-0",
+      "artworkSha256": "fc1303ebc79ba06877fe0a866f4ff749a0dc06282a25b24d99dec4948a352c29",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "542bbb960850c121352ad448fd123eca11bff4bcd5010a18b4228e55ac2abff8",
+      "mercatorBounds": [
+        14140892.651571382,
+        4514287.132509875,
+        14141849.999192204,
+        4514818.9922992205
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.53744728314696,
+        127.0384,
+        37.54123575110323
+      ]
+    },
+    {
+      "id": "panel-3-1",
+      "artworkSha256": "19ff26a0fd84f91c4040cf7af9a9f76fbfac250cd2e5da309e48ccfd75559088",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "5e207353bbed5f6f91f08e7b55be7969da10cec8a955cd8e5ad0dcef9b8feea1",
+      "mercatorBounds": [
+        14141849.999192204,
+        4514287.132509875,
+        14142807.346813027,
+        4514818.9922992205
+      ],
+      "bounds": [
+        127.0384,
+        37.53744728314696,
+        127.04700000000001,
+        37.54123575110323
+      ]
+    },
+    {
+      "id": "panel-3-2",
+      "artworkSha256": "bd8c50eb8ca0f7c5f720a4920bc7ac4cdb79e522c734853f13e645c369d1a92f",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "8cf7f85a9382c77e66595b59fd00498a4debb1aa495c3716c5e91bd2a2c58fc4",
+      "mercatorBounds": [
+        14142807.346813027,
+        4514287.132509875,
+        14143764.69443385,
+        4514818.9922992205
+      ],
+      "bounds": [
+        127.04700000000001,
+        37.53744728314696,
+        127.05559999999998,
+        37.54123575110323
+      ]
+    },
+    {
+      "id": "panel-3-3",
+      "artworkSha256": "cfc8781be6e4be16f76e8c1d2ce736d49e06ff62b182481779dee4b435980e78",
+      "size": [
+        1683,
+        935
+      ],
+      "guideSha256": "c56f7c8e65ea6f35c861f873010c2d3866433a9de9b1ab356af0040393072cf0",
+      "mercatorBounds": [
+        14143764.69443385,
+        4514287.132509875,
+        14144722.042054672,
+        4514818.9922992205
+      ],
+      "bounds": [
+        127.05559999999998,
+        37.53744728314696,
+        127.0642,
+        37.54123575110323
+      ]
+    }
+  ],
+  "master": {
+    "revision": "painted-artwork-stations-v3",
+    "method": "painted-image-composition",
+    "size": [
+      20000,
+      11111
+    ],
+    "mercatorBounds": [
+      14140892.651571382,
+      4514287.132509875,
+      14144722.042054672,
+      4516414.571667256
+    ],
+    "sourceSnapshotSha256": "d8a917d38d325a1a4ed44e4886bedc28501ff2c70ebd50fcaa930dcb97368772",
+    "generatorSha256": "3e9b88d17878ebd47d5a9f8215e155b27dd71ef41f7c2e2668ecf3fe2e516437",
+    "paintedSources": [
+      {
+        "file": "illustrated-region/source/panel-0-0.png",
+        "sha256": "4a3818ac109a0992cfd483bbc61855df06ada26a70f8326f6374abca6f03d12e",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14140892.651571382,
+          4515882.71187791,
+          14141849.999192204,
+          4516414.571667256
+        ],
+        "destination": [
+          0,
+          0,
+          5000,
+          2778
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-0-1.png",
+        "sha256": "f77c4e25a02afecaae6623328b6b53942ed4f9d29009ef9f6cf68630920645a9",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14141849.999192204,
+          4515882.71187791,
+          14142807.346813027,
+          4516414.571667256
+        ],
+        "destination": [
+          5000,
+          0,
+          10000,
+          2778
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-0-2.png",
+        "sha256": "af96d0ea03c1bef76ec6e5a665b3571af249f208fda811a5dfb6f58b3509e400",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14142807.346813027,
+          4515882.71187791,
+          14143764.69443385,
+          4516414.571667256
+        ],
+        "destination": [
+          10000,
+          0,
+          15000,
+          2778
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-0-3.png",
+        "sha256": "f3acf5fd41ace7ec77e30c5d1748cbbee2e925a319a9716bb303d408b57ef90b",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14143764.69443385,
+          4515882.71187791,
+          14144722.042054672,
+          4516414.571667256
+        ],
+        "destination": [
+          15000,
+          0,
+          20000,
+          2778
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-1-0.png",
+        "sha256": "1fb07c6691e87728c7c1215ea0108d25f4b6b370e84cd40db578812a40899002",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14140892.651571382,
+          4515350.852088565,
+          14141849.999192204,
+          4515882.71187791
+        ],
+        "destination": [
+          0,
+          2778,
+          5000,
+          5556
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-1-1.png",
+        "sha256": "533f3b695de2af06d9d4a8b04a980122d0646062a5236064b95c92c13829b62b",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14141849.999192204,
+          4515350.852088565,
+          14142807.346813027,
+          4515882.71187791
+        ],
+        "destination": [
+          5000,
+          2778,
+          10000,
+          5556
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-1-2.png",
+        "sha256": "176f13af96fe3c38bb74d6f09c23116cb4cdb2d30002a170e867af2ab2e65c63",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14142807.346813027,
+          4515350.852088565,
+          14143764.69443385,
+          4515882.71187791
+        ],
+        "destination": [
+          10000,
+          2778,
+          15000,
+          5556
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-1-3.png",
+        "sha256": "d0c53f40f166a3e9eddd4fec63bd9393ab959d9cfc59e30b009f595d9386d784",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14143764.69443385,
+          4515350.852088565,
+          14144722.042054672,
+          4515882.71187791
+        ],
+        "destination": [
+          15000,
+          2778,
+          20000,
+          5556
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-2-0.png",
+        "sha256": "136b3890effab4cfc18f9491da2fc2717b99cae0dc8a0e4e0d494338474216da",
+        "size": [
+          1682,
+          935
+        ],
+        "mercatorBounds": [
+          14140892.651571382,
+          4514818.9922992205,
+          14141849.999192204,
+          4515350.852088565
+        ],
+        "destination": [
+          0,
+          5556,
+          5000,
+          8333
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-2-1.png",
+        "sha256": "4b064aa0881b947ddf1382bddb2c896e87657b8718b422b0955ebd5ea061e614",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14141849.999192204,
+          4514818.9922992205,
+          14142807.346813027,
+          4515350.852088565
+        ],
+        "destination": [
+          5000,
+          5556,
+          10000,
+          8333
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-2-2.png",
+        "sha256": "3897b3265593faaabc4cf8c8a491351b9afd19ecd8d455958e2188208cf483ef",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14142807.346813027,
+          4514818.9922992205,
+          14143764.69443385,
+          4515350.852088565
+        ],
+        "destination": [
+          10000,
+          5556,
+          15000,
+          8333
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-2-3.png",
+        "sha256": "6fbc3dbabf975c5208a452e9cd1f9990ec26d8b9373238a3d9594e387def0902",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14143764.69443385,
+          4514818.9922992205,
+          14144722.042054672,
+          4515350.852088565
+        ],
+        "destination": [
+          15000,
+          5556,
+          20000,
+          8333
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-3-0.png",
+        "sha256": "fc1303ebc79ba06877fe0a866f4ff749a0dc06282a25b24d99dec4948a352c29",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14140892.651571382,
+          4514287.132509875,
+          14141849.999192204,
+          4514818.9922992205
+        ],
+        "destination": [
+          0,
+          8333,
+          5000,
+          11111
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-3-1.png",
+        "sha256": "19ff26a0fd84f91c4040cf7af9a9f76fbfac250cd2e5da309e48ccfd75559088",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14141849.999192204,
+          4514287.132509875,
+          14142807.346813027,
+          4514818.9922992205
+        ],
+        "destination": [
+          5000,
+          8333,
+          10000,
+          11111
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-3-2.png",
+        "sha256": "bd8c50eb8ca0f7c5f720a4920bc7ac4cdb79e522c734853f13e645c369d1a92f",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14142807.346813027,
+          4514287.132509875,
+          14143764.69443385,
+          4514818.9922992205
+        ],
+        "destination": [
+          10000,
+          8333,
+          15000,
+          11111
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-region/source/panel-3-3.png",
+        "sha256": "cfc8781be6e4be16f76e8c1d2ce736d49e06ff62b182481779dee4b435980e78",
+        "size": [
+          1683,
+          935
+        ],
+        "mercatorBounds": [
+          14143764.69443385,
+          4514287.132509875,
+          14144722.042054672,
+          4514818.9922992205
+        ],
+        "destination": [
+          15000,
+          8333,
+          20000,
+          11111
+        ],
+        "role": "region"
+      },
+      {
+        "file": "illustrated-200m/source/artwork.png",
+        "sha256": "540b292a998998d38618cbd5dff1be2d786b552de260a04b205ee9eb7aee53bb",
+        "size": [
+          1254,
+          1254
+        ],
+        "mercatorBounds": [
+          14141957.64387262,
+          4515467.05505239,
+          14142209.896373121,
+          4515719.307552891
+        ],
+        "destination": [
+          5562,
+          3631,
+          6880,
+          4949
+        ],
+        "role": "focus"
+      }
+    ],
+    "stitcherSha256": "6101a871024fb26ea76e53801526244c46ec8cf93be2ece00aebabe5c239f929",
+    "paintingRepairs": [
+      {
+        "id": "vertical-1-0",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          1235,
+          0,
+          2131,
+          1870
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          3669,
+          0,
+          6331,
+          5556
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-1-0-input.png",
+            "sha256": "69efc9f4ff32e1ea546bc63c9ce1a99578537645bf54d670e56f857378c534ad"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-1-0-guide.png",
+            "sha256": "0510314b8749c3f7222645dea054d28bb002e043ceea3d5569aad2cda9e9e733"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-1-0-painted.png",
+            "sha256": "36acdde651e8e0cf31f0fabe8b9a1f976c927ce4177f7a2ad39866d0edfd44df"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "vertical-1-1",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          1235,
+          1870,
+          2131,
+          3740
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          3669,
+          5556,
+          6331,
+          11111
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-1-1-input.png",
+            "sha256": "3e120d9d043bcc3b340e9d040695a72e6f25675ccd25103c1d81a045d43e29b5"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-1-1-guide.png",
+            "sha256": "61cf1f24cdd496f83495ff248a8919e1e791e7eaf10c380c050375db86c3d429"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-1-1-painted.png",
+            "sha256": "b018efdfaef6854f9a21334508bf321008ddb0089899b17415495c4eb79d83ce"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "vertical-2-0",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          2918,
+          0,
+          3814,
+          1870
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          8669,
+          0,
+          11331,
+          5556
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-2-0-input.png",
+            "sha256": "8407345c449288d943bab9708c2cfaf9f7c44dd0357e664447621af6ca51cd3d"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-2-0-guide.png",
+            "sha256": "a10a9934890605addb8ba9f686411f610e699979c563d2a21976e4ea90d23728"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-2-0-painted.png",
+            "sha256": "cb9dd4fdbae11fbe35e02888a24f6c555a58cdbc37befd64233510a0f3091473"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "vertical-2-1",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          2918,
+          1870,
+          3814,
+          3740
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          8669,
+          5556,
+          11331,
+          11111
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-2-1-input.png",
+            "sha256": "f2ef118042fcd8385adfbf9076513b612d5e0840b639301d17890b337e6b9d48"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-2-1-guide.png",
+            "sha256": "9c48e68ba065268591cadc8ddc08d38c9d5c7820f5997bf0a4bbc4b20f078122"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-2-1-painted.png",
+            "sha256": "d758c991b70f36542bb68066791fc467640d93af0da46b352a20d2078a44a6af"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "vertical-3-0",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          4601,
+          0,
+          5497,
+          1870
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          13669,
+          0,
+          16331,
+          5556
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-3-0-input.png",
+            "sha256": "7f41ff0c067eabdc3dc49b2f8d3078e5517a9dd52ef16c92f5112d32e58c6af0"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-3-0-guide.png",
+            "sha256": "526702fa93fd1422c0894bbbe162b206ae871ddc55d9810e261680369e30cb60"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-3-0-painted.png",
+            "sha256": "3c297bf89096323585007fe4dddcf9cf647309d16ed92dad75b686d2d9b5ab26"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "vertical-3-1",
+        "stage": "vertical",
+        "axis": "vertical",
+        "crop": [
+          4601,
+          1870,
+          5497,
+          3740
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          13669,
+          5556,
+          16331,
+          11111
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/vertical-3-1-input.png",
+            "sha256": "6dbfb63e3262ac05b83c0a3fc05b1b4d51e79c8e82e292e4c4ebb7f264434008"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/vertical-3-1-guide.png",
+            "sha256": "84a09791d49fda25e6156addcb694c8076fed43da3fdc1f917abe3788c11dcc1"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/vertical-3-1-painted.png",
+            "sha256": "0cdd330344f268c79197d2ff81204403967134698b7aa2e7a16b65ee3acf3514"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/vertical-prompt.txt",
+          "sha256": "061707eb497f60a84d443be04aee7b8ae04f4f39218c43161a5ee99aebf9f893"
+        }
+      },
+      {
+        "id": "horizontal-1-0",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          0,
+          535,
+          2400,
+          1335
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          0,
+          1589,
+          7130,
+          3966
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-1-0-input.png",
+            "sha256": "cd029bc1273d61060647c07d93b33501c6f8c775828bd877175f3bde90ca41f0"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-1-0-guide.png",
+            "sha256": "ec0c0616fa3a38f0b603d10fd01e1055091ea83f046d498566bc920aaceb86df"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-1-0-painted.png",
+            "sha256": "7cdf3d67f3092bde77a6e51f54368939608e898d48f4915f79d367bbb50cfc49"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-1-1",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          2166,
+          535,
+          4566,
+          1335
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          6435,
+          1589,
+          13565,
+          3966
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-1-1-input.png",
+            "sha256": "6bd277df8fad2be0cfef67accb3e79f44ce65ac0144926a9a95c06f89a2138e9"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-1-1-guide.png",
+            "sha256": "7c4e184ad99bdbde630b3640e79ad1c9684fa76d4a96b1432a31e2be7d308219"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-1-1-painted.png",
+            "sha256": "9dbd9f8c7ae306a15bb8368bfdd9565fb14a5ca6df43dd09a25838c07b61b6f6"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-1-2",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          4332,
+          535,
+          6732,
+          1335
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          12870,
+          1589,
+          20000,
+          3966
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-1-2-input.png",
+            "sha256": "c28cf41cc30f7eb9f88df0f8d49a8e93b5847a00c0a5b5ce20959316af2fdad7"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-1-2-guide.png",
+            "sha256": "785dca950d6f1acccd07965af69220d013a43eb5eef423c0dfc941228a6c3065"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-1-2-painted.png",
+            "sha256": "abe9112de4356ed69a2602f19668c31ca0f4670526e7d76daa84e6884f545c7c"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-2-0",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          0,
+          1470,
+          2400,
+          2270
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          0,
+          4367,
+          7130,
+          6744
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-2-0-input.png",
+            "sha256": "4cb2e35aa1facd77252bee828011980e8cf29e5b1ff60ff4e65343c371145ee8"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-2-0-guide.png",
+            "sha256": "3beb1d59bb4bb816b9ab160672f1e8065d2fb5caca61aef419ff4fc8843a8990"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-2-0-painted.png",
+            "sha256": "5c40c33158f990501533c48c2be29b82d0e1cd55caaa98f53a1b162396846bac"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-2-1",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          2166,
+          1470,
+          4566,
+          2270
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          6435,
+          4367,
+          13565,
+          6744
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-2-1-input.png",
+            "sha256": "3600a26302b097da87a327ba978e6cea2a1b0a6f77a033c5ac682ea1676900b9"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-2-1-guide.png",
+            "sha256": "74fa8bc92fb779e530c5a166cf8a6fc0b662174ca41b2678ab99b3912209e685"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-2-1-painted.png",
+            "sha256": "9cb51ffbab8a26810b248c42e7bd09bc19455f1546360505d3d26397046faa37"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-2-2",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          4332,
+          1470,
+          6732,
+          2270
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          12870,
+          4367,
+          20000,
+          6744
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-2-2-input.png",
+            "sha256": "d57e86a106bad25b2badc357517afb1bae4ff6b8fcf4a597e75f1c3eff742306"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-2-2-guide.png",
+            "sha256": "dbfb6ab158104b70651c9385c3cf142327d44fb1754f58b82e27712d345a4cce"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-2-2-painted.png",
+            "sha256": "34f72638d921d839a30baaca999292db3904f4bf94c8d2bcca2466bb40d93154"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-3-0",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          0,
+          2405,
+          2400,
+          3205
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          0,
+          7145,
+          7130,
+          9522
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-3-0-input.png",
+            "sha256": "873d95060454f550e8f79f94a46b2cc3e0197fa0ee84875da7b5f046efa9e964"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-3-0-guide.png",
+            "sha256": "e1875ebff2362be0429873b87cd2d3a8d5d6cedb57832494965e933cf3f898e3"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-3-0-painted.png",
+            "sha256": "7736fc82a75cc274b92c8bebbbd1d85c1dd88a40eb835302396251a7399a6ec5"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-3-1",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          2166,
+          2405,
+          4566,
+          3205
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          6435,
+          7145,
+          13565,
+          9522
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-3-1-input.png",
+            "sha256": "889eed149ec04bc7478db365bd8988b33f57566c79a0279d810becd4133172ec"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-3-1-guide.png",
+            "sha256": "f63bf2e306a38739647a38ba53583767b90647e90a6e650cbd0aa9d2a82c5ffa"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-3-1-painted.png",
+            "sha256": "140fa00eaa5cda7d1b8f7fd033cabde7af0f82d9dfa6b2009bede3dac180c65d"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "horizontal-3-2",
+        "stage": "horizontal",
+        "axis": "horizontal",
+        "crop": [
+          4332,
+          2405,
+          6732,
+          3205
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          12870,
+          7145,
+          20000,
+          9522
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/horizontal-3-2-input.png",
+            "sha256": "2ba152ed6015893ba1e3eaab7956e6308124c117bb77b106fbdcacbd22c85673"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/horizontal-3-2-guide.png",
+            "sha256": "80157517fb7884e7fb4401d2ee491debf782d86f114d99cb348ed445e66150a6"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/horizontal-3-2-painted.png",
+            "sha256": "9aef0b95580587a771a81ee8b7b462ccb8be22938b48733b66a955016cfaa6c2"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/horizontal-prompt.txt",
+          "sha256": "d6c70baf83c272f90d43273e7f7fa04bd02c0f4703278def6c0d916bf0c8d25d"
+        }
+      },
+      {
+        "id": "river-crossing",
+        "stage": "junction",
+        "axis": "horizontal",
+        "crop": [
+          300,
+          2355,
+          2500,
+          3255
+        ],
+        "canvasSize": [
+          6732,
+          3740
+        ],
+        "masterCrop": [
+          891,
+          6996,
+          7427,
+          9670
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/river-crossing-input.png",
+            "sha256": "e64967f9e1d3dfcb9f95729de9f2c6a5e946fc0a14ed9e9763d358e3e01e8f2d"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/river-crossing-guide.png",
+            "sha256": "0cafc3b9224aa76faa544fe835c6ab07e63f1a04197d46fb6e66060790e82d7e"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/river-crossing-painted.png",
+            "sha256": "9ee613cd884ec9606d2ac12a14c1d047f03e1364d644fa091b64ad6f66bb45f7"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/junction-prompt.txt",
+          "sha256": "34584ff9f3476d83c3c1e9c210eadcd5d87dc6c47e00c05f51e0c06355debeae"
+        }
+      },
+      {
+        "id": "focus-left",
+        "stage": "focus-vertical",
+        "axis": "vertical",
+        "crop": [
+          5178,
+          3247,
+          5946,
+          5333
+        ],
+        "canvasSize": [
+          20000,
+          11111
+        ],
+        "masterCrop": [
+          5178,
+          3247,
+          5946,
+          5333
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/focus-left-input.png",
+            "sha256": "d53ea9ad9b7068bdc7edd6790081f559998e8fbd493930e35f624694f0b91aa3"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/focus-left-guide.png",
+            "sha256": "f982c0c7fbaf4ee66772d6bc54225a354ae8a8a2f61d6839229709f8aba4b3b9"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/focus-left-painted.png",
+            "sha256": "148b6d87310ec277378b925a72ad89303694e83af203f20ed5b34bbc7b76d509"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/focus-vertical-prompt.txt",
+          "sha256": "9c62463abaa5935eb4043d41ba2298178d5267d7890e109521679d69dedfedb1"
+        }
+      },
+      {
+        "id": "focus-right",
+        "stage": "focus-vertical",
+        "axis": "vertical",
+        "crop": [
+          6496,
+          3247,
+          7264,
+          5333
+        ],
+        "canvasSize": [
+          20000,
+          11111
+        ],
+        "masterCrop": [
+          6496,
+          3247,
+          7264,
+          5333
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/focus-right-input.png",
+            "sha256": "100f8d3f5a886fb409741f654ccf9ba6fb89a212cea96bb198bbee717b752ca7"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/focus-right-guide.png",
+            "sha256": "f2f7c901fb92eda1f04c822176c74037e2adfe86880b20873a8dd0f22c70cc4e"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/focus-right-painted.png",
+            "sha256": "e6347e9edc43433b4746c7e9e63d7d8543666442bded7e8273b0c1f5fd1507e4"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/focus-vertical-prompt.txt",
+          "sha256": "9c62463abaa5935eb4043d41ba2298178d5267d7890e109521679d69dedfedb1"
+        }
+      },
+      {
+        "id": "focus-top",
+        "stage": "focus-horizontal",
+        "axis": "horizontal",
+        "crop": [
+          5178,
+          3247,
+          7264,
+          4015
+        ],
+        "canvasSize": [
+          20000,
+          11111
+        ],
+        "masterCrop": [
+          5178,
+          3247,
+          7264,
+          4015
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/focus-top-input.png",
+            "sha256": "abe74d9f3684ce42a3a356a34d8c590023d41281b7a6d5d091fc9f328b5e6948"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/focus-top-guide.png",
+            "sha256": "534e96a8324a2d06b6eefbad0fa12e806928cd4fddf353724b14ef59619dc653"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/focus-top-painted.png",
+            "sha256": "41a1bdc108337390936cbcc0e7c4f477db96990caf34c6f186f0efe200523d90"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/focus-horizontal-prompt.txt",
+          "sha256": "ae37679c5abebb3a10899cf4050ea22f97b93c50f98d675ddcbeb0e28e568d6a"
+        }
+      },
+      {
+        "id": "focus-bottom",
+        "stage": "focus-horizontal",
+        "axis": "horizontal",
+        "crop": [
+          5178,
+          4565,
+          7264,
+          5333
+        ],
+        "canvasSize": [
+          20000,
+          11111
+        ],
+        "masterCrop": [
+          5178,
+          4565,
+          7264,
+          5333
+        ],
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/repairs/focus-bottom-input.png",
+            "sha256": "0c3e8e47cc11c51bccd86731350c13876cad48558c0adbcb1d1cb2e3b16c2681"
+          },
+          "guide": {
+            "file": "illustrated-region/source/repairs/focus-bottom-guide.png",
+            "sha256": "6cda74ce0b874bc94341dea0804a16baa2e76921312aa364852cf78022f97336"
+          },
+          "painted": {
+            "file": "illustrated-region/source/repairs/focus-bottom-painted.png",
+            "sha256": "f88a12e05d7c1d1532d10836a3044feaaa6e8c253ac9c027a939c1d9fbc8ac11"
+          }
+        },
+        "prompt": {
+          "file": "illustrated-region/source/repairs/focus-horizontal-prompt.txt",
+          "sha256": "ae37679c5abebb3a10899cf4050ea22f97b93c50f98d675ddcbeb0e28e568d6a"
+        }
+      }
+    ],
+    "paintedRetouches": [
+      {
+        "id": "eungbong",
+        "crop": [
+          2040,
+          818,
+          3474,
+          2961
+        ],
+        "osmIds": [
+          "way/405481028",
+          "way/405481030"
+        ],
+        "mode": "whole-object-painted-retouch",
+        "prompt": {
+          "file": "illustrated-region/source/landmarks/station-prompt.txt",
+          "sha256": "3d8090eec349e3362c9bf436a0a21433f088a450fcf27606b2b6d8bb2271b1e0"
+        },
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/landmarks/eungbong-input.png",
+            "sha256": "e3d130cdb4fe2d4d61ee733794c3bc37269d6be1078b10060c74c2bf1ea45e98"
+          },
+          "guide": {
+            "file": "illustrated-region/source/landmarks/eungbong-guide.png",
+            "sha256": "c51a62d751b6c5cceda7c97dcfc19b943e62eb1c20a4d9b20b492a4c767732f8"
+          },
+          "painted": {
+            "file": "illustrated-region/source/landmarks/eungbong-painted.png",
+            "sha256": "646a2bb55de56a7b67e3b999c85267034bd9f2985b8607b2cb6eeb07043ddc99"
+          },
+          "mask": {
+            "file": "illustrated-region/source/landmarks/eungbong-mask.png",
+            "sha256": "4a02b6cae74495e277ae59b487d0ee83cda6ac6c72ce0a2108bc6061e11d966a"
+          }
+        }
+      },
+      {
+        "id": "ttukseom",
+        "crop": [
+          9346,
+          3368,
+          11116,
+          4500
+        ],
+        "osmIds": [
+          "way/574636020"
+        ],
+        "mode": "whole-object-painted-retouch",
+        "prompt": {
+          "file": "illustrated-region/source/landmarks/station-prompt.txt",
+          "sha256": "3d8090eec349e3362c9bf436a0a21433f088a450fcf27606b2b6d8bb2271b1e0"
+        },
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/landmarks/ttukseom-input.png",
+            "sha256": "05356b94edc2a5a2eea062a6b36120b9f02c2b9613a6087f53ad736300f26d44"
+          },
+          "guide": {
+            "file": "illustrated-region/source/landmarks/ttukseom-guide.png",
+            "sha256": "5708b73fee3263692af06ad8c818fa1c931c0929674db594ee4d58873292e177"
+          },
+          "painted": {
+            "file": "illustrated-region/source/landmarks/ttukseom-painted.png",
+            "sha256": "a3b456fce621e267a4ab5a3336c0af8b45227409865f0eb7032f6f88d2e8264e"
+          },
+          "mask": {
+            "file": "illustrated-region/source/landmarks/ttukseom-mask.png",
+            "sha256": "c5eeef06bff64972f0a28578d8dae59d41a02a6233c267ba794ec223363cacf6"
+          }
+        }
+      },
+      {
+        "id": "seongsu",
+        "crop": [
+          14404,
+          5350,
+          16202,
+          6441
+        ],
+        "osmIds": [
+          "way/574636021"
+        ],
+        "mode": "whole-object-painted-retouch",
+        "prompt": {
+          "file": "illustrated-region/source/landmarks/station-prompt.txt",
+          "sha256": "3d8090eec349e3362c9bf436a0a21433f088a450fcf27606b2b6d8bb2271b1e0"
+        },
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/landmarks/seongsu-input.png",
+            "sha256": "4e92e97eab9551b189761a133f884dab1c5c0bb182d292d5d1db68b335764969"
+          },
+          "guide": {
+            "file": "illustrated-region/source/landmarks/seongsu-guide.png",
+            "sha256": "11d7a417f0777454772c755f3bb012555f6d2aee2463890517b56376970629c5"
+          },
+          "painted": {
+            "file": "illustrated-region/source/landmarks/seongsu-painted.png",
+            "sha256": "56708819058da36964eef22a4bee2a24994eb9bebdde42ca6dcaa570fb7fc256"
+          },
+          "mask": {
+            "file": "illustrated-region/source/landmarks/seongsu-mask.png",
+            "sha256": "a4823aed2dc7bc48ae239fc0fdddc35c09d25a9a106b37a2c8a9a4a03ffa2d43"
+          }
+        }
+      },
+      {
+        "id": "cut-roofs",
+        "crop": [
+          1000,
+          2500,
+          2400,
+          3300
+        ],
+        "osmIds": [],
+        "mode": "whole-object-painted-retouch",
+        "prompt": {
+          "file": "illustrated-region/source/landmarks/cut-roofs-prompt.txt",
+          "sha256": "262123697c33b65ec1e85d8241b99826da0abdca1b4267af8b8e267caaeda24f"
+        },
+        "reason": "Remove three clipped roof fragments drawn on paths without corresponding building footprints in the pinned guide.",
+        "files": {
+          "input": {
+            "file": "illustrated-region/source/landmarks/cut-roofs-input.png",
+            "sha256": "a0325046c10e6dd370f4759b5fb6b114c8e57337c88d708f61f933df1cd74256"
+          },
+          "guide": {
+            "file": "illustrated-region/source/landmarks/cut-roofs-guide.png",
+            "sha256": "92cac8760a045822481e9d4cc911e994ae6445b8db2db110e9205baf326179e4"
+          },
+          "painted": {
+            "file": "illustrated-region/source/landmarks/cut-roofs-painted.png",
+            "sha256": "15274fc1131c4b35de8b24465f987b90bfcc77a4ab768a1248f237128ca47b37"
+          },
+          "mask": {
+            "file": "illustrated-region/source/landmarks/cut-roofs-mask.png",
+            "sha256": "d266014bb1bc7cf60b6d2d7ea20789dbe5db4425920e65d6b34ed38ff6201169"
+          }
+        }
+      }
+    ],
+    "sampling": "All LODs sample this same composed painting; no vector fills, roof synthesis or canopy sprites.",
+    "sourceDetail": "Canvas dimensions preserve the 200m source. Resampling regional originals does not create new detail.",
+    "qualityStatus": "Original painted style retained; 20 boundary repairs, three station paintings and clipped-roof removal packaged before LOD slicing. Geographic crop registration is checked; individual AI-painted building pixels and station architecture are not surveyed geometry.",
+    "artworkSha256": "56f1a1845ddaba8a891b4af6fcc1c0724391bd8283dd3fd54f50e3b2df128ebf"
+  },
+  "focus": {
+    "historicalArtworkSha256": "540b292a998998d38618cbd5dff1be2d786b552de260a04b205ee9eb7aee53bb",
+    "artworkSha256": "56f1a1845ddaba8a891b4af6fcc1c0724391bd8283dd3fd54f50e3b2df128ebf",
+    "mercatorBounds": [
+      14141957.64387262,
+      4515467.05505239,
+      14142209.896373121,
+      4515719.307552891
+    ],
+    "crop": [
+      5562,
+      3631,
+      6880,
+      4949
+    ],
+    "sampling": "same-master"
+  },
+  "entries": [
+    {
+      "id": "dotolink-art-region-overview-14-13973-6345",
+      "file": "overview-14-13973-6345.png",
+      "role": "overview",
+      "tile": [
+        14,
+        13973,
+        6345
+      ],
+      "crop": [
+        -3448.511167985862,
+        -6924.885820689086,
+        9392.82439476878,
+        5916.321328735272
+      ],
+      "width": 772,
+      "height": 772,
+      "gutter": 2,
+      "encodedBytes": 622585,
+      "sha256": "97a8bafdb03ce77b71166868b3d22cd4c6b9f1f2e1e496068726be500214b2f5",
+      "corners": [
+        [
+          127.02386856079106,
+          37.562042311453666
+        ],
+        [
+          127.045955657959,
+          37.562042311453666
+        ],
+        [
+          127.045955657959,
+          37.544531951914756
+        ],
+        [
+          127.02386856079106,
+          37.544531951914756
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02392578125004,
+          37.56199695314352
+        ],
+        [
+          127.04589843750003,
+          37.56199695314352
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.02392578125004,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54457732085582,
+        127.04589843750003,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14140238.736531328,
+        4515288.134861931,
+        14142684.721436452,
+        4517734.119767057
+      ],
+      "renderMercatorBounds": [
+        14140232.366778972,
+        4515281.765109574,
+        14142691.091188809,
+        4517740.489519414
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4515288.134861931,
+        14142684.721436452,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-overview-14-13974-6345",
+      "file": "overview-14-13974-6345.png",
+      "role": "overview",
+      "tile": [
+        14,
+        13974,
+        6345
+      ],
+      "crop": [
+        9326.288977348408,
+        -6924.885820689086,
+        22167.62454010305,
+        5916.321328735272
+      ],
+      "width": 772,
+      "height": 772,
+      "gutter": 2,
+      "encodedBytes": 703064,
+      "sha256": "dc9609bf39639305bf06f3b9fae5434db739bc29b789a1cefc2d100447cb4eff",
+      "corners": [
+        [
+          127.04584121704103,
+          37.562042311453666
+        ],
+        [
+          127.06792831420898,
+          37.562042311453666
+        ],
+        [
+          127.06792831420898,
+          37.544531951914756
+        ],
+        [
+          127.04584121704103,
+          37.544531951914756
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.56199695314352
+        ],
+        [
+          127.06787109374999,
+          37.56199695314352
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.54457732085582,
+        127.0642,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14145130.706341576,
+        4517734.119767057
+      ],
+      "renderMercatorBounds": [
+        14142678.351684095,
+        4515281.765109574,
+        14145137.076093933,
+        4517740.489519414
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14144722.042054672,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-overview-14-13973-6346",
+      "file": "overview-14-13973-6346.png",
+      "role": "overview",
+      "tile": [
+        14,
+        13973,
+        6346
+      ],
+      "crop": [
+        -3448.511167985862,
+        5849.786576668992,
+        9392.82439476878,
+        18690.99372609335
+      ],
+      "width": 772,
+      "height": 772,
+      "gutter": 2,
+      "encodedBytes": 534508,
+      "sha256": "6330913ffd10abda7884107a81167ef65eb232f27b65381befa5a190ebb379f1",
+      "corners": [
+        [
+          127.02386856079106,
+          37.54462268976925
+        ],
+        [
+          127.045955657959,
+          37.54462268976925
+        ],
+        [
+          127.045955657959,
+          37.527108237691166
+        ],
+        [
+          127.02386856079106,
+          37.527108237691166
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02392578125004,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.52715361723378
+        ],
+        [
+          127.02392578125004,
+          37.52715361723378
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.53744728314696,
+        127.04589843750003,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14140238.736531328,
+        4512842.149956806,
+        14142684.721436452,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14140232.366778972,
+        4512835.780204449,
+        14142691.091188809,
+        4515294.504614288
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4514287.132509875,
+        14142684.721436452,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-overview-14-13974-6346",
+      "file": "overview-14-13974-6346.png",
+      "role": "overview",
+      "tile": [
+        14,
+        13974,
+        6346
+      ],
+      "crop": [
+        9326.288977348408,
+        5849.786576668992,
+        22167.62454010305,
+        18690.99372609335
+      ],
+      "width": 772,
+      "height": 772,
+      "gutter": 2,
+      "encodedBytes": 630505,
+      "sha256": "bc0b5dd477e30ec1b4f9fed9bc5c71d13586585e103e51fef2cbf4d863677d29",
+      "corners": [
+        [
+          127.04584121704103,
+          37.54462268976925
+        ],
+        [
+          127.06792831420898,
+          37.54462268976925
+        ],
+        [
+          127.06792831420898,
+          37.527108237691166
+        ],
+        [
+          127.04584121704103,
+          37.527108237691166
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.52715361723378
+        ],
+        [
+          127.04589843750003,
+          37.52715361723378
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.53744728314696,
+        127.0642,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4512842.149956806,
+        14145130.706341576,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14142678.351684095,
+        4512835.780204449,
+        14145137.076093933,
+        4515294.504614288
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4514287.132509875,
+        14144722.042054672,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27946-12691",
+      "file": "middle-15-27946-12691.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27946,
+        12691
+      ],
+      "crop": [
+        -3427.7188500432117,
+        -516.7575119954149,
+        2984.632004158995,
+        5895.529218715776
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1294603,
+      "sha256": "60644a7fcee5b845632d795aba5b64dcf1fbce0570b18827183322fa893c67f0",
+      "corners": [
+        [
+          127.02390432357791,
+          37.55330465731541
+        ],
+        [
+          127.03493356704715,
+          37.55330465731541
+        ],
+        [
+          127.03493356704715,
+          37.544560307506174
+        ],
+        [
+          127.02390432357791,
+          37.544560307506174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02392578125004,
+          37.55328764595765
+        ],
+        [
+          127.03491210937501,
+          37.55328764595765
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.02392578125004,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54457732085582,
+        127.03491210937501,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14140238.736531328,
+        4515288.134861931,
+        14141461.72898389,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14140236.347874194,
+        4515285.746204797,
+        14141464.117641024,
+        4516513.515971629
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4515288.134861931,
+        14141461.72898389,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27947-12691",
+      "file": "middle-15-27947-12691.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27947,
+        12691
+      ],
+      "crop": [
+        2959.681222623923,
+        -516.7575119954149,
+        9372.03207682613,
+        5895.529218715776
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2700052,
+      "sha256": "9345a29e217b6e1e78f3bb42967387068de9e2ed91b114d2a559bb3adb2a1207",
+      "corners": [
+        [
+          127.03489065170291,
+          37.55330465731541
+        ],
+        [
+          127.04591989517213,
+          37.55330465731541
+        ],
+        [
+          127.04591989517213,
+          37.544560307506174
+        ],
+        [
+          127.03489065170291,
+          37.544560307506174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.55328764595765
+        ],
+        [
+          127.04589843750003,
+          37.55328764595765
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.54457732085582,
+        127.04589843750003,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4515288.134861931,
+        14142684.721436452,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14141459.340326756,
+        4515285.746204797,
+        14142687.110093586,
+        4516513.515971629
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4515288.134861931,
+        14142684.721436452,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27948-12691",
+      "file": "middle-15-27948-12691.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27948,
+        12691
+      ],
+      "crop": [
+        9347.081295291058,
+        -516.7575119954149,
+        15759.432149493265,
+        5895.529218715776
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2706008,
+      "sha256": "2aa07ef6494ea0b54cf0a3ac6b5ccdc98a7491cbaacfb778875054caad2e0a3b",
+      "corners": [
+        [
+          127.0458769798279,
+          37.55330465731541
+        ],
+        [
+          127.05690622329715,
+          37.55330465731541
+        ],
+        [
+          127.05690622329715,
+          37.544560307506174
+        ],
+        [
+          127.0458769798279,
+          37.544560307506174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.55328764595765
+        ],
+        [
+          127.05688476562501,
+          37.55328764595765
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.54457732085582,
+        127.05688476562501,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14143907.713889014,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14142682.332779318,
+        4515285.746204797,
+        14143910.102546148,
+        4516513.515971629
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14143907.713889014,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27949-12691",
+      "file": "middle-15-27949-12691.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27949,
+        12691
+      ],
+      "crop": [
+        15734.481367958193,
+        -516.7575119954149,
+        22146.832222160403,
+        5895.529218715776
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1837497,
+      "sha256": "db89e79040e2188a8fc87be1559eeb248481ea24bcd5ac03407db5c45adc1179",
+      "corners": [
+        [
+          127.05686330795288,
+          37.55330465731541
+        ],
+        [
+          127.06789255142212,
+          37.55330465731541
+        ],
+        [
+          127.06789255142212,
+          37.544560307506174
+        ],
+        [
+          127.05686330795288,
+          37.544560307506174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.55328764595765
+        ],
+        [
+          127.06787109374999,
+          37.55328764595765
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.54457732085582,
+        127.0642,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4515288.134861931,
+        14145130.706341576,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14143905.32523188,
+        4515285.746204797,
+        14145133.09499871,
+        4516513.515971629
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4515288.134861931,
+        14144722.042054672,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27946-12692",
+      "file": "middle-15-27946-12692.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27946,
+        12692
+      ],
+      "crop": [
+        -3427.7188500432117,
+        5870.578686688488,
+        2984.632004158995,
+        12282.86541738995
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1035840,
+      "sha256": "b265bcb88e865cb0f319975be71a180d8dacd6a93e420493c3295739b32529e7",
+      "corners": [
+        [
+          127.02390432357791,
+          37.5445943342016
+        ],
+        [
+          127.03493356704715,
+          37.5445943342016
+        ],
+        [
+          127.03493356704715,
+          37.53584896258284
+        ],
+        [
+          127.02390432357791,
+          37.53584896258284
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02392578125004,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.53586597792038
+        ],
+        [
+          127.02392578125004,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.53744728314696,
+        127.03491210937501,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14140238.736531328,
+        4514065.142409369,
+        14141461.72898389,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14140236.347874194,
+        4514062.753752235,
+        14141464.117641024,
+        4515290.523519065
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4514287.132509875,
+        14141461.72898389,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27947-12692",
+      "file": "middle-15-27947-12692.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27947,
+        12692
+      ],
+      "crop": [
+        2959.681222623923,
+        5870.578686688488,
+        9372.03207682613,
+        12282.86541738995
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2370557,
+      "sha256": "6f4f0abc55c7be4b3fcf4078a2ee2ad32aa1b9eaabf91ab0f876c4c15c2d8baf",
+      "corners": [
+        [
+          127.03489065170291,
+          37.5445943342016
+        ],
+        [
+          127.04591989517213,
+          37.5445943342016
+        ],
+        [
+          127.04591989517213,
+          37.53584896258284
+        ],
+        [
+          127.03489065170291,
+          37.53584896258284
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.53586597792038
+        ],
+        [
+          127.03491210937501,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.53744728314696,
+        127.04589843750003,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4514065.142409369,
+        14142684.721436452,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14141459.340326756,
+        4514062.753752235,
+        14142687.110093586,
+        4515290.523519065
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4514287.132509875,
+        14142684.721436452,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27948-12692",
+      "file": "middle-15-27948-12692.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27948,
+        12692
+      ],
+      "crop": [
+        9347.081295291058,
+        5870.578686688488,
+        15759.432149493265,
+        12282.86541738995
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2424497,
+      "sha256": "0687d17fbedb5a942bff4f93ed67bf8bc4fb02667d5b1bf47d550ec9d7fa2404",
+      "corners": [
+        [
+          127.0458769798279,
+          37.5445943342016
+        ],
+        [
+          127.05690622329715,
+          37.5445943342016
+        ],
+        [
+          127.05690622329715,
+          37.53584896258284
+        ],
+        [
+          127.0458769798279,
+          37.53584896258284
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.53586597792038
+        ],
+        [
+          127.04589843750003,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.53744728314696,
+        127.05688476562501,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4514065.142409369,
+        14143907.713889014,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14142682.332779318,
+        4514062.753752235,
+        14143910.102546148,
+        4515290.523519065
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4514287.132509875,
+        14143907.713889014,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-middle-15-27949-12692",
+      "file": "middle-15-27949-12692.png",
+      "role": "middle",
+      "tile": [
+        15,
+        27949,
+        12692
+      ],
+      "crop": [
+        15734.481367958193,
+        5870.578686688488,
+        22146.832222160403,
+        12282.86541738995
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1656597,
+      "sha256": "6cd57fa5f567f302f99273da5a95eeebe4f03d31d66991f6ac9e7a417953476c",
+      "corners": [
+        [
+          127.05686330795288,
+          37.5445943342016
+        ],
+        [
+          127.06789255142212,
+          37.5445943342016
+        ],
+        [
+          127.06789255142212,
+          37.53584896258284
+        ],
+        [
+          127.05686330795288,
+          37.53584896258284
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.53586597792038
+        ],
+        [
+          127.05688476562501,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.53744728314696,
+        127.0642,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4514065.142409369,
+        14145130.706341576,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14143905.32523188,
+        4514062.753752235,
+        14145133.09499871,
+        4515290.523519065
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4514287.132509875,
+        14144722.042054672,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55893-25382",
+      "file": "detail-16-55893-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55893,
+        25382
+      ],
+      "crop": [
+        -227.78111832587624,
+        -510.51987898859323,
+        2978.3943087752273,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2177808,
+      "sha256": "e061fed19a963274c95b5e9b306b2b09dd2da78bb8f53201b15ed7507c3e4096",
+      "corners": [
+        [
+          127.02940821647648,
+          37.553296151637
+        ],
+        [
+          127.0349228382111,
+          37.553296151637
+        ],
+        [
+          127.0349228382111,
+          37.548924104463744
+        ],
+        [
+          127.02940821647648,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02941894531253,
+          37.55328764595765
+        ],
+        [
+          127.03491210937501,
+          37.55328764595765
+        ],
+        [
+          127.03491210937501,
+          37.54893261064111
+        ],
+        [
+          127.02941894531253,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54893261064111,
+        127.03491210937501,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14140850.23275761,
+        4515899.631088214,
+        14141461.72898389,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14140849.038429042,
+        4515898.436759647,
+        14141462.923312457,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4515899.631088214,
+        14141461.72898389,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55894-25382",
+      "file": "detail-16-55894-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55894,
+        25382
+      ],
+      "crop": [
+        2965.918918007691,
+        -510.51987898859323,
+        6172.094345108795,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2143596,
+      "sha256": "acb9cd039b2978bbf2ef5480fc7110ca6348e6f05ce787fd60b9a7f44dede630",
+      "corners": [
+        [
+          127.03490138053897,
+          37.553296151637
+        ],
+        [
+          127.04041600227359,
+          37.553296151637
+        ],
+        [
+          127.04041600227359,
+          37.548924104463744
+        ],
+        [
+          127.03490138053897,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.55328764595765
+        ],
+        [
+          127.04040527343751,
+          37.55328764595765
+        ],
+        [
+          127.04040527343751,
+          37.54893261064111
+        ],
+        [
+          127.03491210937501,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.54893261064111,
+        127.04040527343751,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4515899.631088214,
+        14142073.225210171,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14141460.534655323,
+        4515898.436759647,
+        14142074.419538738,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4515899.631088214,
+        14142073.225210171,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55895-25382",
+      "file": "detail-16-55895-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55895,
+        25382
+      ],
+      "crop": [
+        6159.618954341258,
+        -510.51987898859323,
+        9365.794381442362,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2100122,
+      "sha256": "31bb2bc53228cae2b2743260297add32d76d7ddb311c66c06f649d2c6ded105f",
+      "corners": [
+        [
+          127.04039454460145,
+          37.553296151637
+        ],
+        [
+          127.04590916633607,
+          37.553296151637
+        ],
+        [
+          127.04590916633607,
+          37.548924104463744
+        ],
+        [
+          127.04039454460145,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.55328764595765
+        ],
+        [
+          127.04589843750003,
+          37.55328764595765
+        ],
+        [
+          127.04589843750003,
+          37.54893261064111
+        ],
+        [
+          127.04040527343751,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.54893261064111,
+        127.04589843750003,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4515899.631088214,
+        14142684.721436452,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14142072.030881604,
+        4515898.436759647,
+        14142685.91576502,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4515899.631088214,
+        14142684.721436452,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55896-25382",
+      "file": "detail-16-55896-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55896,
+        25382
+      ],
+      "crop": [
+        9353.318990674827,
+        -510.51987898859323,
+        12559.49441777593,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2121072,
+      "sha256": "55d10093e19052a8f96502eb5522fce4d68a234f726b856ff8ca20b520592e6c",
+      "corners": [
+        [
+          127.04588770866395,
+          37.553296151637
+        ],
+        [
+          127.05140233039857,
+          37.553296151637
+        ],
+        [
+          127.05140233039857,
+          37.548924104463744
+        ],
+        [
+          127.04588770866395,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.55328764595765
+        ],
+        [
+          127.05139160156251,
+          37.55328764595765
+        ],
+        [
+          127.05139160156251,
+          37.54893261064111
+        ],
+        [
+          127.04589843750003,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.54893261064111,
+        127.05139160156251,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4515899.631088214,
+        14143296.217662733,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14142683.527107885,
+        4515898.436759647,
+        14143297.4119913,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4515899.631088214,
+        14143296.217662733,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55897-25382",
+      "file": "detail-16-55897-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55897,
+        25382
+      ],
+      "crop": [
+        12547.019027008393,
+        -510.51987898859323,
+        15753.194454109496,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2133676,
+      "sha256": "7b8c68618472077805a173b9d88de43dd265ead7beb21a834ad7c212704fd4ee",
+      "corners": [
+        [
+          127.05138087272644,
+          37.553296151637
+        ],
+        [
+          127.05689549446106,
+          37.553296151637
+        ],
+        [
+          127.05689549446106,
+          37.548924104463744
+        ],
+        [
+          127.05138087272644,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05139160156251,
+          37.55328764595765
+        ],
+        [
+          127.05688476562501,
+          37.55328764595765
+        ],
+        [
+          127.05688476562501,
+          37.54893261064111
+        ],
+        [
+          127.05139160156251,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.05139160156251,
+        37.54893261064111,
+        127.05688476562501,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14143296.217662733,
+        4515899.631088214,
+        14143907.713889014,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14143295.023334166,
+        4515898.436759647,
+        14143908.908217581,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14143296.217662733,
+        4515899.631088214,
+        14143907.713889014,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55898-25382",
+      "file": "detail-16-55898-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55898,
+        25382
+      ],
+      "crop": [
+        15740.719063341961,
+        -510.51987898859323,
+        18946.894490443065,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2163099,
+      "sha256": "d21796cc3aea32f879b042afc0cf0b14780d888777efd7a0486fd2e1506f900a",
+      "corners": [
+        [
+          127.05687403678895,
+          37.553296151637
+        ],
+        [
+          127.06238865852356,
+          37.553296151637
+        ],
+        [
+          127.06238865852356,
+          37.548924104463744
+        ],
+        [
+          127.05687403678895,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.55328764595765
+        ],
+        [
+          127.0623779296875,
+          37.55328764595765
+        ],
+        [
+          127.0623779296875,
+          37.54893261064111
+        ],
+        [
+          127.05688476562501,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.54893261064111,
+        127.0623779296875,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4515899.631088214,
+        14144519.210115295,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14143906.519560447,
+        4515898.436759647,
+        14144520.404443862,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4515899.631088214,
+        14144519.210115295,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55899-25382",
+      "file": "detail-16-55899-25382.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55899,
+        25382
+      ],
+      "crop": [
+        18934.419099675528,
+        -510.51987898859323,
+        22140.594526776633,
+        2695.623486362138
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 756798,
+      "sha256": "7b6314a5f2ee5ae7f54d6842bbb49dfbddad3a0bcdeb1099e2074741a74db723",
+      "corners": [
+        [
+          127.06236720085145,
+          37.553296151637
+        ],
+        [
+          127.06788182258607,
+          37.553296151637
+        ],
+        [
+          127.06788182258607,
+          37.548924104463744
+        ],
+        [
+          127.06236720085145,
+          37.548924104463744
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.0623779296875,
+          37.55328764595765
+        ],
+        [
+          127.06787109374999,
+          37.55328764595765
+        ],
+        [
+          127.06787109374999,
+          37.54893261064111
+        ],
+        [
+          127.0623779296875,
+          37.54893261064111
+        ]
+      ],
+      "bounds": [
+        127.0623779296875,
+        37.54893261064111,
+        127.0642,
+        37.552600000000005
+      ],
+      "mercatorBounds": [
+        14144519.210115295,
+        4515899.631088214,
+        14145130.706341576,
+        4516511.127314495
+      ],
+      "renderMercatorBounds": [
+        14144518.015786728,
+        4515898.436759647,
+        14145131.900670143,
+        4516512.321643062
+      ],
+      "contentMercatorBounds": [
+        14144519.210115295,
+        4515899.631088214,
+        14144722.042054672,
+        4516414.571667256
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55893-25383",
+      "file": "detail-16-55893-25383.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55893,
+        25383
+      ],
+      "crop": [
+        -227.78111832587624,
+        2683.1482203484943,
+        2978.3943087752273,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2329625,
+      "sha256": "276cee9d4329edd9c99593a32eff169193d3613e14b58710f2c25dbd6581c1cf",
+      "corners": [
+        [
+          127.02940821647648,
+          37.54894111681749
+        ],
+        [
+          127.0349228382111,
+          37.54894111681749
+        ],
+        [
+          127.0349228382111,
+          37.544568814181495
+        ],
+        [
+          127.02940821647648,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02941894531253,
+          37.54893261064111
+        ],
+        [
+          127.03491210937501,
+          37.54893261064111
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.02941894531253,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54457732085582,
+        127.03491210937501,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14140850.23275761,
+        4515288.134861931,
+        14141461.72898389,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14140849.038429042,
+        4515286.940533364,
+        14141462.923312457,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4515288.134861931,
+        14141461.72898389,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55894-25383",
+      "file": "detail-16-55894-25383.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55894,
+        25383
+      ],
+      "crop": [
+        2965.918918007691,
+        2683.1482203484943,
+        6172.094345108795,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 741758,
+      "sha256": "fa8a9e2492994de0d1c732acd0d540e2040805b04c99bd8b5cb1ea96666a84d3",
+      "corners": [
+        [
+          127.03490138053897,
+          37.54894111681749
+        ],
+        [
+          127.04041600227359,
+          37.54894111681749
+        ],
+        [
+          127.04041600227359,
+          37.544568814181495
+        ],
+        [
+          127.03490138053897,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.54893261064111
+        ],
+        [
+          127.04040527343751,
+          37.54893261064111
+        ],
+        [
+          127.04040527343751,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.54457732085582,
+        127.04040527343751,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4515288.134861931,
+        14142073.225210171,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14141460.534655323,
+        4515286.940533364,
+        14142074.419538738,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4515288.134861931,
+        14142073.225210171,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55895-25383",
+      "file": "detail-16-55895-25383.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55895,
+        25383
+      ],
+      "crop": [
+        6159.618954341258,
+        2683.1482203484943,
+        9365.794381442362,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 773762,
+      "sha256": "50a2d1cfdd58bdb2651a0379c0caa992edb38e4582efa9aa9529b497ad82ff8e",
+      "corners": [
+        [
+          127.04039454460145,
+          37.54894111681749
+        ],
+        [
+          127.04590916633607,
+          37.54894111681749
+        ],
+        [
+          127.04590916633607,
+          37.544568814181495
+        ],
+        [
+          127.04039454460145,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.54893261064111
+        ],
+        [
+          127.04589843750003,
+          37.54893261064111
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.04040527343751,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.54457732085582,
+        127.04589843750003,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4515288.134861931,
+        14142684.721436452,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14142072.030881604,
+        4515286.940533364,
+        14142685.91576502,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4515288.134861931,
+        14142684.721436452,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55896-25383",
+      "file": "detail-16-55896-25383.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55896,
+        25383
+      ],
+      "crop": [
+        9353.318990674827,
+        2683.1482203484943,
+        12559.49441777593,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 731160,
+      "sha256": "90baa0d2de99085cdc01e9d9568e73bc77d0700722504358f405263b3a921b30",
+      "corners": [
+        [
+          127.04588770866395,
+          37.54894111681749
+        ],
+        [
+          127.05140233039857,
+          37.54894111681749
+        ],
+        [
+          127.05140233039857,
+          37.544568814181495
+        ],
+        [
+          127.04588770866395,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.54893261064111
+        ],
+        [
+          127.05139160156251,
+          37.54893261064111
+        ],
+        [
+          127.05139160156251,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.54457732085582,
+        127.05139160156251,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14143296.217662733,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14142683.527107885,
+        4515286.940533364,
+        14143297.4119913,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4515288.134861931,
+        14143296.217662733,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55897-25383",
+      "file": "detail-16-55897-25383.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55897,
+        25383
+      ],
+      "crop": [
+        12547.019027008393,
+        2683.1482203484943,
+        15753.194454109496,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 736546,
+      "sha256": "9ef8e332f9c0d52e86fba10ae755057cc251175d769adcb37da51815c99c2e31",
+      "corners": [
+        [
+          127.05138087272644,
+          37.54894111681749
+        ],
+        [
+          127.05689549446106,
+          37.54894111681749
+        ],
+        [
+          127.05689549446106,
+          37.544568814181495
+        ],
+        [
+          127.05138087272644,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05139160156251,
+          37.54893261064111
+        ],
+        [
+          127.05688476562501,
+          37.54893261064111
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.05139160156251,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.05139160156251,
+        37.54457732085582,
+        127.05688476562501,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14143296.217662733,
+        4515288.134861931,
+        14143907.713889014,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14143295.023334166,
+        4515286.940533364,
+        14143908.908217581,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14143296.217662733,
+        4515288.134861931,
+        14143907.713889014,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55898-25383",
+      "file": "detail-16-55898-25383.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55898,
+        25383
+      ],
+      "crop": [
+        15740.719063341961,
+        2683.1482203484943,
+        18946.894490443065,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 752972,
+      "sha256": "dd252c65805b43374499732c8208aac9bdeaa0780ddd57acba47bbd8793996db",
+      "corners": [
+        [
+          127.05687403678895,
+          37.54894111681749
+        ],
+        [
+          127.06238865852356,
+          37.54894111681749
+        ],
+        [
+          127.06238865852356,
+          37.544568814181495
+        ],
+        [
+          127.05687403678895,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.54893261064111
+        ],
+        [
+          127.0623779296875,
+          37.54893261064111
+        ],
+        [
+          127.0623779296875,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.54457732085582,
+        127.0623779296875,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4515288.134861931,
+        14144519.210115295,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14143906.519560447,
+        4515286.940533364,
+        14144520.404443862,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4515288.134861931,
+        14144519.210115295,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55899-25383",
+      "file": "detail-16-55899-25383.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55899,
+        25383
+      ],
+      "crop": [
+        18934.419099675528,
+        2683.1482203484943,
+        22140.594526776633,
+        5889.291585708954
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 925785,
+      "sha256": "2a35e1cf624e9622450cb1c50255b09a603cc523ee19dd28cd5473ec15a20750",
+      "corners": [
+        [
+          127.06236720085145,
+          37.54894111681749
+        ],
+        [
+          127.06788182258607,
+          37.54894111681749
+        ],
+        [
+          127.06788182258607,
+          37.544568814181495
+        ],
+        [
+          127.06236720085145,
+          37.544568814181495
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.0623779296875,
+          37.54893261064111
+        ],
+        [
+          127.06787109374999,
+          37.54893261064111
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.0623779296875,
+          37.54457732085582
+        ]
+      ],
+      "bounds": [
+        127.0623779296875,
+        37.54457732085582,
+        127.0642,
+        37.54893261064111
+      ],
+      "mercatorBounds": [
+        14144519.210115295,
+        4515288.134861931,
+        14145130.706341576,
+        4515899.631088214
+      ],
+      "renderMercatorBounds": [
+        14144518.015786728,
+        4515286.940533364,
+        14145131.900670143,
+        4515900.825416781
+      ],
+      "contentMercatorBounds": [
+        14144519.210115295,
+        4515288.134861931,
+        14144722.042054672,
+        4515899.631088214
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55893-25384",
+      "file": "detail-16-55893-25384.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55893,
+        25384
+      ],
+      "crop": [
+        -227.78111832587624,
+        5876.81631969531,
+        2978.3943087752273,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 2363694,
+      "sha256": "121f4c5667d2935da77948a9fb2e9b665a26b7cae21172ad72c4899cfc0cde7e",
+      "corners": [
+        [
+          127.02940821647648,
+          37.544585827529204
+        ],
+        [
+          127.0349228382111,
+          37.544585827529204
+        ],
+        [
+          127.0349228382111,
+          37.54021326944083
+        ],
+        [
+          127.02940821647648,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02941894531253,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.03491210937501,
+          37.54022177661216
+        ],
+        [
+          127.02941894531253,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.54022177661216,
+        127.03491210937501,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14140850.23275761,
+        4514676.63863565,
+        14141461.72898389,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14140849.038429042,
+        4514675.444307083,
+        14141462.923312457,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4514676.63863565,
+        14141461.72898389,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55894-25384",
+      "file": "detail-16-55894-25384.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55894,
+        25384
+      ],
+      "crop": [
+        2965.918918007691,
+        5876.81631969531,
+        6172.094345108795,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 724413,
+      "sha256": "c7089ab155a96897b904283274f3a9acfcdac1dae386411ae8f38bc6b997707b",
+      "corners": [
+        [
+          127.03490138053897,
+          37.544585827529204
+        ],
+        [
+          127.04041600227359,
+          37.544585827529204
+        ],
+        [
+          127.04041600227359,
+          37.54021326944083
+        ],
+        [
+          127.03490138053897,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.54457732085582
+        ],
+        [
+          127.04040527343751,
+          37.54457732085582
+        ],
+        [
+          127.04040527343751,
+          37.54022177661216
+        ],
+        [
+          127.03491210937501,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.54022177661216,
+        127.04040527343751,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4514676.63863565,
+        14142073.225210171,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14141460.534655323,
+        4514675.444307083,
+        14142074.419538738,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4514676.63863565,
+        14142073.225210171,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55895-25384",
+      "file": "detail-16-55895-25384.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55895,
+        25384
+      ],
+      "crop": [
+        6159.618954341258,
+        5876.81631969531,
+        9365.794381442362,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 700811,
+      "sha256": "f264b44fb01ac778f7678b3f9a8a016e7db3d9dfbc1b8e3d6637e3425fbce898",
+      "corners": [
+        [
+          127.04039454460145,
+          37.544585827529204
+        ],
+        [
+          127.04590916633607,
+          37.544585827529204
+        ],
+        [
+          127.04590916633607,
+          37.54021326944083
+        ],
+        [
+          127.04039454460145,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.04589843750003,
+          37.54022177661216
+        ],
+        [
+          127.04040527343751,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.54022177661216,
+        127.04589843750003,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4514676.63863565,
+        14142684.721436452,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14142072.030881604,
+        4514675.444307083,
+        14142685.91576502,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4514676.63863565,
+        14142684.721436452,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55896-25384",
+      "file": "detail-16-55896-25384.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55896,
+        25384
+      ],
+      "crop": [
+        9353.318990674827,
+        5876.81631969531,
+        12559.49441777593,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 702234,
+      "sha256": "61a70db87ab18f04bfd56fd61d9515493df0ccb5cd7292e1a67b1df2b49a4f8f",
+      "corners": [
+        [
+          127.04588770866395,
+          37.544585827529204
+        ],
+        [
+          127.05140233039857,
+          37.544585827529204
+        ],
+        [
+          127.05140233039857,
+          37.54021326944083
+        ],
+        [
+          127.04588770866395,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.54457732085582
+        ],
+        [
+          127.05139160156251,
+          37.54457732085582
+        ],
+        [
+          127.05139160156251,
+          37.54022177661216
+        ],
+        [
+          127.04589843750003,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.54022177661216,
+        127.05139160156251,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4514676.63863565,
+        14143296.217662733,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14142683.527107885,
+        4514675.444307083,
+        14143297.4119913,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4514676.63863565,
+        14143296.217662733,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55897-25384",
+      "file": "detail-16-55897-25384.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55897,
+        25384
+      ],
+      "crop": [
+        12547.019027008393,
+        5876.81631969531,
+        15753.194454109496,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 719140,
+      "sha256": "84bef557568515baaf445af23631f8b48048965286509eb56bb6944be105621d",
+      "corners": [
+        [
+          127.05138087272644,
+          37.544585827529204
+        ],
+        [
+          127.05689549446106,
+          37.544585827529204
+        ],
+        [
+          127.05689549446106,
+          37.54021326944083
+        ],
+        [
+          127.05138087272644,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05139160156251,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.05688476562501,
+          37.54022177661216
+        ],
+        [
+          127.05139160156251,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.05139160156251,
+        37.54022177661216,
+        127.05688476562501,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14143296.217662733,
+        4514676.63863565,
+        14143907.713889014,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14143295.023334166,
+        4514675.444307083,
+        14143908.908217581,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14143296.217662733,
+        4514676.63863565,
+        14143907.713889014,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55898-25384",
+      "file": "detail-16-55898-25384.jpg",
+      "role": "detail",
+      "tile": [
+        16,
+        55898,
+        25384
+      ],
+      "crop": [
+        15740.719063341961,
+        5876.81631969531,
+        18946.894490443065,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 722541,
+      "sha256": "5dafdce248b3ba841499ea2817ac72124706600cbac18161bdb3234fa29832da",
+      "corners": [
+        [
+          127.05687403678895,
+          37.544585827529204
+        ],
+        [
+          127.06238865852356,
+          37.544585827529204
+        ],
+        [
+          127.06238865852356,
+          37.54021326944083
+        ],
+        [
+          127.05687403678895,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.54457732085582
+        ],
+        [
+          127.0623779296875,
+          37.54457732085582
+        ],
+        [
+          127.0623779296875,
+          37.54022177661216
+        ],
+        [
+          127.05688476562501,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.54022177661216,
+        127.0623779296875,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4514676.63863565,
+        14144519.210115295,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14143906.519560447,
+        4514675.444307083,
+        14144520.404443862,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4514676.63863565,
+        14144519.210115295,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55899-25384",
+      "file": "detail-16-55899-25384.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55899,
+        25384
+      ],
+      "crop": [
+        18934.419099675528,
+        5876.81631969531,
+        22140.594526776633,
+        9082.959685046042
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 931893,
+      "sha256": "4c1a47e9889123c8146e98eb5c402c5a6e7d8995811bbe3207eba036b04a4dcc",
+      "corners": [
+        [
+          127.06236720085145,
+          37.544585827529204
+        ],
+        [
+          127.06788182258607,
+          37.544585827529204
+        ],
+        [
+          127.06788182258607,
+          37.54021326944083
+        ],
+        [
+          127.06236720085145,
+          37.54021326944083
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.0623779296875,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.54457732085582
+        ],
+        [
+          127.06787109374999,
+          37.54022177661216
+        ],
+        [
+          127.0623779296875,
+          37.54022177661216
+        ]
+      ],
+      "bounds": [
+        127.0623779296875,
+        37.54022177661216,
+        127.0642,
+        37.54457732085582
+      ],
+      "mercatorBounds": [
+        14144519.210115295,
+        4514676.63863565,
+        14145130.706341576,
+        4515288.134861931
+      ],
+      "renderMercatorBounds": [
+        14144518.015786728,
+        4514675.444307083,
+        14145131.900670143,
+        4515289.329190498
+      ],
+      "contentMercatorBounds": [
+        14144519.210115295,
+        4514676.63863565,
+        14144722.042054672,
+        4515288.134861931
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55893-25385",
+      "file": "detail-16-55893-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55893,
+        25385
+      ],
+      "crop": [
+        -227.78111832587624,
+        9070.484419032398,
+        2978.3943087752273,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1143670,
+      "sha256": "98e462a3292843bdefcab9b273671f96b9d2ed365dcef7890001ce5c5ae90edd",
+      "corners": [
+        [
+          127.02940821647648,
+          37.54023028378252
+        ],
+        [
+          127.0349228382111,
+          37.54023028378252
+        ],
+        [
+          127.0349228382111,
+          37.53585747025212
+        ],
+        [
+          127.02940821647648,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.02941894531253,
+          37.54022177661216
+        ],
+        [
+          127.03491210937501,
+          37.54022177661216
+        ],
+        [
+          127.03491210937501,
+          37.53586597792038
+        ],
+        [
+          127.02941894531253,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.02979999999998,
+        37.53744728314696,
+        127.03491210937501,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14140850.23275761,
+        4514065.142409369,
+        14141461.72898389,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14140849.038429042,
+        4514063.948080802,
+        14141462.923312457,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14140892.651571382,
+        4514287.132509875,
+        14141461.72898389,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55894-25385",
+      "file": "detail-16-55894-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55894,
+        25385
+      ],
+      "crop": [
+        2965.918918007691,
+        9070.484419032398,
+        6172.094345108795,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1499138,
+      "sha256": "b54ffbcca8d26eb35f78c0fefac8f7155e4d01aa7a489ec24b692668fb9765d6",
+      "corners": [
+        [
+          127.03490138053897,
+          37.54023028378252
+        ],
+        [
+          127.04041600227359,
+          37.54023028378252
+        ],
+        [
+          127.04041600227359,
+          37.53585747025212
+        ],
+        [
+          127.03490138053897,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03491210937501,
+          37.54022177661216
+        ],
+        [
+          127.04040527343751,
+          37.54022177661216
+        ],
+        [
+          127.04040527343751,
+          37.53586597792038
+        ],
+        [
+          127.03491210937501,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.03491210937501,
+        37.53744728314696,
+        127.04040527343751,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14141461.72898389,
+        4514065.142409369,
+        14142073.225210171,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14141460.534655323,
+        4514063.948080802,
+        14142074.419538738,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14141461.72898389,
+        4514287.132509875,
+        14142073.225210171,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55895-25385",
+      "file": "detail-16-55895-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55895,
+        25385
+      ],
+      "crop": [
+        6159.618954341258,
+        9070.484419032398,
+        9365.794381442362,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1650219,
+      "sha256": "ae1a61183a574269a7845fe6226465292ee3bbd8553533a3c89ebfaf16c35af2",
+      "corners": [
+        [
+          127.04039454460145,
+          37.54023028378252
+        ],
+        [
+          127.04590916633607,
+          37.54023028378252
+        ],
+        [
+          127.04590916633607,
+          37.53585747025212
+        ],
+        [
+          127.04039454460145,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.54022177661216
+        ],
+        [
+          127.04589843750003,
+          37.54022177661216
+        ],
+        [
+          127.04589843750003,
+          37.53586597792038
+        ],
+        [
+          127.04040527343751,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.53744728314696,
+        127.04589843750003,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4514065.142409369,
+        14142684.721436452,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14142072.030881604,
+        4514063.948080802,
+        14142685.91576502,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4514287.132509875,
+        14142684.721436452,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55896-25385",
+      "file": "detail-16-55896-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55896,
+        25385
+      ],
+      "crop": [
+        9353.318990674827,
+        9070.484419032398,
+        12559.49441777593,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1674831,
+      "sha256": "92fa7152947f183f1ccf422e053b5e2eb8a60b52b51f2181fa32abee0ecc37b7",
+      "corners": [
+        [
+          127.04588770866395,
+          37.54023028378252
+        ],
+        [
+          127.05140233039857,
+          37.54023028378252
+        ],
+        [
+          127.05140233039857,
+          37.53585747025212
+        ],
+        [
+          127.04588770866395,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04589843750003,
+          37.54022177661216
+        ],
+        [
+          127.05139160156251,
+          37.54022177661216
+        ],
+        [
+          127.05139160156251,
+          37.53586597792038
+        ],
+        [
+          127.04589843750003,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.04589843750003,
+        37.53744728314696,
+        127.05139160156251,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14142684.721436452,
+        4514065.142409369,
+        14143296.217662733,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14142683.527107885,
+        4514063.948080802,
+        14143297.4119913,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14142684.721436452,
+        4514287.132509875,
+        14143296.217662733,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55897-25385",
+      "file": "detail-16-55897-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55897,
+        25385
+      ],
+      "crop": [
+        12547.019027008393,
+        9070.484419032398,
+        15753.194454109496,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1608721,
+      "sha256": "140676a071d4277197dd5270d4b22f53a60a00274fc6d392ff4131804d2fa247",
+      "corners": [
+        [
+          127.05138087272644,
+          37.54023028378252
+        ],
+        [
+          127.05689549446106,
+          37.54023028378252
+        ],
+        [
+          127.05689549446106,
+          37.53585747025212
+        ],
+        [
+          127.05138087272644,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05139160156251,
+          37.54022177661216
+        ],
+        [
+          127.05688476562501,
+          37.54022177661216
+        ],
+        [
+          127.05688476562501,
+          37.53586597792038
+        ],
+        [
+          127.05139160156251,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.05139160156251,
+        37.53744728314696,
+        127.05688476562501,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14143296.217662733,
+        4514065.142409369,
+        14143907.713889014,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14143295.023334166,
+        4514063.948080802,
+        14143908.908217581,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14143296.217662733,
+        4514287.132509875,
+        14143907.713889014,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55898-25385",
+      "file": "detail-16-55898-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55898,
+        25385
+      ],
+      "crop": [
+        15740.719063341961,
+        9070.484419032398,
+        18946.894490443065,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 1656477,
+      "sha256": "4d259c5a456fc0dad536e7dab23e849423e7297454e9d7e3e530aad35a0422e5",
+      "corners": [
+        [
+          127.05687403678895,
+          37.54023028378252
+        ],
+        [
+          127.06238865852356,
+          37.54023028378252
+        ],
+        [
+          127.06238865852356,
+          37.53585747025212
+        ],
+        [
+          127.05687403678895,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.05688476562501,
+          37.54022177661216
+        ],
+        [
+          127.0623779296875,
+          37.54022177661216
+        ],
+        [
+          127.0623779296875,
+          37.53586597792038
+        ],
+        [
+          127.05688476562501,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.05688476562501,
+        37.53744728314696,
+        127.0623779296875,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14143907.713889014,
+        4514065.142409369,
+        14144519.210115295,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14143906.519560447,
+        4514063.948080802,
+        14144520.404443862,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14143907.713889014,
+        4514287.132509875,
+        14144519.210115295,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-detail-16-55899-25385",
+      "file": "detail-16-55899-25385.png",
+      "role": "detail",
+      "tile": [
+        16,
+        55899,
+        25385
+      ],
+      "crop": [
+        18934.419099675528,
+        9070.484419032398,
+        22140.594526776633,
+        12276.627784383129
+      ],
+      "width": 1028,
+      "height": 1028,
+      "gutter": 2,
+      "encodedBytes": 586737,
+      "sha256": "2ee1c5c04898182dec21d0de8d8b8b2fa7d42816094e5d320f9cf4e0f54435b8",
+      "corners": [
+        [
+          127.06236720085145,
+          37.54023028378252
+        ],
+        [
+          127.06788182258607,
+          37.54023028378252
+        ],
+        [
+          127.06788182258607,
+          37.53585747025212
+        ],
+        [
+          127.06236720085145,
+          37.53585747025212
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.0623779296875,
+          37.54022177661216
+        ],
+        [
+          127.06787109374999,
+          37.54022177661216
+        ],
+        [
+          127.06787109374999,
+          37.53586597792038
+        ],
+        [
+          127.0623779296875,
+          37.53586597792038
+        ]
+      ],
+      "bounds": [
+        127.0623779296875,
+        37.53744728314696,
+        127.0642,
+        37.54022177661216
+      ],
+      "mercatorBounds": [
+        14144519.210115295,
+        4514065.142409369,
+        14145130.706341576,
+        4514676.63863565
+      ],
+      "renderMercatorBounds": [
+        14144518.015786728,
+        4514063.948080802,
+        14145131.900670143,
+        4514677.832964217
+      ],
+      "contentMercatorBounds": [
+        14144519.210115295,
+        4514287.132509875,
+        14144722.042054672,
+        4514676.63863565
+      ]
+    },
+    {
+      "id": "dotolink-art-region-focus-18-223579-101533",
+      "file": "focus-18-223579-101533.png",
+      "role": "focus",
+      "tile": [
+        18,
+        223579,
+        101533
+      ],
+      "crop": [
+        5363.229403748241,
+        3483.6006833331494,
+        6170.058886618422,
+        4290.422097899755
+      ],
+      "width": 768,
+      "height": 768,
+      "gutter": 4,
+      "encodedBytes": 1374602,
+      "sha256": "52eb40a034b81a3869c1ac424124c02125df55aa0507dacde731ba439d7bf054",
+      "corners": [
+        [
+          127.03902475457443,
+          37.54784954261133
+        ],
+        [
+          127.04041250128498,
+          37.54784954261133
+        ],
+        [
+          127.04041250128498,
+          37.54674926691174
+        ],
+        [
+          127.03902475457443,
+          37.54674926691174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03903198242189,
+          37.54784381205082
+        ],
+        [
+          127.04040527343751,
+          37.54784381205082
+        ],
+        [
+          127.04040527343751,
+          37.54675499755639
+        ],
+        [
+          127.03903198242189,
+          37.54675499755639
+        ]
+      ],
+      "bounds": [
+        127.03936698861672,
+        37.54675499755639,
+        127.04040527343751,
+        37.547648309871356
+      ],
+      "mercatorBounds": [
+        14141920.351153601,
+        4515593.882975072,
+        14142073.225210171,
+        4515746.757031642
+      ],
+      "renderMercatorBounds": [
+        14141919.546553303,
+        4515593.078374774,
+        14142074.02981047,
+        4515747.561631939
+      ],
+      "contentMercatorBounds": [
+        14141957.64387262,
+        4515593.882975072,
+        14142073.225210171,
+        4515719.307552891
+      ]
+    },
+    {
+      "id": "dotolink-art-region-focus-18-223580-101533",
+      "file": "focus-18-223580-101533.png",
+      "role": "focus",
+      "tile": [
+        18,
+        223580,
+        101533
+      ],
+      "crop": [
+        6161.654412831632,
+        3483.6006833331494,
+        6968.483895701813,
+        4290.422097899755
+      ],
+      "width": 768,
+      "height": 768,
+      "gutter": 4,
+      "encodedBytes": 1390203,
+      "sha256": "4dbb88f299864488de39e7d827c716743108ef59ab7142ca2ea938cd83f096a5",
+      "corners": [
+        [
+          127.04039804559008,
+          37.54784954261133
+        ],
+        [
+          127.04178579230059,
+          37.54784954261133
+        ],
+        [
+          127.04178579230059,
+          37.54674926691174
+        ],
+        [
+          127.04039804559008,
+          37.54674926691174
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.54784381205082
+        ],
+        [
+          127.04177856445314,
+          37.54784381205082
+        ],
+        [
+          127.04177856445314,
+          37.54675499755639
+        ],
+        [
+          127.04040527343751,
+          37.54675499755639
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.54675499755639,
+        127.04163301138328,
+        37.547648309871356
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4515593.882975072,
+        14142226.099266741,
+        4515746.757031642
+      ],
+      "renderMercatorBounds": [
+        14142072.420609873,
+        4515593.078374774,
+        14142226.90386704,
+        4515747.561631939
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4515593.882975072,
+        14142209.896373121,
+        4515719.307552891
+      ]
+    },
+    {
+      "id": "dotolink-art-region-focus-18-223579-101534",
+      "file": "focus-18-223579-101534.png",
+      "role": "focus",
+      "tile": [
+        18,
+        223579,
+        101534
+      ],
+      "crop": [
+        5363.229403748241,
+        4282.017708167422,
+        6170.058886618422,
+        5088.839122734026
+      ],
+      "width": 768,
+      "height": 768,
+      "gutter": 4,
+      "encodedBytes": 1320075,
+      "sha256": "c3406d320b23f810cc8ee80dbe86a4ef3bf8d1c7bb7b5c2f964bae5982306f24",
+      "corners": [
+        [
+          127.03902475457443,
+          37.54676072820063
+        ],
+        [
+          127.04041250128498,
+          37.54676072820063
+        ],
+        [
+          127.04041250128498,
+          37.54566043642965
+        ],
+        [
+          127.03902475457443,
+          37.54566043642965
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.03903198242189,
+          37.54675499755639
+        ],
+        [
+          127.04040527343751,
+          37.54675499755639
+        ],
+        [
+          127.04040527343751,
+          37.54566616715801
+        ],
+        [
+          127.03903198242189,
+          37.54566616715801
+        ]
+      ],
+      "bounds": [
+        127.03936698861672,
+        37.545851679303134,
+        127.04040527343751,
+        37.54675499755639
+      ],
+      "mercatorBounds": [
+        14141920.351153601,
+        4515441.008918501,
+        14142073.225210171,
+        4515593.882975072
+      ],
+      "renderMercatorBounds": [
+        14141919.546553303,
+        4515440.204318204,
+        14142074.02981047,
+        4515594.687575369
+      ],
+      "contentMercatorBounds": [
+        14141957.64387262,
+        4515467.05505239,
+        14142073.225210171,
+        4515593.882975072
+      ]
+    },
+    {
+      "id": "dotolink-art-region-focus-18-223580-101534",
+      "file": "focus-18-223580-101534.png",
+      "role": "focus",
+      "tile": [
+        18,
+        223580,
+        101534
+      ],
+      "crop": [
+        6161.654412831632,
+        4282.017708167422,
+        6968.483895701813,
+        5088.839122734026
+      ],
+      "width": 768,
+      "height": 768,
+      "gutter": 4,
+      "encodedBytes": 1348932,
+      "sha256": "380131ed3e3592ef22f12bf211e6178938fa0d0a45a2804b5cc0564083e550d6",
+      "corners": [
+        [
+          127.04039804559008,
+          37.54676072820063
+        ],
+        [
+          127.04178579230059,
+          37.54676072820063
+        ],
+        [
+          127.04178579230059,
+          37.54566043642965
+        ],
+        [
+          127.04039804559008,
+          37.54566043642965
+        ]
+      ],
+      "logicalCorners": [
+        [
+          127.04040527343751,
+          37.54675499755639
+        ],
+        [
+          127.04177856445314,
+          37.54675499755639
+        ],
+        [
+          127.04177856445314,
+          37.54566616715801
+        ],
+        [
+          127.04040527343751,
+          37.54566616715801
+        ]
+      ],
+      "bounds": [
+        127.04040527343751,
+        37.545851679303134,
+        127.04163301138328,
+        37.54675499755639
+      ],
+      "mercatorBounds": [
+        14142073.225210171,
+        4515441.008918501,
+        14142226.099266741,
+        4515593.882975072
+      ],
+      "renderMercatorBounds": [
+        14142072.420609873,
+        4515440.204318204,
+        14142226.90386704,
+        4515594.687575369
+      ],
+      "contentMercatorBounds": [
+        14142073.225210171,
+        4515467.05505239,
+        14142209.896373121,
+        4515593.882975072
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="dp icons/FiLink2" clip-path="url(#clip0_0_218)">
+<path id="Vector" d="M12.5 5.83333H15C15.5472 5.83333 16.089 5.94111 16.5945 6.1505C17.1 6.3599 17.5594 6.66681 17.9463 7.05372C18.3332 7.44063 18.6401 7.89996 18.8495 8.40549C19.0589 8.91101 19.1667 9.45283 19.1667 10C19.1667 10.5472 19.0589 11.089 18.8495 11.5945C18.6401 12.1 18.3332 12.5594 17.9463 12.9463C17.5594 13.3332 17.1 13.6401 16.5945 13.8495C16.089 14.0589 15.5472 14.1667 15 14.1667H12.5M7.5 14.1667H5C4.45283 14.1667 3.91101 14.0589 3.40549 13.8495C2.89996 13.6401 2.44063 13.3332 2.05372 12.9463C1.27232 12.1649 0.833333 11.1051 0.833333 10C0.833333 8.89493 1.27232 7.83512 2.05372 7.05372C2.83512 6.27232 3.89493 5.83333 5 5.83333H7.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#6B4632"/>
+<path id="Vector_2" d="M6.66667 10H13.3333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#6B4632"/>
+</g>
+<defs>
+<clipPath id="clip0_0_218">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

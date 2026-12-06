@@ -1,0 +1,122 @@
+# =========================================
+# Node / pnpm / Turborepo (frontend)
+# =========================================
+node_modules/
+.pnpm-store/
+.turbo/
+
+# Next.js
+.next/
+# Root-only. A bare `out/` matched at every depth, which silently untracked Java source under
+# `application/port/out/`. The Next.js export directory is already ignored by the web app's own
+# .gitignore and the Gradle output by the `backend/out/` rule below.
+/out/
+next-env.d.ts
+
+# Expo / React Native
+.expo/
+frontend/apps/native/ios/
+frontend/apps/native/android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+frontend/apps/native/signing/
+frontend/apps/native/.expo-shared/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Logs (Node)
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# ESLint cache
+.eslintcache
+
+# =========================================
+# Java / Spring / Gradle / Maven (backend)
+# =========================================
+backend/build/
+backend/.gradle/
+backend/target/
+backend/out/
+*.class
+backend/HELP.md
+!backend/gradle/wrapper/gradle-wrapper.jar
+.docker/
+
+# =========================================
+# 환경변수 (auth.js 시크릿, DB 접속정보 등)
+# =========================================
+.env
+.env*.local
+.env.auth-local
+.env.development
+.env.production
+
+
+secrets/
+
+# =========================================
+# IDE / Editor
+# =========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+
+# =========================================
+# OS
+# =========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================================
+# Claude Code (개인 로컬 전용 설정만 제외)
+# =========================================
+CLAUDE.local.md
+.claude/settings.local.json
+
+# =========================================
+# 공통 로그 / 잡파일
+# =========================================
+*.log
+*.pem
+
+# =========================================
+# Terraform local state, plans and runtime input
+# =========================================
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform.tfstate.lock.info
+crash.log
+
+# 공개 스냅샷에 개인 설정과 실행 결과가 추가되는 것을 방지한다.
+.env*
+/infra/
+/docs/specs/features/
+/docs/benchmarks/
+/docs/runbooks/
+/output/
+/tmp/

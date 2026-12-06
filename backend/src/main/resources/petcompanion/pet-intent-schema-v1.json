@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "intent": {
+      "type": "string",
+      "enum": [
+        "NEARBY_SAVED",
+        "PLAN_DAY",
+        "RECOMMEND_UNVISITED",
+        "SEARCH_LIBRARY",
+        "RECALL_VISITS",
+        "SHOW_JOBS",
+        "UNKNOWN"
+      ]
+    },
+    "time": {
+      "type": "string",
+      "enum": [
+        "TODAY",
+        "TONIGHT",
+        "TOMORROW",
+        "THIS_WEEKEND",
+        "NEXT_WEEKEND",
+        "NONE"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "CAFE",
+        "FOOD",
+        "EXHIBITION",
+        "POPUP",
+        "NONE"
+      ]
+    },
+    "nearby": {
+      "type": "boolean"
+    },
+    "regionText": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 20
+    },
+    "period": {
+      "type": "string",
+      "enum": [
+        "LAST_WEEK",
+        "LAST_MONTH",
+        "NONE"
+      ]
+    },
+    "visit": {
+      "type": "string",
+      "enum": [
+        "UNVISITED",
+        "VISITED",
+        "NONE"
+      ]
+    }
+  },
+  "required": [
+    "intent",
+    "time",
+    "category",
+    "nearby",
+    "regionText",
+    "period",
+    "visit"
+  ],
+  "additionalProperties": false
+}

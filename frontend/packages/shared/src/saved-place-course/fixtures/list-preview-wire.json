@@ -1,0 +1,150 @@
+{
+  "courses": {
+    "schemaVersion": "saved-place-course.tiktok.v1",
+    "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+    "items": [
+      {
+        "courseId": "dead2751-c7a6-41f9-9e4c-64bd6e329372",
+        "name": "미리보기 코스",
+        "revision": 2,
+        "stopCount": 4,
+        "hasRemovedStops": true,
+        "linkedScheduleCount": 1,
+        "representativeThumbnail": {
+          "kind": "SOURCE_PREVIEW",
+          "url": "https://p16-common-sign.tiktokcdn.com/preview?signature=1"
+        },
+        "updatedAt": "2026-11-20T01:00:00.000000Z",
+        "representativeSource": {
+          "platform": "TIKTOK",
+          "url": "https://www.tiktok.com/@pinpop/video/12345"
+        },
+        "previewStops": [
+          {
+            "ordinal": 1,
+            "cardId": "22222222-2222-4222-8222-222222222222",
+            "thumbnail": {
+              "kind": "SOURCE_PREVIEW",
+              "url": "https://p16-common-sign.tiktokcdn.com/preview?signature=1"
+            }
+          },
+          {
+            "ordinal": 2,
+            "cardId": "33333333-3333-4333-8333-333333333333",
+            "thumbnail": {
+              "kind": "SOURCE_PREVIEW",
+              "url": "https://scontent.cdninstagram.com/v/t51.2885-15/preview.jpg"
+            }
+          },
+          {
+            "ordinal": 3,
+            "cardId": "44444444-4444-4444-8444-444444444444",
+            "thumbnail": null
+          }
+        ]
+      },
+      {
+        "courseId": "dead2751-c7a6-41f9-9e4c-64bd6e329371",
+        "name": "삭제된 코스",
+        "revision": 1,
+        "stopCount": 1,
+        "hasRemovedStops": true,
+        "linkedScheduleCount": 0,
+        "representativeThumbnail": null,
+        "updatedAt": "2026-11-20T01:00:00.000000Z",
+        "representativeSource": null,
+        "previewStops": []
+      }
+    ],
+    "page": {
+      "limit": 20,
+      "nextCursor": null
+    }
+  },
+  "schedules": {
+    "schemaVersion": "saved-place-course.tiktok.v1",
+    "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+    "plannedForDate": "2026-11-20",
+    "timeZone": "Asia/Seoul",
+    "items": [
+      {
+        "schemaVersion": "saved-place-course.tiktok.v1",
+        "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+        "scheduleId": "4a34d462-bee7-4d83-99d1-78146761f271",
+        "revision": 1,
+        "plannedForDate": "2026-11-20",
+        "startTime": "10:00",
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "saved-place-course.tiktok.v1",
+          "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+          "courseId": "5a34d462-bee7-4d83-99d1-78146761f271",
+          "name": "하루 일정",
+          "revision": 1,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "11111111-1111-4111-8111-111111111111",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 1,
+          "canSchedule": false,
+          "createdAt": "2026-11-20T01:00:00.000000Z",
+          "updatedAt": "2026-11-20T01:00:00.000000Z"
+        },
+        "createdAt": "2026-11-20T01:00:00.000000Z",
+        "updatedAt": "2026-11-20T01:00:00.000000Z",
+        "kind": "DAY_ITINERARY",
+        "timetable": {
+          "version": 1,
+          "stops": [
+            {
+              "cardId": "11111111-1111-4111-8111-111111111111",
+              "arrivalTime": "10:00",
+              "stayMinutes": 60,
+              "travelMinutesToNext": 0
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": "saved-place-course.tiktok.v1",
+        "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+        "scheduleId": "4a34d462-bee7-4d83-99d1-78146761f272",
+        "revision": 1,
+        "plannedForDate": "2026-11-20",
+        "startTime": "12:00",
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "saved-place-course.tiktok.v1",
+          "dataEpoch": "26799764-4f78-45b0-bad7-e8251a2df291",
+          "courseId": "5a34d462-bee7-4d83-99d1-78146761f271",
+          "name": "하루 일정",
+          "revision": 1,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "11111111-1111-4111-8111-111111111111",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 1,
+          "canSchedule": false,
+          "createdAt": "2026-11-20T01:00:00.000000Z",
+          "updatedAt": "2026-11-20T01:00:00.000000Z"
+        },
+        "createdAt": "2026-11-20T01:00:00.000000Z",
+        "updatedAt": "2026-11-20T01:00:00.000000Z",
+        "kind": "REUSABLE",
+        "timetable": null
+      }
+    ],
+    "page": {
+      "limit": 20,
+      "nextCursor": null
+    }
+  }
+}

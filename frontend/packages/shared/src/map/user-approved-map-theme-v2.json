@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 2,
+  "candidateId": "pinpop-honey-garden-t5-r3-s3-v8",
+  "revision": "mentor-demo-user-approved-theme-v8",
+  "provenance": "pinpop-generated",
+  "ownerGenerationAttested": true,
+  "approvedSelection": {
+    "theme": "T",
+    "tile": "T5",
+    "road": "R3",
+    "subwayStation": "S3"
+  },
+  "manifestRevision": "pinpop-honey-garden-assets-v2",
+  "manifestDigest": "5186f27892e728c4c23ee63468a855eebcefa1bbf59c9173e14ac6a8da722fed",
+  "previewHarnessRevision": "map-theme-preview-v9",
+  "previewFixture": {
+    "id": "synthetic-honey-garden-road-transit-v7",
+    "viewportWidth": 1180,
+    "viewportHeight": 720,
+    "zooms": [8, 13, 15.7, 16.95, 18],
+    "subwayRouteOffsetIndex": 1
+  },
+  "limits": {
+    "maxActiveCartographyAssets": 16,
+    "maxActiveAssetEncodedBytes": 8388608,
+    "maxActiveAssetDecodedPixels": 4194304,
+    "maxAssetDimension": 512,
+    "maxOverlayAssets": 2,
+    "maxOverlayAssetEncodedBytes": 1048576,
+    "maxOverlayEncodedBytes": 2097152,
+    "maxOverlayDecodedPixels": 524288
+  },
+  "assets": [
+    {
+      "logicalId": "pinpop-theme-honey-ground-t5-v1",
+      "role": "surface-background",
+      "renderKind": "background-pattern",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-honey-ground-t5-v1.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 106246,
+      "sha256": "fac80433777f63fab10c09b88db4f02b9ad4c3578813e108351d4723c5e7c950",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-theme-honey-water-t5-v1",
+      "role": "water-area",
+      "renderKind": "fill-pattern",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-honey-water-t5-v1.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 104119,
+      "sha256": "f48c629f870ead7cef5c7fff250b8439d170a2668c987e54789c6b8898428b80",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-v3-road-walkway-biscuit-01",
+      "role": "road-walkway",
+      "renderKind": "line-pattern",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-v3-road-walkway-biscuit-01.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 77882,
+      "sha256": "6162ae12df0d319b613315e20f90945f52c1ac7f357f012a39e86151fe361ff5",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-v3-road-carriageway-honey-clay-01",
+      "role": "road-carriageway",
+      "renderKind": "line-pattern",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-v3-road-carriageway-honey-clay-01.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 70767,
+      "sha256": "16df6d18be7e41561755f9ad961226d7e500d3601155741375766af75cef201b",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-v3-public-transit-subway-track-01",
+      "role": "subway-track",
+      "renderKind": "line-pattern",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-v3-public-transit-subway-track-01.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 91133,
+      "sha256": "9a4bbc64032671af2c8d22ebad7c3d1cf8f6000c25ca9272fc132c2ba9e4d465",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-theme-subway-station-acorn-gateway-s3-v1",
+      "role": "subway-station",
+      "renderKind": "symbol-icon",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-subway-station-acorn-gateway-s3-v1.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 69097,
+      "sha256": "9a13fc57a9692a219fcec8de0a63e00fe64420716c1da4ec3bfc342b385f6fc8",
+      "active": true
+    },
+    {
+      "logicalId": "pinpop-theme-favorite-acorn-painted-v3",
+      "role": "favorite-marker",
+      "renderKind": "symbol-icon",
+      "repositoryPath": "frontend/packages/shared/src/map/user-approved-theme-assets/v2/pinpop-favorite-acorn-painted-v3.png",
+      "width": 256,
+      "height": 256,
+      "encodedBytes": 67723,
+      "sha256": "f2e6e5746b372a7287918df65674e4407071be018e9503215b0910835250f595",
+      "active": true
+    }
+  ],
+  "palette": {
+    "background": "#F7E8C9",
+    "land": "#EDC985",
+    "water": "#62C5C7",
+    "waterShoreline": "#9FD8C8",
+    "buildingLow": "#DFC092",
+    "buildingHigh": "#D9B88B",
+    "buildingOutline": "#9E7F5F",
+    "buildingShadow": "#725A42"
+  },
+  "background": {
+    "color": "#F7E8C9",
+    "patternAssetId": "pinpop-theme-honey-ground-t5-v1",
+    "patternMinZoom": 8,
+    "patternOpacityStops": [[8, 0.78], [12, 0.82], [15, 0.88], [16.5, 0.92], [19, 0.96]]
+  },
+  "roadPatterns": {
+    "pixelRatio": 1,
+    "atomic": true,
+    "fallback": "solid",
+    "registrations": [
+      {
+        "group": "walkway",
+        "assetId": "pinpop-v3-road-walkway-biscuit-01"
+      },
+      {
+        "group": "carriageway",
+        "assetId": "pinpop-v3-road-carriageway-honey-clay-01"
+      }
+    ],
+    "diagnostics": {
+      "readyText": "도로 재질 2/2 ON",
+      "fallbackText": "도로 단색 fallback"
+    }
+  },
+  "subwayTrackPattern": {
+    "pixelRatio": 8,
+    "fallback": "solid-route",
+    "registration": {
+      "assetId": "pinpop-v3-public-transit-subway-track-01"
+    },
+    "diagnostics": {
+      "readyText": "지하철 선로 재질 1/1 ON",
+      "fallbackText": "지하철 선로 단색 fallback"
+    }
+  },
+  "renderOrder": [
+    "background",
+    "land-convergence",
+    "water-area",
+    "waterway-line",
+    "road-network:tunnel",
+    "building-area:shadow",
+    "building-area:roof",
+    "building-area:outline",
+    "road-network:ground",
+    "road-network:bridge",
+    "subway-route",
+    "subway-station",
+    "favorite-marker"
+  ],
+  "rules": [
+    {
+      "semanticRole": "land-convergence",
+      "sourceLayers": ["grass", "wood", "forest", "vegetation", "farmland", "wetland", "landcover", "landuse"],
+      "geometry": "polygon",
+      "minZoom": 0,
+      "style": {
+        "kind": "converge-to-background"
+      }
+    },
+    {
+      "semanticRole": "water-area",
+      "sourceLayers": ["water"],
+      "geometry": "polygon",
+      "minZoom": 0,
+      "style": {
+        "kind": "fill-pattern",
+        "color": "#62C5C7",
+        "patternAssetId": "pinpop-theme-honey-water-t5-v1",
+        "opacity": 1,
+        "patternMinZoom": 8,
+        "outline": {
+          "color": "#9FD8C8",
+          "minZoom": 8,
+          "lineLayout": { "cap": "round", "join": "round" },
+          "opacityStops": [[8, 0.12], [13, 0.18], [17, 0.26], [19, 0.24]],
+          "widthStops": [[8, 0.7], [13, 1.3], [17, 2.7], [19, 3.4]],
+          "blurStops": [[8, 0.2], [13, 0.45], [17, 0.9], [19, 1.1]],
+          "offsetStops": [[8, 0.05], [13, 0.2], [17, 0.6], [19, 0.8]]
+        }
+      }
+    },
+    {
+      "semanticRole": "waterway-line",
+      "sourceLayers": ["waterway"],
+      "geometry": "line",
+      "minZoom": 10,
+      "style": {
+        "kind": "line",
+        "color": "#62C5C7",
+        "opacity": 1,
+        "lineLayout": { "cap": "round", "join": "round" },
+        "widthStops": [[10, 0.45], [13, 1.1], [16, 2.4], [19, 5.5]]
+      }
+    },
+    {
+      "semanticRole": "road-network",
+      "sourceLayers": ["road", "pathway"],
+      "geometry": "line",
+      "minZoom": 4,
+      "style": {
+        "kind": "road-network",
+        "widthInterpolationBase": 1.35,
+        "lineLayout": {
+          "cap": "round",
+          "join": "round",
+          "sortKey": {
+            "kind": "coalesced-number-property",
+            "property": "layer",
+            "fallback": 0
+          }
+        },
+        "structures": [
+          {
+            "id": "tunnel",
+            "selector": { "kind": "equals", "property": "brunnel", "value": "tunnel" },
+            "opacity": 0.62,
+            "patterns": false,
+            "highlights": false
+          },
+          {
+            "id": "ground",
+            "selector": { "kind": "not-in", "property": "brunnel", "values": ["bridge", "tunnel"] },
+            "opacity": 1,
+            "patterns": true,
+            "highlights": true
+          },
+          {
+            "id": "bridge",
+            "selector": { "kind": "equals", "property": "brunnel", "value": "bridge" },
+            "opacity": 1,
+            "patterns": true,
+            "highlights": true
+          }
+        ],
+        "tiers": [
+          {
+            "id": "service",
+            "classes": ["service"],
+            "group": "walkway",
+            "minZoom": 15.8,
+            "patternMinZoom": 16.2,
+            "patternAssetId": "pinpop-v3-road-walkway-biscuit-01",
+            "patternOpacity": [[16.2, 0], [16.6, 0.5], [17.2, 0.72], [18, 0.8], [19, 0.84]],
+            "surfaceColor": "#F0D4A2",
+            "surfaceOpacity": [[15.8, 0], [16.2, 0.7], [16.6, 0.9], [19, 1]],
+            "surfaceWidthStops": [[15.8, 1], [16.5, 2.8], [17.5, 4.8], [19, 7.5]],
+            "casingColor": "#A47B5D",
+            "casingOpacity": [[15.8, 0], [16.2, 0.25], [16.7, 0.38], [19, 0.46]],
+            "casingWidthStops": [[15.8, 1.8], [16.5, 3.8], [17.5, 6.1], [19, 9.2]],
+            "highlight": null
+          },
+          {
+            "id": "minor",
+            "classes": ["minor"],
+            "group": "walkway",
+            "minZoom": 14.8,
+            "patternMinZoom": 15.2,
+            "patternAssetId": "pinpop-v3-road-walkway-biscuit-01",
+            "patternOpacity": [[15.2, 0], [15.6, 0.52], [16.2, 0.74], [17, 0.81], [19, 0.84]],
+            "surfaceColor": "#F0D4A2",
+            "surfaceOpacity": [[14.8, 0], [15.2, 0.72], [15.6, 0.92], [19, 1]],
+            "surfaceWidthStops": [[14.8, 1.2], [15.5, 2.7], [16.5, 4.7], [17.5, 6.8], [19, 10]],
+            "casingColor": "#A47B5D",
+            "casingOpacity": [[14.8, 0], [15.2, 0.3], [15.8, 0.48], [19, 0.58]],
+            "casingWidthStops": [[14.8, 2.1], [15.5, 3.8], [16.5, 6], [17.5, 8.3], [19, 12.1]],
+            "highlight": null
+          },
+          {
+            "id": "tertiary",
+            "classes": ["tertiary"],
+            "group": "walkway",
+            "minZoom": 13.5,
+            "patternMinZoom": 14.4,
+            "patternAssetId": "pinpop-v3-road-walkway-biscuit-01",
+            "patternOpacity": [[14.4, 0], [14.8, 0.5], [15.3, 0.72], [16, 0.81], [19, 0.84]],
+            "surfaceColor": "#F0D4A2",
+            "surfaceOpacity": [[13.5, 0], [14, 0.72], [14.5, 0.94], [19, 1]],
+            "surfaceWidthStops": [[13.5, 1.5], [14.5, 2.8], [15.5, 4.4], [16.5, 6.2], [17.5, 8.4], [19, 12]],
+            "casingColor": "#A47B5D",
+            "casingOpacity": [[13.5, 0], [14, 0.38], [14.8, 0.58], [19, 0.68]],
+            "casingWidthStops": [[13.5, 2.5], [14.5, 4], [15.5, 5.8], [16.5, 7.8], [17.5, 10.2], [19, 14.2]],
+            "highlight": null
+          },
+          {
+            "id": "secondary",
+            "classes": ["secondary"],
+            "group": "carriageway",
+            "minZoom": 12,
+            "patternMinZoom": 14.8,
+            "patternAssetId": "pinpop-v3-road-carriageway-honey-clay-01",
+            "patternOpacity": [[14.8, 0], [15.2, 0.58], [16, 0.8], [19, 0.88]],
+            "surfaceColor": "#E6B567",
+            "surfaceOpacity": 1,
+            "surfaceWidthStops": [[12, 1.2], [14, 2.2], [15, 3.8], [16, 5.8], [17, 8], [18, 11], [19, 14]],
+            "casingColor": "#80563E",
+            "casingOpacity": 0.7,
+            "casingWidthStops": [[12, 2], [14, 3.2], [15, 5], [16, 7.2], [17, 9.6], [18, 12.8], [19, 16]],
+            "highlight": {
+              "color": "#FFF1C9",
+              "opacityStops": [[14.8, 0], [15.2, 0.14], [16, 0.22], [19, 0.28]],
+              "widthStops": [[14.8, 0.3], [16, 1.1], [17, 1.7], [19, 3]],
+              "blur": 0.3
+            }
+          },
+          {
+            "id": "primary",
+            "classes": ["primary"],
+            "group": "carriageway",
+            "minZoom": 9,
+            "patternMinZoom": 14,
+            "patternAssetId": "pinpop-v3-road-carriageway-honey-clay-01",
+            "patternOpacity": [[14, 0], [14.5, 0.58], [15.3, 0.82], [19, 0.88]],
+            "surfaceColor": "#E6B567",
+            "surfaceOpacity": 1,
+            "surfaceWidthStops": [[9, 0.9], [12, 1.8], [14, 3.2], [15.5, 5.8], [16.5, 8], [17.5, 11], [19, 16]],
+            "casingColor": "#80563E",
+            "casingOpacity": 0.76,
+            "casingWidthStops": [[9, 1.8], [12, 2.9], [14, 4.4], [15.5, 7.4], [16.5, 9.8], [17.5, 13], [19, 18.5]],
+            "highlight": {
+              "color": "#FFF1C9",
+              "opacityStops": [[14, 0], [14.5, 0.14], [15.3, 0.23], [19, 0.28]],
+              "widthStops": [[14, 0.3], [15.5, 1.25], [16.5, 1.9], [17.5, 2.7], [19, 4]],
+              "blur": 0.3
+            }
+          },
+          {
+            "id": "motorway",
+            "classes": ["motorway", "trunk"],
+            "group": "carriageway",
+            "minZoom": 4,
+            "patternMinZoom": 13.5,
+            "patternAssetId": "pinpop-v3-road-carriageway-honey-clay-01",
+            "patternOpacity": [[13.5, 0], [14, 0.6], [15, 0.83], [19, 0.88]],
+            "surfaceColor": "#E6B567",
+            "surfaceOpacity": 1,
+            "surfaceWidthStops": [[4, 0.7], [9, 1.2], [12, 2.4], [14, 4.2], [15.5, 7.2], [16.5, 10], [17.5, 14], [19, 20]],
+            "casingColor": "#80563E",
+            "casingOpacity": 0.82,
+            "casingWidthStops": [[4, 1.5], [9, 2.2], [12, 3.7], [14, 5.7], [15.5, 9], [16.5, 12], [17.5, 16.2], [19, 22.5]],
+            "highlight": {
+              "color": "#FFF1C9",
+              "opacityStops": [[13.5, 0], [14, 0.15], [15, 0.24], [19, 0.28]],
+              "widthStops": [[13.5, 0.35], [15.5, 1.6], [16.5, 2.4], [17.5, 3.5], [19, 5]],
+              "blur": 0.3
+            }
+          }
+        ],
+        "pathway": {
+          "sourceLayer": "pathway",
+          "classes": ["cycleway", "footway", "path", "pedestrian", "steps"],
+          "filter": {
+            "excludeAccess": "no",
+            "excludeConstruction": true,
+            "excludeIndoor": true
+          },
+          "group": "walkway",
+          "minZoom": 15.5,
+          "patternMinZoom": 15.5,
+          "patternAssetId": "pinpop-v3-road-walkway-biscuit-01",
+          "lineLayout": {
+            "cap": "round",
+            "join": "round",
+            "sortKey": {
+              "kind": "coalesced-number-property",
+              "property": "layer",
+              "fallback": 0
+            }
+          },
+          "surfaceColor": "#F0D4A2",
+          "surfaceOpacityStops": [[15.5, 0], [16, 0.72], [16.7, 0.92], [19, 1]],
+          "surfaceWidthStops": [[15.5, 0.9], [16, 1.5], [17, 3], [18, 4.6], [19, 6.5]],
+          "casingColor": "#A47B5D",
+          "casingOpacityStops": [[15.5, 0], [16, 0.36], [17, 0.5], [19, 0.58]],
+          "casingWidthStops": [[15.5, 1.8], [16, 2.6], [17, 4.4], [18, 6.3], [19, 8.5]],
+          "patternOpacityStops": [[15.5, 0], [16, 0.52], [16.7, 0.76], [19, 0.84]]
+        }
+      }
+    },
+    {
+      "semanticRole": "building-area",
+      "sourceLayers": ["building"],
+      "geometry": "polygon",
+      "minZoom": 13,
+      "style": {
+        "kind": "building-footprint",
+        "filter": {
+          "excludeUnderground": true,
+          "minimumLayer": 0
+        },
+        "shadow": {
+          "minZoom": 16,
+          "color": "#725A42",
+          "opacityStops": [[15.8, 0], [16.2, 0.18], [17.2, 0.27], [19, 0.32]],
+          "translate": [3, 3],
+          "translateAnchor": "viewport",
+          "antialias": false
+        },
+        "roof": {
+          "minZoom": 13,
+          "colorStops": [[13, "#DFC092"], [18, "#D9B88B"]],
+          "opacity": 1,
+          "antialias": true
+        },
+        "outline": {
+          "minZoom": 16,
+          "color": "#9E7F5F",
+          "lineLayout": { "cap": "round", "join": "round" },
+          "opacityStops": [[15.8, 0.2], [17.2, 0.62], [19, 0.72]],
+          "widthStops": [[15.8, 0.45], [17.2, 1.05], [19, 1.35]],
+          "blur": 0.1
+        }
+      }
+    },
+    {
+      "semanticRole": "subway-route",
+      "sourceLayers": ["subway"],
+      "geometry": "line",
+      "minZoom": 10,
+      "style": {
+        "kind": "subway-route-pattern",
+        "filter": {
+          "requireMain": true,
+          "excludeConstruction": true,
+          "excludedServices": ["crossover", "siding", "spur", "yard"]
+        },
+        "lineLayout": { "cap": "round", "join": "round" },
+        "offset": {
+          "property": "offset",
+          "fallback": 0,
+          "stops": [[10, 0.45], [13, 0.75], [16, 1.15], [19, 1.5]]
+        },
+        "shadow": {
+          "color": "#725A42",
+          "opacityStops": [[10, 0.12], [13, 0.22], [16, 0.28], [19, 0.32]],
+          "widthStops": [[10, 3.9], [13, 6], [16, 9.9], [19, 13.6]],
+          "blur": 1.1,
+          "translate": [0, 1],
+          "translateAnchor": "viewport"
+        },
+        "casing": {
+          "color": "#FFF7E8",
+          "opacityStops": [[10, 0.76], [12, 0.88], [13, 0.95], [19, 0.98]],
+          "widthStops": [[10, 3.1], [13, 5.1], [16, 8.3], [19, 11.3]]
+        },
+        "routeColor": {
+          "property": "colour",
+          "fallback": "#159BC6",
+          "opacityStops": [[10, 0.78], [12, 0.89], [13, 0.96], [19, 1]],
+          "widthStops": [[10, 1.4], [13, 2.6], [16, 5], [19, 7.2]]
+        },
+        "track": {
+          "assetId": "pinpop-v3-public-transit-subway-track-01",
+          "minZoom": 12.5,
+          "opacityStops": [[12.5, 0.72], [14, 0.88], [16, 0.96], [19, 1]],
+          "widthStops": [[12.5, 8.1], [14, 9.8], [16, 13.2], [19, 17.8]]
+        }
+      }
+    },
+    {
+      "semanticRole": "subway-station",
+      "sourceLayers": ["poi_station"],
+      "geometry": "point",
+      "minZoom": 13,
+      "style": {
+        "kind": "symbol-icon",
+        "assetId": "pinpop-theme-subway-station-acorn-gateway-s3-v1",
+        "propertyEquals": {
+          "class": "railway",
+          "subclass": "subway"
+        },
+        "pixelRatio": 4,
+        "symbolPlacement": "point",
+        "anchor": "center",
+        "padding": 6,
+        "allowOverlap": false,
+        "ignorePlacement": false,
+        "iconOptional": false,
+        "textOptional": false,
+        "sortKeyProperty": "rank",
+        "sortKeyFallback": 9999,
+        "sizeStops": [[13, 0.2944], [14, 0.4048], [15, 0.552], [16, 0.6992], [17, 0.8832], [19, 0.9936]],
+        "opacityStops": [[13, 0], [13.35, 1]],
+        "label": {
+          "field": {
+            "kind": "coalesce-properties",
+            "properties": ["name:ko", "name_ko", "name", "name_en"],
+            "fallback": ""
+          },
+          "font": ["Noto Sans Bold"],
+          "sizeStops": [[13, 9], [15, 10.5], [17, 12], [19, 13.5]],
+          "anchor": "top",
+          "offset": [0, 1.75],
+          "maxWidth": 8,
+          "letterSpacing": 0.01,
+          "padding": 4,
+          "allowOverlap": false,
+          "ignorePlacement": false,
+          "color": "#4B382B",
+          "haloColor": "rgba(255,248,225,.98)",
+          "haloWidth": 2,
+          "haloBlur": 0.35,
+          "opacityStops": [[13, 0], [13.35, 1]]
+        }
+      }
+    }
+  ],
+  "requiredSemanticRoles": ["water-area", "road-network", "building-area", "subway-route", "subway-station"],
+  "suppressedSymbolSourceLayers": [
+    "aerodrome_label",
+    "airport_label",
+    "place",
+    "poi",
+    "poi_accommodation",
+    "poi_culture",
+    "poi_education",
+    "poi_food",
+    "poi_healthcare",
+    "poi_public",
+    "poi_shopping",
+    "poi_sport",
+    "poi_station",
+    "poi_tourism",
+    "poi_transport",
+    "railway_label",
+    "transit"
+  ],
+  "favorite": {
+    "assetId": "pinpop-theme-favorite-acorn-painted-v3",
+    "primitiveFallback": "legacy-platform-primitive",
+    "pixelRatio": 4,
+    "anchor": "bottom",
+    "defaultScale": 0.48,
+    "selectedScale": 0.62,
+    "allowOverlap": true,
+    "ignorePlacement": true
+  }
+}

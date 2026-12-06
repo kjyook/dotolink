@@ -1,0 +1,13 @@
+{
+  "version": "url-preview-quality-assets.v1",
+  "assets": [
+    {
+      "path": "synthetic-caption-corpus.v1.json",
+      "sha256": "ac21d490d7a40d8a708adad099d02ecaf6945f0ae303e0b35bc4e09d348838c8"
+    },
+    {
+      "path": "provider-stub-matrix.v1.json",
+      "sha256": "fd575e145e0be8b587d7d0aa72696a8221326d775ae8b4bdac400eef04cc4740"
+    }
+  ]
+}

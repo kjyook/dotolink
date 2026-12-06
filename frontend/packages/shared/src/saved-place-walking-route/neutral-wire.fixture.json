@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "pinpop-saved-place-walking-route.v2",
+  "route": {
+    "mode": "WALK",
+    "distanceMeters": 100,
+    "durationSeconds": 90,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          126.9,
+          37.5
+        ],
+        [
+          126.9873882,
+          37.5666103
+        ]
+      ]
+    },
+    "provider": "KAKAO_MAP",
+    "attribution": {
+      "displayText": "Kakao Map"
+    }
+  }
+}

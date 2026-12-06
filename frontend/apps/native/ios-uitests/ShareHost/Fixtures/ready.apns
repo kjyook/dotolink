@@ -1,0 +1,12 @@
+{
+  "aps": {
+    "alert": {
+      "title": "PinPop",
+      "body": "추출이 완료되었어요. 장소를 선택해 주세요!"
+    },
+    "sound": "default"
+  },
+  "schemaVersion": "native-extraction-notification.v1",
+  "type": "EXTRACTION_READY",
+  "resumeId": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+}

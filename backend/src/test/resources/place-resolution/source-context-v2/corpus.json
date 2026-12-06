@@ -1,0 +1,124 @@
+[
+  {
+    "id": "single-place-detail",
+    "caption": "성수 신상 카페\n하나카페\n말차라떼는 고소하고 포토존이 있어요.\n매일 10:00 - 20:00",
+    "expectedOutputSha256": "17a59f1d1e772be638dd28c79317a2c1c7ca30c085b8c7ace76033b2bcb82aaf",
+    "expected": {
+      "title": "성수 신상 카페",
+      "tags": ["CATEGORY:카페"],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"하나카페","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":"말차라떼는 고소하고 포토존이 있어요.","keywords":["말차라떼","포토존"],"mentionedItems":[],"businessHours":["매일 10:00 - 20:00"]}
+      ]
+    }
+  },
+  {
+    "id": "single-place-identity-only",
+    "caption": "하나카페\n서울 성동구 연무장길 1\n매일 10:00 - 20:00",
+    "expectedOutputSha256": "8f100cfbd1315093bb6446d11af02a66df33edb0dd016625ca847244c2ecfdb1",
+    "expected": {
+      "title": null,
+      "tags": [],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"하나카페","branchHint":null,"addressHint":"서울 성동구 연무장길 1","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":["매일 10:00 - 20:00"]}
+      ]
+    }
+  },
+  {
+    "id": "theme-eight-identities",
+    "caption": "조용히 공부하기 좋은 성수 카페 8곳\n카페1\n서울 성동구 연무장길 1\n카페2\n서울 성동구 연무장길 2\n카페3\n서울 성동구 연무장길 3\n카페4\n서울 성동구 연무장길 4\n카페5\n서울 성동구 연무장길 5\n카페6\n서울 성동구 연무장길 6\n카페7\n서울 성동구 연무장길 7\n카페8\n서울 성동구 연무장길 8",
+    "expectedOutputSha256": "91902ff6392d69351ca0136cc0c349eb4e06316637b088ca184a248547c2766e",
+    "expected": {
+      "title": "조용히 공부하기 좋은 성수 카페 8곳",
+      "tags": ["REGION:성수"],
+      "sharedClaims": ["USE_CASE:조용히 공부하기 좋은"],
+      "places": [
+        {"placeName":"카페1","branchHint":null,"addressHint":"서울 성동구 연무장길 1","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페2","branchHint":null,"addressHint":"서울 성동구 연무장길 2","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페3","branchHint":null,"addressHint":"서울 성동구 연무장길 3","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페4","branchHint":null,"addressHint":"서울 성동구 연무장길 4","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페5","branchHint":null,"addressHint":"서울 성동구 연무장길 5","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페6","branchHint":null,"addressHint":"서울 성동구 연무장길 6","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페7","branchHint":null,"addressHint":"서울 성동구 연무장길 7","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페8","branchHint":null,"addressHint":"서울 성동구 연무장길 8","status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  },
+  {
+    "id": "theme-one-local-detail",
+    "caption": "분위기 좋은 성수 카페 2곳\n카페A\n말차라떼가 고소해요.\n카페B",
+    "expectedOutputSha256": "3f5a6a05601cb251f2f936bb0c2b4699b6231f3efd9a5ca426be47aeb010a770",
+    "expected": {
+      "title": "분위기 좋은 성수 카페 2곳",
+      "tags": ["REGION:성수"],
+      "sharedClaims": ["ATMOSPHERE:분위기 좋은"],
+      "places": [
+        {"placeName":"카페A","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":["말차라떼"],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페B","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  },
+  {
+    "id": "three-of-eight-menus",
+    "caption": "대구 디저트 가게 8곳\n가게1\n말차라떼\n가게2\n레몬케이크\n가게3\n소금빵\n가게4\n가게5\n가게6\n가게7\n가게8",
+    "expectedOutputSha256": "de38458eb1e4bfa43bd4c4dd1b0690cacb57a424d7016c328dd2ac19a16e75b9",
+    "expected": {
+      "title": "대구 디저트 가게 8곳",
+      "tags": ["REGION:대구"],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"가게1","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":[],"mentionedItems":["MENU_ITEM:말차라떼"],"businessHours":[]},
+        {"placeName":"가게2","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":[],"mentionedItems":["MENU_ITEM:레몬케이크"],"businessHours":[]},
+        {"placeName":"가게3","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":[],"mentionedItems":["MENU_ITEM:소금빵"],"businessHours":[]},
+        {"placeName":"가게4","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"가게5","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"가게6","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"가게7","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"가게8","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  },
+  {
+    "id": "ambiguous-description",
+    "caption": "카페A\n둘 중 어느 곳인지 모호하지만 루프탑이 있어요.\n카페B",
+    "expectedOutputSha256": "edb7cb2cdee750d3e2e0403c83513acb46083a5791aa2be24363ce10a6c9c7cb",
+    "expected": {
+      "title": null,
+      "tags": [],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"카페A","branchHint":null,"addressHint":null,"status":"AMBIGUOUS_ATTRIBUTION","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페B","branchHint":null,"addressHint":null,"status":"NOT_STATED_FOR_PLACE","summary":null,"keywords":[],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  },
+  {
+    "id": "same-name-branches",
+    "caption": "모노 성수점\n포토존이 있어요\n모노 홍대점\n포토존이 있어요",
+    "expectedOutputSha256": "d70ec01c0ac6afa3b84fb80832a655d962ab64749cce6e225f5e3c9950c37047",
+    "expected": {
+      "title": null,
+      "tags": [],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"모노","branchHint":"성수점","addressHint":null,"status":"AVAILABLE","summary":null,"keywords":["포토존"],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"모노","branchHint":"홍대점","addressHint":null,"status":"AVAILABLE","summary":null,"keywords":["포토존"],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  },
+  {
+    "id": "emoji-number-hashtag-sections",
+    "caption": "✨ 연남 카페 2곳 #카페\n❶ 카페A\n조용한 분위기예요.\n❷ 카페B\n포토존이 있어요.",
+    "expectedOutputSha256": "a3f14170dee3faa447113a5f97b070dc6ccfcdfc7893305b9142e15086d8ef34",
+    "expected": {
+      "title": "연남 카페 2곳",
+      "tags": ["REGION:연남","CATEGORY:카페"],
+      "sharedClaims": [],
+      "places": [
+        {"placeName":"카페A","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":["조용한 분위기"],"mentionedItems":[],"businessHours":[]},
+        {"placeName":"카페B","branchHint":null,"addressHint":null,"status":"AVAILABLE","summary":null,"keywords":["포토존"],"mentionedItems":[],"businessHours":[]}
+      ]
+    }
+  }
+]

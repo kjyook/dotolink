@@ -1,0 +1,13 @@
+auth_access_credentials
+auth_crypto_metadata
+auth_login_attempts
+auth_native_tickets
+auth_oauth_identities
+auth_policy_acceptances
+auth_refresh_credentials
+auth_sessions
+auth_signup_continuations
+auth_unlink_events
+auth_user_profiles
+auth_users
+auth_withdrawal_tombstones

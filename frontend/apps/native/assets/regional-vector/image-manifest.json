@@ -1,0 +1,46 @@
+{
+  "revision": "dotolink-regional-materials-v1",
+  "generator": "OpenAI built-in image_gen; reduced to 256x256 for bundle, alpha retained",
+  "entries": [
+    {
+      "id": "dotolink-regional-paper-v1",
+      "role": "paper",
+      "file": "paper-v1.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 1,
+      "encodedBytes": 81063,
+      "sha256": "7e6723092cc1c42bf06c8a572f4f056a13cdcfbfc3c4d486c1a9c930e5ff4983"
+    },
+    {
+      "id": "dotolink-regional-water-v1",
+      "role": "water",
+      "file": "water-v1.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 1,
+      "encodedBytes": 64372,
+      "sha256": "93f444e8223fe034cac29e0c8f6804503ae3795cd53f2d1bb6159d46f437e673"
+    },
+    {
+      "id": "dotolink-regional-roof-v1",
+      "role": "roof",
+      "file": "roof-v1.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 1,
+      "encodedBytes": 87429,
+      "sha256": "f96b179ea5dc87776bcb1ad2a1aeb20dd15a13593131c7d1f415c10621e55dc9"
+    },
+    {
+      "id": "dotolink-regional-tree-v1",
+      "role": "tree",
+      "file": "tree-v1.png",
+      "width": 256,
+      "height": 256,
+      "pixelRatio": 4,
+      "encodedBytes": 99510,
+      "sha256": "d103e61dd1bee559968837b7f63c2f62033db402af5ca3b25a7d815c5e0bcc40"
+    }
+  ]
+}

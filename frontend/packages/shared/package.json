@@ -1,0 +1,121 @@
+{
+  "name": "@pinpop/shared",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "type": "module",
+  "exports": {
+    "./retention-notification": {
+      "types": "./src/retention-notification/index.ts",
+      "default": "./src/retention-notification/index.ts"
+    },
+    "./day-itinerary": {
+      "types": "./src/day-itinerary/index.ts",
+      "default": "./src/day-itinerary/index.ts"
+    },
+    "./map-place-search": {
+      "types": "./src/map-place-search/index.ts",
+      "default": "./src/map-place-search/index.ts"
+    },
+    "./map-place-save": {
+      "types": "./src/map-place-save/index.ts",
+      "default": "./src/map-place-save/index.ts"
+    },
+    "./saved-place-visit-v2": {
+      "types": "./src/saved-place-visit-v2/index.ts",
+      "default": "./src/saved-place-visit-v2/index.ts"
+    },
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./auth": {
+      "types": "./src/auth/index.ts",
+      "default": "./src/auth/index.ts"
+    },
+    "./extraction-job": {
+      "types": "./src/extraction-job/index.ts",
+      "default": "./src/extraction-job/index.ts"
+    },
+    "./saved-place-card": {
+      "types": "./src/saved-place-card/index.ts",
+      "default": "./src/saved-place-card/index.ts"
+    },
+    "./saved-place-card-client": {
+      "types": "./src/saved-place-card-client/index.ts",
+      "default": "./src/saved-place-card-client/index.ts"
+    },
+    "./saved-place-card-query": {
+      "types": "./src/saved-place-card-query/index.ts",
+      "default": "./src/saved-place-card-query/index.ts"
+    },
+    "./saved-place-card-query-v2": {
+      "types": "./src/saved-place-card-query-v2/index.ts",
+      "default": "./src/saved-place-card-query-v2/index.ts"
+    },
+    "./saved-place-card-library-list-client": {
+      "types": "./src/saved-place-card-library-list-client/index.ts",
+      "default": "./src/saved-place-card-library-list-client/index.ts"
+    },
+    "./saved-place-card-detail-client": {
+      "types": "./src/saved-place-card-detail-client/index.ts",
+      "default": "./src/saved-place-card-detail-client/index.ts"
+    },
+    "./saved-place-map-preview": {
+      "types": "./src/saved-place-map-preview/index.ts",
+      "default": "./src/saved-place-map-preview/index.ts"
+    },
+    "./saved-place-walking-route": {
+      "types": "./src/saved-place-walking-route/index.ts",
+      "default": "./src/saved-place-walking-route/index.ts"
+    },
+    "./saved-place-visit": {
+      "types": "./src/saved-place-visit/index.ts",
+      "default": "./src/saved-place-visit/index.ts"
+    },
+    "./saved-place-library-ux": {
+      "types": "./src/saved-place-library-ux/index.ts",
+      "default": "./src/saved-place-library-ux/index.ts"
+    },
+    "./my-home-customization": {
+      "types": "./src/my-home-customization/index.ts",
+      "default": "./src/my-home-customization/index.ts"
+    },
+    "./saved-place-course": {
+      "types": "./src/saved-place-course/index.ts",
+      "default": "./src/saved-place-course/index.ts"
+    },
+    "./acorn-playground": {
+      "types": "./src/acorn-playground/index.ts",
+      "default": "./src/acorn-playground/index.ts"
+    },
+    "./community-board": {
+      "types": "./src/community-board/index.ts",
+      "default": "./src/community-board/index.ts"
+    },
+    "./my-home-economy": {
+      "types": "./src/my-home-economy/index.ts",
+      "default": "./src/my-home-economy/index.ts"
+    },
+    "./place-images": {
+      "types": "./src/place-images/index.ts",
+      "default": "./src/place-images/index.ts"
+    },
+    "./announcements": {
+      "types": "./src/announcements/index.ts",
+      "default": "./src/announcements/index.ts"
+    },
+    "./support": {
+      "types": "./src/support/index.ts",
+      "default": "./src/support/index.ts"
+    },
+    "./pet-companion": {
+      "types": "./src/pet-companion/index.ts",
+      "default": "./src/pet-companion/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "pnpm --dir ../../apps/web exec tsc --noEmit -p ../../packages/shared/tsconfig.json"
+  }
+}

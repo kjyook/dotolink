@@ -1,0 +1,173 @@
+{
+  "source": "Figma public-design / board 5543:4919 / approved five themes",
+  "format": "lossless WebP",
+  "preview": "separate 4:3 composition, not portrait crop",
+  "reusedRelease": "my-home-v2-r1",
+  "images": [
+    {
+      "name": "도토리 오두막",
+      "themeId": "theme.cozy",
+      "view": "hero",
+      "file": "images/themes/cottage.webp",
+      "sha256": "7a83362b0640c9cda6c33fa7fc9bdefb6a1b1c66ea7d715822265dba96e48224",
+      "bytes": 1344798,
+      "width": 863,
+      "height": 1823,
+      "sourcePngSha256": "b2570c616f123c9cf4c1028d8b468eb8dbec59f4e6238956c8e6316c070cd75a"
+    },
+    {
+      "name": "도토리 오두막",
+      "themeId": "theme.cozy",
+      "view": "preview",
+      "file": "images/themes/cottage-preview.webp",
+      "sha256": "ab1abe853a51d5d6ac2fdf9b7fb645e91b27a9f0d9d49aa889df4f88dad18d4f",
+      "bytes": 1567704,
+      "width": 1448,
+      "height": 1086,
+      "sourcePngSha256": "c162ad6793d24e49f0c10673f312353ea2567c214a36a4db62f91f84f967b0a3"
+    },
+    {
+      "name": "도토리 오두막",
+      "themeId": "theme.cozy",
+      "view": "thumbnail",
+      "file": "images/thumbnails/theme.cozy.webp",
+      "sha256": "9521c7bfcc1c9b407e294287022acdaaa84639af5675c414000281ae7695580c",
+      "bytes": 26082,
+      "width": 128,
+      "height": 128,
+      "sourcePngSha256": "d21e69930a9085d4a38ca2ee5dae244e9ad4d810c873cb48db60d676878f6b83"
+    },
+    {
+      "name": "숲속 온실",
+      "themeId": "theme.sunny-forest",
+      "view": "hero",
+      "file": "images/themes/greenhouse.webp",
+      "sha256": "c7d243b2f81ca94e4110f8342f9e4cbdc0290b17a7a89a8fe0b3c86d3c44be82",
+      "bytes": 1598326,
+      "width": 863,
+      "height": 1823,
+      "sourcePngSha256": "8bf8ef127dbffdc7f47fd1483334d3809625c9464a7e2f0186768753c3964971"
+    },
+    {
+      "name": "숲속 온실",
+      "themeId": "theme.sunny-forest",
+      "view": "preview",
+      "file": "images/themes/greenhouse-preview.webp",
+      "sha256": "d11e0667361751a2401ca3f778201d6f6a0b0a668ec25b43d2a60fbf532951e1",
+      "bytes": 1818260,
+      "width": 1448,
+      "height": 1086,
+      "sourcePngSha256": "189d031870f55fbaf1381cbc04cbae13a2ed85a2b585ede8cdfa9553d6b10bf6"
+    },
+    {
+      "name": "숲속 온실",
+      "themeId": "theme.sunny-forest",
+      "view": "thumbnail",
+      "file": "images/thumbnails/theme.sunny-forest.webp",
+      "sha256": "92ac9c39b54bca7d81f23dcde1992378613db543cbc4ee1a7e215bb75812af1b",
+      "bytes": 27712,
+      "width": 128,
+      "height": 128,
+      "sourcePngSha256": "55cec6ae8bf51c803ca14687d2a57462c72fd4d643c8ab41f364d489b66290e8"
+    },
+    {
+      "name": "달빛 침실",
+      "themeId": "theme.starry-forest",
+      "view": "hero",
+      "file": "images/themes/moonroom.webp",
+      "sha256": "8354883622fb02d0950554e3de8d69b5d4fb0edf9eeffd60124631db4f140dea",
+      "bytes": 1383786,
+      "width": 863,
+      "height": 1823,
+      "sourcePngSha256": "ea8fd047f126a78e61f636ced26e0eac345a3001ceaa31fe5a3bf4ea40d7a3a1"
+    },
+    {
+      "name": "달빛 침실",
+      "themeId": "theme.starry-forest",
+      "view": "preview",
+      "file": "images/themes/moonroom-preview.webp",
+      "sha256": "7e44eeaeba11b8d46b76f8bb4c6a8a72456ae75d8a7840d17d4747ab5da57bd4",
+      "bytes": 1527442,
+      "width": 1448,
+      "height": 1086,
+      "sourcePngSha256": "d5e43758cdae753427b301c83b9ca87511f70fa044fbe93fefc0aa06aaffd1c0"
+    },
+    {
+      "name": "달빛 침실",
+      "themeId": "theme.starry-forest",
+      "view": "thumbnail",
+      "file": "images/thumbnails/theme.starry-forest.webp",
+      "sha256": "c8dd56707a41fbcffaca879b2bf6d43728318e62d53a61940fba6bd7eba0b984",
+      "bytes": 25600,
+      "width": 128,
+      "height": 128,
+      "sourcePngSha256": "c836d311ae6f0375e8c4463b21a9a4723b699aed6e2b5eded3fe9d12a9178bd8"
+    },
+    {
+      "name": "포근한 다락방",
+      "themeId": "theme.cozy-attic",
+      "view": "hero",
+      "file": "images/themes/cozy-attic.webp",
+      "sha256": "164e836adec6f1a82276a6715a5349dfbf7e112eb97b1f123a3526c68ff77f20",
+      "bytes": 1410638,
+      "width": 863,
+      "height": 1823,
+      "sourcePngSha256": "c66c95ffb09b985a8548ef2f6204dde5d3229af81cea2789041d6387ce2e062e"
+    },
+    {
+      "name": "포근한 다락방",
+      "themeId": "theme.cozy-attic",
+      "view": "preview",
+      "file": "images/themes/cozy-attic-preview.webp",
+      "sha256": "040d60005ab16dfd7f4dcb5bea94a843965fb751e1b84cef821857bacce9871c",
+      "bytes": 1617480,
+      "width": 1448,
+      "height": 1086,
+      "sourcePngSha256": "395720be1f8e62fedeab843afd5765eb0232aab71d43ee600169728930955883"
+    },
+    {
+      "name": "포근한 다락방",
+      "themeId": "theme.cozy-attic",
+      "view": "thumbnail",
+      "file": "images/thumbnails/theme.cozy-attic.webp",
+      "sha256": "35d43dc0586051cffb44ad6b849e31a77567a7bd638e12969ce91812a08ba833",
+      "bytes": 26566,
+      "width": 128,
+      "height": 128,
+      "sourcePngSha256": "553f0e1c7d6a9e815ef70e9c8376f7ea3ffaaadb71cca78ea5592493b47f3dcf"
+    },
+    {
+      "name": "빗소리 책방",
+      "themeId": "theme.rainy-bookroom",
+      "view": "hero",
+      "file": "images/themes/rainy-bookroom.webp",
+      "sha256": "1bf2d79f789c5b1dc549af6014d6742680d2dec6a313a4ce35929e779c3d7622",
+      "bytes": 1404484,
+      "width": 863,
+      "height": 1823,
+      "sourcePngSha256": "f50a8e2635d13f9b3bb4c5958471f1bf5059c4a64615cac992927c4b84c342f5"
+    },
+    {
+      "name": "빗소리 책방",
+      "themeId": "theme.rainy-bookroom",
+      "view": "preview",
+      "file": "images/themes/rainy-bookroom-preview.webp",
+      "sha256": "05efda4c6b90675e093ffd4fccf5de1afbe01a0b5362074a92cd12a8b76d011f",
+      "bytes": 1685582,
+      "width": 1448,
+      "height": 1086,
+      "sourcePngSha256": "29e671f80f67c0ce5e13e857efecfd2027ed50bc4b71570716a616ce6564d7d6"
+    },
+    {
+      "name": "빗소리 책방",
+      "themeId": "theme.rainy-bookroom",
+      "view": "thumbnail",
+      "file": "images/thumbnails/theme.rainy-bookroom.webp",
+      "sha256": "9c9c2a35aa8101b56c9244077958bc243d95d5007027129878fa353c0e0badb8",
+      "bytes": 27930,
+      "width": 128,
+      "height": 128,
+      "sourcePngSha256": "5c4aabffa85148c3c4c2920801eda000356bb678bf99778feefdf81c5d11ebde"
+    }
+  ]
+}

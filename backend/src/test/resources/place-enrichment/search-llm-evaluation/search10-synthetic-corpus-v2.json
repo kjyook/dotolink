@@ -1,0 +1,17 @@
+{
+  "version": "search10-synthetic-corpus.v2",
+  "cases": [
+    {"caseId": "address-absent", "purpose": "A matching base store and target branch remain eligible without an address."},
+    {"caseId": "address-different", "purpose": "A different source address is not a target or selection gate."},
+    {"caseId": "target-branchless", "purpose": "When the target omits a branch, same-base sources from multiple branches are candidates with provenance retained."},
+    {"caseId": "source-branchless", "purpose": "When the target has a branch, an unmarked source is conditional reference-only and cannot seed target facts or coverage."},
+    {"caseId": "other-branch", "purpose": "An explicitly different branch may be selected only as reference and cannot seed target facts or coverage."},
+    {"caseId": "wrong-store-and-list", "purpose": "Explicitly unrelated stores and multi-store list pages remain excluded."},
+    {"caseId": "one-or-two-enough", "purpose": "Select3 is a cap, not a padding target; complete field signals may stop at one or two."},
+    {"caseId": "detail-without-keywords", "purpose": "A matching individual store page is Extract-eligible without field words in the Search summary."},
+    {"caseId": "search-safe-stop-review", "purpose": "Bounded Pilot review can inspect Search10 selection reasons without provider calls."},
+    {"caseId": "source-mismatch-fallback", "purpose": "Mismatched Extract content is excluded while validated Search evidence remains available."},
+    {"caseId": "bounded-retry", "purpose": "A retry-eligible Basic failure permits at most one deadline-bounded Advanced attempt."},
+    {"caseId": "single-candidate-judge", "purpose": "The offline single candidate judge remains separate from live Flash evaluation."}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "base": {
+    "sha256": "56f1a1845ddaba8a891b4af6fcc1c0724391bd8283dd3fd54f50e3b2df128ebf",
+    "size": [
+      20000,
+      11111
+    ],
+    "mercatorBounds": [
+      14140892.651571382,
+      4514287.132509875,
+      14144722.042054672,
+      4516414.571667256
+    ],
+    "sourceDetail": "Canvas dimensions preserve the 200m source. Resampling regional originals does not create new detail."
+  },
+  "focus": {
+    "sha256": "540b292a998998d38618cbd5dff1be2d786b552de260a04b205ee9eb7aee53bb",
+    "size": [
+      1254,
+      1254
+    ],
+    "mercatorBounds": [
+      14141957.64387262,
+      4515467.05505239,
+      14142209.896373121,
+      4515719.307552891
+    ]
+  }
+}

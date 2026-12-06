@@ -1,0 +1,543 @@
+{
+  "schemaVersion": "pinpop-saved-place-card-detail.v2",
+  "card": {
+    "id": "10000000-0000-4000-8000-000000000149",
+    "relationship": "OWNED",
+    "storageState": "ACTIVE",
+    "savedAt": "2024-05-13T03:04:05.123456Z",
+    "lastSavedAt": "2026-01-03T03:04:05.123456Z",
+    "updatedAt": "2026-01-04T03:04:05.123456Z",
+    "revision": 2
+  },
+  "presentation": {
+    "displayTitle": "XYZ 팝업스토어",
+    "shortDescription": null,
+    "sourcePlatform": "INSTAGRAM",
+    "categoryLabel": "카페",
+    "region": {
+      "status": "AVAILABLE",
+      "code": "SEOUL",
+      "label": "서울",
+      "reason": null
+    },
+    "thumbnail": {
+      "kind": "SOURCE_PREVIEW",
+      "url": "https://scontent.cdninstagram.com/preview.jpg",
+      "clickUrl": "https://www.instagram.com/p/source-one/"
+    }
+  },
+  "representativeSource": {
+    "id": "20000000-0000-4000-8000-000000000149",
+    "platform": "INSTAGRAM",
+    "resolvedContentType": "POST",
+    "openUrl": "https://www.instagram.com/p/source-one/",
+    "preview": {
+      "url": "https://scontent.cdninstagram.com/preview.jpg",
+      "observedAt": "2026-01-02T02:04:05.123456Z",
+      "retentionClass": "PRIVATE_CARD_EXTERNAL_URL_REFERENCE_V1"
+    },
+    "linkedAt": "2026-01-02T03:04:05.123456Z",
+    "isRepresentative": true
+  },
+  "sources": {
+    "items": [
+      {
+        "id": "20000000-0000-4000-8000-000000000149",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source-one/",
+        "preview": {
+          "url": "https://scontent.cdninstagram.com/preview.jpg",
+          "observedAt": "2026-01-02T02:04:05.123456Z",
+          "retentionClass": "PRIVATE_CARD_EXTERNAL_URL_REFERENCE_V1"
+        },
+        "linkedAt": "2026-01-02T03:04:05.123456Z",
+        "isRepresentative": true
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000001",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00001/",
+        "preview": null,
+        "linkedAt": "2025-12-19T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000002",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00002/",
+        "preview": null,
+        "linkedAt": "2025-12-18T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000003",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00003/",
+        "preview": null,
+        "linkedAt": "2025-12-17T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000004",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00004/",
+        "preview": null,
+        "linkedAt": "2025-12-16T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000005",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00005/",
+        "preview": null,
+        "linkedAt": "2025-12-15T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000006",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00006/",
+        "preview": null,
+        "linkedAt": "2025-12-14T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000007",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00007/",
+        "preview": null,
+        "linkedAt": "2025-12-13T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000008",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00008/",
+        "preview": null,
+        "linkedAt": "2025-12-12T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000009",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00009/",
+        "preview": null,
+        "linkedAt": "2025-12-11T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000010",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00010/",
+        "preview": null,
+        "linkedAt": "2025-12-10T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000011",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00011/",
+        "preview": null,
+        "linkedAt": "2025-12-09T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000012",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00012/",
+        "preview": null,
+        "linkedAt": "2025-12-08T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000013",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00013/",
+        "preview": null,
+        "linkedAt": "2025-12-07T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000014",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00014/",
+        "preview": null,
+        "linkedAt": "2025-12-06T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000015",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00015/",
+        "preview": null,
+        "linkedAt": "2025-12-05T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000016",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00016/",
+        "preview": null,
+        "linkedAt": "2025-12-04T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000017",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00017/",
+        "preview": null,
+        "linkedAt": "2025-12-03T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000018",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00018/",
+        "preview": null,
+        "linkedAt": "2025-12-02T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000019",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00019/",
+        "preview": null,
+        "linkedAt": "2025-12-01T03:04:05.123456Z",
+        "isRepresentative": false
+      }
+    ],
+    "truncated": false
+  },
+  "place": {
+    "provider": "KAKAO",
+    "name": "XYZ 팝업스토어",
+    "category": {
+      "name": "음식점 > 카페",
+      "groupCode": "CE7",
+      "groupName": "카페"
+    },
+    "phone": "02-123-4567",
+    "address": {
+      "lot": "",
+      "road": "서울 성동구 연무장길 20"
+    },
+    "location": {
+      "longitude": "126.900000000000000",
+      "latitude": "37.500000000000000"
+    },
+    "externalUrl": "https://place.map.kakao.com/123",
+    "provenance": {
+      "observedAt": "2026-01-01T03:04:05.123456Z",
+      "snapshotRevision": 1,
+      "freshness": {
+        "status": "NOT_AVAILABLE",
+        "reason": "NOT_STORED"
+      }
+    }
+  },
+  "contentAvailability": {
+    "originalDescription": "NOT_RETAINED",
+    "caption": "NOT_RETAINED",
+    "businessHours": "NOT_RETAINED",
+    "priceRange": "NOT_COLLECTED",
+    "eventDeadline": "NOT_COLLECTED"
+  },
+  "facts": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "summary": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "capabilities": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "sourceContexts": [
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "sourceContextId": "pc-1",
+      "status": "AVAILABLE",
+      "summary": "이번 주 성수에 뜬 XYZ 팝업! 신상 라인 최초 공개에 포토존도 너무 예뻐요. 한정 굿즈는 조기 품절이라니 서두르세요.",
+      "keywords": ["한정 굿즈", "포토존"],
+      "mentionedItems": [
+        {
+          "type": "MENU_ITEM",
+          "text": "mentioned-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1"
+        },
+        {
+          "type": "PRODUCT",
+          "text": "mentioned-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2"
+        },
+        {
+          "type": "SERVICE",
+          "text": "mentioned-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3"
+        },
+        {
+          "type": "AMENITY",
+          "text": "mentioned-4-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4"
+        },
+        {
+          "type": "OTHER",
+          "text": "mentioned-5-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5"
+        },
+        {
+          "type": "MENU_ITEM",
+          "text": "mentioned-6-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6"
+        },
+        {
+          "type": "PRODUCT",
+          "text": "mentioned-7-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7"
+        },
+        {
+          "type": "SERVICE",
+          "text": "mentioned-8-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8"
+        }
+      ],
+      "businessHours": [
+        {
+          "text": "영업 1\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-1",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 2\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-2",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 3\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-3",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 4\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-4",
+          "provenance": "CAPTION_MENTION"
+        }
+      ]
+    }
+  ],
+  "sharedPlaceClaims": [
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-1-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-1"
+    },
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "USE_CASE",
+      "text": "claim-1-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-2"
+    },
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "AMENITY",
+      "text": "claim-1-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-3"
+    }
+  ],
+  "placeEnrichment": {
+    "status": "READY",
+    "researchedAt": "2026-09-01T00:00:00Z",
+    "facts": [
+      {
+        "id": "40000000-0000-4000-8000-000000000001",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "한정 굿즈",
+          "predicate": "SELLS"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000001"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000101",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "시그니처 라떼"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000102",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "바닐라 크림 콜드브루"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      }
+    ],
+    "citations": [
+      {
+        "id": "50000000-0000-4000-8000-000000000001",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-max-url",
+        "sourceTitle": "evidence-title-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-max-title",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000025",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-25",
+        "sourceTitle": "Evidence 25",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000026",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-26",
+        "sourceTitle": "Evidence 26",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000032",
+        "sourceKind": "KAKAO_MAP_PLACE_PAGE",
+        "retrievalMethod": "TAVILY_EXTRACT",
+        "sourceUrl": "https://place.map.kakao.com/123",
+        "sourceTitle": null,
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      }
+    ],
+    "summaryItems": [
+      {
+        "topic": "SIGNATURE",
+        "text": "한정 굿즈를 판매해요.",
+        "factIds": ["40000000-0000-4000-8000-000000000001"],
+        "citationIds": ["50000000-0000-4000-8000-000000000001"]
+      },
+      {
+        "topic": "MENU",
+        "text": "시그니처 라떼가 대표 메뉴예요.",
+        "factIds": ["40000000-0000-4000-8000-000000000101"],
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "topic": "MENU",
+        "text": "바닐라 크림 콜드브루도 있어요.",
+        "factIds": ["40000000-0000-4000-8000-000000000102"],
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      }
+    ],
+    "keywords": ["신상 라인", "포토존", "한정 굿즈", "조기 품절"],
+    "businessHours": {
+      "status": "AVAILABLE",
+      "value": {
+        "timeZone": "Asia/Seoul",
+        "days": [
+          {
+            "day": "MON",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "11:00",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "TUE",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "11:00",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "WED",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "11:00",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "THU",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "11:00",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "FRI",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "11:00",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "SAT",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "10:30",
+                "end": "20:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "SUN",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          }
+        ],
+        "exceptions": [
+          {
+            "kind": "CHUSEOK",
+            "label": "추석",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          }
+        ]
+      },
+      "provenance": "KAKAO_MAP_PLACE_PAGE",
+      "observedAt": "2026-09-01T00:00:00Z",
+      "citationIds": ["50000000-0000-4000-8000-000000000032"]
+    }
+  }
+}

@@ -1,0 +1,1654 @@
+{
+  "schemaVersion": "pinpop-saved-place-card-detail.v2",
+  "card": {
+    "id": "20000000-0000-4000-8000-000000000149",
+    "relationship": "OWNED",
+    "storageState": "ACTIVE",
+    "savedAt": "2026-01-02T03:04:05.123456Z",
+    "lastSavedAt": "2026-01-03T03:04:05.123456Z",
+    "updatedAt": "2026-01-04T03:04:05.123456Z",
+    "revision": 2
+  },
+  "presentation": {
+    "displayTitle": "XYZ 메뉴 테스트",
+    "shortDescription": null,
+    "sourcePlatform": "INSTAGRAM",
+    "categoryLabel": "카페",
+    "region": {
+      "status": "AVAILABLE",
+      "code": "SEOUL",
+      "label": "서울",
+      "reason": null
+    },
+    "thumbnail": {
+      "kind": "SOURCE_PREVIEW",
+      "url": "https://scontent.cdninstagram.com/preview.jpg",
+      "clickUrl": "https://www.instagram.com/p/source-one/"
+    }
+  },
+  "representativeSource": {
+    "id": "20000000-0000-4000-8000-000000000149",
+    "platform": "INSTAGRAM",
+    "resolvedContentType": "POST",
+    "openUrl": "https://www.instagram.com/p/source-one/",
+    "preview": {
+      "url": "https://scontent.cdninstagram.com/preview.jpg",
+      "observedAt": "2026-01-02T02:04:05.123456Z",
+      "retentionClass": "PRIVATE_CARD_EXTERNAL_URL_REFERENCE_V1"
+    },
+    "linkedAt": "2026-01-02T03:04:05.123456Z",
+    "isRepresentative": true
+  },
+  "sources": {
+    "items": [
+      {
+        "id": "20000000-0000-4000-8000-000000000149",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source-one/",
+        "preview": {
+          "url": "https://scontent.cdninstagram.com/preview.jpg",
+          "observedAt": "2026-01-02T02:04:05.123456Z",
+          "retentionClass": "PRIVATE_CARD_EXTERNAL_URL_REFERENCE_V1"
+        },
+        "linkedAt": "2026-01-02T03:04:05.123456Z",
+        "isRepresentative": true
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000001",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00001/",
+        "preview": null,
+        "linkedAt": "2025-12-19T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000002",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00002/",
+        "preview": null,
+        "linkedAt": "2025-12-18T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000003",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00003/",
+        "preview": null,
+        "linkedAt": "2025-12-17T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000004",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00004/",
+        "preview": null,
+        "linkedAt": "2025-12-16T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000005",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00005/",
+        "preview": null,
+        "linkedAt": "2025-12-15T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000006",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00006/",
+        "preview": null,
+        "linkedAt": "2025-12-14T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000007",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00007/",
+        "preview": null,
+        "linkedAt": "2025-12-13T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000008",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00008/",
+        "preview": null,
+        "linkedAt": "2025-12-12T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000009",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00009/",
+        "preview": null,
+        "linkedAt": "2025-12-11T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000010",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00010/",
+        "preview": null,
+        "linkedAt": "2025-12-10T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000011",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00011/",
+        "preview": null,
+        "linkedAt": "2025-12-09T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000012",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00012/",
+        "preview": null,
+        "linkedAt": "2025-12-08T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000013",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00013/",
+        "preview": null,
+        "linkedAt": "2025-12-07T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000014",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00014/",
+        "preview": null,
+        "linkedAt": "2025-12-06T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000015",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00015/",
+        "preview": null,
+        "linkedAt": "2025-12-05T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000016",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00016/",
+        "preview": null,
+        "linkedAt": "2025-12-04T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000017",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00017/",
+        "preview": null,
+        "linkedAt": "2025-12-03T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000018",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00018/",
+        "preview": null,
+        "linkedAt": "2025-12-02T03:04:05.123456Z",
+        "isRepresentative": false
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000019",
+        "platform": "INSTAGRAM",
+        "resolvedContentType": "POST",
+        "openUrl": "https://www.instagram.com/p/source00019/",
+        "preview": null,
+        "linkedAt": "2025-12-01T03:04:05.123456Z",
+        "isRepresentative": false
+      }
+    ],
+    "truncated": false
+  },
+  "place": {
+    "provider": "KAKAO",
+    "name": "XYZ 메뉴 테스트",
+    "category": {
+      "name": "음식점 > 카페",
+      "groupCode": "CE7",
+      "groupName": "카페"
+    },
+    "phone": "02-123-4567",
+    "address": {
+      "lot": "",
+      "road": "서울 성동구 연무장길 20"
+    },
+    "location": {
+      "longitude": "126.900000000000000",
+      "latitude": "37.500000000000000"
+    },
+    "externalUrl": "https://place.map.kakao.com/123",
+    "provenance": {
+      "observedAt": "2026-01-01T03:04:05.123456Z",
+      "snapshotRevision": 1,
+      "freshness": {
+        "status": "NOT_AVAILABLE",
+        "reason": "NOT_STORED"
+      }
+    }
+  },
+  "contentAvailability": {
+    "originalDescription": "NOT_RETAINED",
+    "caption": "NOT_RETAINED",
+    "businessHours": "NOT_RETAINED",
+    "priceRange": "NOT_COLLECTED",
+    "eventDeadline": "NOT_COLLECTED"
+  },
+  "facts": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "summary": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "capabilities": {
+    "status": "NOT_AVAILABLE",
+    "reason": "NOT_STORED"
+  },
+  "sourceContexts": [
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "sourceContextId": "pc-1",
+      "status": "AVAILABLE",
+      "summary": "요약\r\n둘째\n셋째\r넷째\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-summary",
+      "keywords": [
+        "키워드1\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-keyword-1",
+        "키워드2\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-keyword-2",
+        "키워드3\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-keyword-3",
+        "키워드4\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-keyword-4",
+        "키워드5\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-keyword-5"
+      ],
+      "mentionedItems": [
+        {
+          "type": "MENU_ITEM",
+          "text": "mentioned-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1"
+        },
+        {
+          "type": "PRODUCT",
+          "text": "mentioned-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2"
+        },
+        {
+          "type": "SERVICE",
+          "text": "mentioned-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3"
+        },
+        {
+          "type": "AMENITY",
+          "text": "mentioned-4-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4"
+        },
+        {
+          "type": "OTHER",
+          "text": "mentioned-5-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5"
+        },
+        {
+          "type": "MENU_ITEM",
+          "text": "mentioned-6-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6"
+        },
+        {
+          "type": "PRODUCT",
+          "text": "mentioned-7-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7"
+        },
+        {
+          "type": "SERVICE",
+          "text": "mentioned-8-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8"
+        }
+      ],
+      "businessHours": [
+        {
+          "text": "영업 1\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-1",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 2\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-2",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 3\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-3",
+          "provenance": "CAPTION_MENTION"
+        },
+        {
+          "text": "영업 4\r\n\t  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-caption-4",
+          "provenance": "CAPTION_MENTION"
+        }
+      ]
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000001",
+      "sourceContextId": "pc-2",
+      "status": "AVAILABLE",
+      "summary": "source context 01",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000002",
+      "sourceContextId": "pc-3",
+      "status": "AVAILABLE",
+      "summary": "source context 02",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000003",
+      "sourceContextId": "pc-4",
+      "status": "AVAILABLE",
+      "summary": "source context 03",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000004",
+      "sourceContextId": "pc-5",
+      "status": "AVAILABLE",
+      "summary": "source context 04",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000005",
+      "sourceContextId": "pc-6",
+      "status": "AVAILABLE",
+      "summary": "source context 05",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000006",
+      "sourceContextId": "pc-7",
+      "status": "AVAILABLE",
+      "summary": "source context 06",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000007",
+      "sourceContextId": "pc-8",
+      "status": "AVAILABLE",
+      "summary": "source context 07",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000008",
+      "sourceContextId": "pc-9",
+      "status": "AVAILABLE",
+      "summary": "source context 08",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000009",
+      "sourceContextId": "pc-10",
+      "status": "AVAILABLE",
+      "summary": "source context 09",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000010",
+      "sourceContextId": "pc-1",
+      "status": "AVAILABLE",
+      "summary": "source context 10",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000011",
+      "sourceContextId": "pc-2",
+      "status": "AVAILABLE",
+      "summary": "source context 11",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000012",
+      "sourceContextId": "pc-3",
+      "status": "AVAILABLE",
+      "summary": "source context 12",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000013",
+      "sourceContextId": "pc-4",
+      "status": "AVAILABLE",
+      "summary": "source context 13",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000014",
+      "sourceContextId": "pc-5",
+      "status": "AVAILABLE",
+      "summary": "source context 14",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000015",
+      "sourceContextId": "pc-6",
+      "status": "AVAILABLE",
+      "summary": "source context 15",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000016",
+      "sourceContextId": "pc-7",
+      "status": "AVAILABLE",
+      "summary": "source context 16",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000017",
+      "sourceContextId": "pc-8",
+      "status": "AVAILABLE",
+      "summary": "source context 17",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000018",
+      "sourceContextId": "pc-9",
+      "status": "AVAILABLE",
+      "summary": "source context 18",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000019",
+      "sourceContextId": "pc-10",
+      "status": "AVAILABLE",
+      "summary": "source context 19",
+      "keywords": [],
+      "mentionedItems": [],
+      "businessHours": []
+    }
+  ],
+  "sharedPlaceClaims": [
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-1-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-1"
+    },
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "USE_CASE",
+      "text": "claim-1-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-2"
+    },
+    {
+      "sourceId": "20000000-0000-4000-8000-000000000149",
+      "attributeType": "AMENITY",
+      "text": "claim-1-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000001",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-2-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000001",
+      "attributeType": "USE_CASE",
+      "text": "claim-2-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000001",
+      "attributeType": "AMENITY",
+      "text": "claim-2-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000002",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-3-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000002",
+      "attributeType": "USE_CASE",
+      "text": "claim-3-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000002",
+      "attributeType": "AMENITY",
+      "text": "claim-3-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000003",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-4-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000003",
+      "attributeType": "USE_CASE",
+      "text": "claim-4-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000003",
+      "attributeType": "AMENITY",
+      "text": "claim-4-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000004",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-5-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000004",
+      "attributeType": "USE_CASE",
+      "text": "claim-5-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000004",
+      "attributeType": "AMENITY",
+      "text": "claim-5-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000005",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-6-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000005",
+      "attributeType": "USE_CASE",
+      "text": "claim-6-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000005",
+      "attributeType": "AMENITY",
+      "text": "claim-6-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000006",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-7-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000006",
+      "attributeType": "USE_CASE",
+      "text": "claim-7-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000006",
+      "attributeType": "AMENITY",
+      "text": "claim-7-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000007",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-8-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000007",
+      "attributeType": "USE_CASE",
+      "text": "claim-8-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000007",
+      "attributeType": "AMENITY",
+      "text": "claim-8-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000008",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-9-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-9-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000008",
+      "attributeType": "USE_CASE",
+      "text": "claim-9-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-9-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000008",
+      "attributeType": "AMENITY",
+      "text": "claim-9-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-9-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000009",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-10-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-10-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000009",
+      "attributeType": "USE_CASE",
+      "text": "claim-10-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-10-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000009",
+      "attributeType": "AMENITY",
+      "text": "claim-10-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-10-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000010",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-11-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-11-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000010",
+      "attributeType": "USE_CASE",
+      "text": "claim-11-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-11-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000010",
+      "attributeType": "AMENITY",
+      "text": "claim-11-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-11-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000011",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-12-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-12-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000011",
+      "attributeType": "USE_CASE",
+      "text": "claim-12-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-12-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000011",
+      "attributeType": "AMENITY",
+      "text": "claim-12-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-12-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000012",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-13-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-13-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000012",
+      "attributeType": "USE_CASE",
+      "text": "claim-13-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-13-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000012",
+      "attributeType": "AMENITY",
+      "text": "claim-13-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-13-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000013",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-14-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-14-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000013",
+      "attributeType": "USE_CASE",
+      "text": "claim-14-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-14-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000013",
+      "attributeType": "AMENITY",
+      "text": "claim-14-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-14-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000014",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-15-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-15-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000014",
+      "attributeType": "USE_CASE",
+      "text": "claim-15-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-15-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000014",
+      "attributeType": "AMENITY",
+      "text": "claim-15-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-15-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000015",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-16-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-16-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000015",
+      "attributeType": "USE_CASE",
+      "text": "claim-16-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-16-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000015",
+      "attributeType": "AMENITY",
+      "text": "claim-16-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-16-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000016",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-17-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-17-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000016",
+      "attributeType": "USE_CASE",
+      "text": "claim-17-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-17-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000016",
+      "attributeType": "AMENITY",
+      "text": "claim-17-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-17-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000017",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-18-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-18-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000017",
+      "attributeType": "USE_CASE",
+      "text": "claim-18-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-18-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000017",
+      "attributeType": "AMENITY",
+      "text": "claim-18-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-18-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000018",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-19-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-19-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000018",
+      "attributeType": "USE_CASE",
+      "text": "claim-19-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-19-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000018",
+      "attributeType": "AMENITY",
+      "text": "claim-19-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-19-3"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000019",
+      "attributeType": "ATMOSPHERE",
+      "text": "claim-20-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-20-1"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000019",
+      "attributeType": "USE_CASE",
+      "text": "claim-20-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-20-2"
+    },
+    {
+      "sourceId": "30000000-0000-4000-8000-000000000019",
+      "attributeType": "AMENITY",
+      "text": "claim-20-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-20-3"
+    }
+  ],
+  "placeEnrichment": {
+    "status": "READY",
+    "researchedAt": "2026-09-01T00:00:00Z",
+    "facts": [
+      {
+        "id": "40000000-0000-4000-8000-000000000001",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-1-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1",
+          "predicate": "SELLS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000001",
+          "50000000-0000-4000-8000-000000000002",
+          "50000000-0000-4000-8000-000000000003"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000002",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-2-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2",
+          "predicate": "OFFERS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000004",
+          "50000000-0000-4000-8000-000000000005",
+          "50000000-0000-4000-8000-000000000006"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000003",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-3-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3",
+          "predicate": "HAS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000007",
+          "50000000-0000-4000-8000-000000000008",
+          "50000000-0000-4000-8000-000000000009"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000004",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-4-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4",
+          "predicate": "SELLS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000010",
+          "50000000-0000-4000-8000-000000000011",
+          "50000000-0000-4000-8000-000000000012"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000005",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-5-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5",
+          "predicate": "OFFERS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000013",
+          "50000000-0000-4000-8000-000000000014",
+          "50000000-0000-4000-8000-000000000015"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000006",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-6-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6",
+          "predicate": "HAS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000016",
+          "50000000-0000-4000-8000-000000000017",
+          "50000000-0000-4000-8000-000000000018"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000007",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-7-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7",
+          "predicate": "SELLS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000019",
+          "50000000-0000-4000-8000-000000000020",
+          "50000000-0000-4000-8000-000000000021"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000008",
+        "type": "SIGNATURE_FEATURE",
+        "value": {
+          "label": "signature-8-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8",
+          "predicate": "OFFERS"
+        },
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000022",
+          "50000000-0000-4000-8000-000000000023",
+          "50000000-0000-4000-8000-000000000024"
+        ]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000101",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "시그니처 라떼"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000102",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "바닐라 크림 콜드브루"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000103",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "말차 휘낭시에"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000027"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000104",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "버터 스콘"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000028"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000105",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "딸기 타르트"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000029"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000106",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "초코 쿠키"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000030"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000107",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "레몬 에이드"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000031"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000108",
+        "type": "REPRESENTATIVE_MENU",
+        "value": {
+          "name": "아메리카노"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000201",
+        "type": "PARKING",
+        "value": {
+          "availability": "AVAILABLE"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000301",
+        "type": "PRICE_RANGE",
+        "value": {
+          "currency": "KRW",
+          "minimumKrw": 1000,
+          "maximumKrw": 2000,
+          "basis": "ITEM",
+          "subject": "price-1-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000027"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000302",
+        "type": "PRICE_RANGE",
+        "value": {
+          "currency": "KRW",
+          "minimumKrw": 2000,
+          "maximumKrw": 4000,
+          "basis": "PERSON",
+          "subject": "price-2-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000028"]
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000303",
+        "type": "PRICE_RANGE",
+        "value": {
+          "currency": "KRW",
+          "minimumKrw": 3000,
+          "maximumKrw": 6000,
+          "basis": "UNKNOWN",
+          "subject": "price-3-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3"
+        },
+        "citationIds": ["50000000-0000-4000-8000-000000000029"]
+      }
+    ],
+    "citations": [
+      {
+        "id": "50000000-0000-4000-8000-000000000001",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-max-url",
+        "sourceTitle": "evidence-title-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-max-title",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000002",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-02",
+        "sourceTitle": "Evidence 02",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000003",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-03",
+        "sourceTitle": "Evidence 03",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000004",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-04",
+        "sourceTitle": "Evidence 04",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000005",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-05",
+        "sourceTitle": "Evidence 05",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000006",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-06",
+        "sourceTitle": "Evidence 06",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000007",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-07",
+        "sourceTitle": "Evidence 07",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000008",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-08",
+        "sourceTitle": "Evidence 08",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000009",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-09",
+        "sourceTitle": "Evidence 09",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000010",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-10",
+        "sourceTitle": "Evidence 10",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000011",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-11",
+        "sourceTitle": "Evidence 11",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000012",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-12",
+        "sourceTitle": "Evidence 12",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000013",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-13",
+        "sourceTitle": "Evidence 13",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000014",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-14",
+        "sourceTitle": "Evidence 14",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000015",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-15",
+        "sourceTitle": "Evidence 15",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000016",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-16",
+        "sourceTitle": "Evidence 16",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000017",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-17",
+        "sourceTitle": "Evidence 17",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000018",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-18",
+        "sourceTitle": "Evidence 18",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000019",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-19",
+        "sourceTitle": "Evidence 19",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000020",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-20",
+        "sourceTitle": "Evidence 20",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000021",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-21",
+        "sourceTitle": "Evidence 21",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000022",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-22",
+        "sourceTitle": "Evidence 22",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000023",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-23",
+        "sourceTitle": "Evidence 23",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000024",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-24",
+        "sourceTitle": "Evidence 24",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000025",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-25",
+        "sourceTitle": "Evidence 25",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000026",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-26",
+        "sourceTitle": "Evidence 26",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000027",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-27",
+        "sourceTitle": "Evidence 27",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000028",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-28",
+        "sourceTitle": "Evidence 28",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000029",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-29",
+        "sourceTitle": "Evidence 29",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000030",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-30",
+        "sourceTitle": "Evidence 30",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000031",
+        "sourceKind": "GENERAL_WEB_PAGE",
+        "retrievalMethod": "TAVILY_SEARCH",
+        "sourceUrl": "https://example.com/evidence-31",
+        "sourceTitle": "Evidence 31",
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      },
+      {
+        "id": "50000000-0000-4000-8000-000000000032",
+        "sourceKind": "KAKAO_MAP_PLACE_PAGE",
+        "retrievalMethod": "TAVILY_EXTRACT",
+        "sourceUrl": "https://place.map.kakao.com/123",
+        "sourceTitle": null,
+        "publishedAt": null,
+        "observedAt": "2026-09-01T00:00:00Z"
+      }
+    ],
+    "summaryItems": [
+      {
+        "topic": "SIGNATURE",
+        "text": "summary-1-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1",
+        "factIds": [
+          "40000000-0000-4000-8000-000000000001",
+          "40000000-0000-4000-8000-000000000002",
+          "40000000-0000-4000-8000-000000000003"
+        ],
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000001",
+          "50000000-0000-4000-8000-000000000002",
+          "50000000-0000-4000-8000-000000000003",
+          "50000000-0000-4000-8000-000000000004",
+          "50000000-0000-4000-8000-000000000005",
+          "50000000-0000-4000-8000-000000000006",
+          "50000000-0000-4000-8000-000000000007",
+          "50000000-0000-4000-8000-000000000008",
+          "50000000-0000-4000-8000-000000000009"
+        ]
+      },
+      {
+        "topic": "SIGNATURE",
+        "text": "summary-2-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2",
+        "factIds": [
+          "40000000-0000-4000-8000-000000000004",
+          "40000000-0000-4000-8000-000000000005",
+          "40000000-0000-4000-8000-000000000006"
+        ],
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000010",
+          "50000000-0000-4000-8000-000000000011",
+          "50000000-0000-4000-8000-000000000012",
+          "50000000-0000-4000-8000-000000000013",
+          "50000000-0000-4000-8000-000000000014",
+          "50000000-0000-4000-8000-000000000015",
+          "50000000-0000-4000-8000-000000000016",
+          "50000000-0000-4000-8000-000000000017",
+          "50000000-0000-4000-8000-000000000018"
+        ]
+      },
+      {
+        "topic": "SIGNATURE",
+        "text": "summary-3-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3",
+        "factIds": ["40000000-0000-4000-8000-000000000007", "40000000-0000-4000-8000-000000000008"],
+        "citationIds": [
+          "50000000-0000-4000-8000-000000000019",
+          "50000000-0000-4000-8000-000000000020",
+          "50000000-0000-4000-8000-000000000021",
+          "50000000-0000-4000-8000-000000000022",
+          "50000000-0000-4000-8000-000000000023",
+          "50000000-0000-4000-8000-000000000024"
+        ]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-4-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4",
+        "factIds": ["40000000-0000-4000-8000-000000000101"],
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-5-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5",
+        "factIds": ["40000000-0000-4000-8000-000000000102"],
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-6-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6",
+        "factIds": ["40000000-0000-4000-8000-000000000103"],
+        "citationIds": ["50000000-0000-4000-8000-000000000027"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-7-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7",
+        "factIds": ["40000000-0000-4000-8000-000000000104"],
+        "citationIds": ["50000000-0000-4000-8000-000000000028"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-8-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8",
+        "factIds": ["40000000-0000-4000-8000-000000000105"],
+        "citationIds": ["50000000-0000-4000-8000-000000000029"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-9-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-9",
+        "factIds": ["40000000-0000-4000-8000-000000000106"],
+        "citationIds": ["50000000-0000-4000-8000-000000000030"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-10-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-10",
+        "factIds": ["40000000-0000-4000-8000-000000000107"],
+        "citationIds": ["50000000-0000-4000-8000-000000000031"]
+      },
+      {
+        "topic": "MENU",
+        "text": "summary-11-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-11",
+        "factIds": ["40000000-0000-4000-8000-000000000108"],
+        "citationIds": ["50000000-0000-4000-8000-000000000025"]
+      },
+      {
+        "topic": "PARKING",
+        "text": "summary-12-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-12",
+        "factIds": ["40000000-0000-4000-8000-000000000201"],
+        "citationIds": ["50000000-0000-4000-8000-000000000026"]
+      },
+      {
+        "topic": "PRICE",
+        "text": "summary-13-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-13",
+        "factIds": ["40000000-0000-4000-8000-000000000301"],
+        "citationIds": ["50000000-0000-4000-8000-000000000027"]
+      },
+      {
+        "topic": "PRICE",
+        "text": "summary-14-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-14",
+        "factIds": ["40000000-0000-4000-8000-000000000302"],
+        "citationIds": ["50000000-0000-4000-8000-000000000028"]
+      },
+      {
+        "topic": "PRICE",
+        "text": "summary-15-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-15",
+        "factIds": ["40000000-0000-4000-8000-000000000303"],
+        "citationIds": ["50000000-0000-4000-8000-000000000029"]
+      }
+    ],
+    "keywords": [
+      "enrichment-1-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-1",
+      "enrichment-2-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-2",
+      "enrichment-3-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-3",
+      "enrichment-4-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-4",
+      "enrichment-5-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-5",
+      "enrichment-6-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-6",
+      "enrichment-7-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-7",
+      "enrichment-8-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-8",
+      "enrichment-9-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-9",
+      "enrichment-10-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-10",
+      "enrichment-11-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-11",
+      "enrichment-12-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-12",
+      "enrichment-13-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-13",
+      "enrichment-14-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-14",
+      "enrichment-15-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-15",
+      "enrichment-16-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-16",
+      "enrichment-17-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-17",
+      "enrichment-18-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-18",
+      "enrichment-19-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-19",
+      "enrichment-20-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-20",
+      "enrichment-21-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-21",
+      "enrichment-22-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-22",
+      "enrichment-23-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-23",
+      "enrichment-24-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-24",
+      "enrichment-25-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-25",
+      "enrichment-26-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-26",
+      "enrichment-27-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-27",
+      "enrichment-28-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-28",
+      "enrichment-29-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-29",
+      "enrichment-30-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-30",
+      "enrichment-31-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-31",
+      "enrichment-32-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-32",
+      "enrichment-33-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-33",
+      "enrichment-34-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-34",
+      "enrichment-35-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-35",
+      "enrichment-36-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-36",
+      "enrichment-37-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-37",
+      "enrichment-38-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-38",
+      "enrichment-39-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-39",
+      "enrichment-40-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-40",
+      "enrichment-41-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-41",
+      "enrichment-42-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-42",
+      "enrichment-43-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-43",
+      "enrichment-44-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-44",
+      "enrichment-45-  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-45"
+    ],
+    "businessHours": {
+      "status": "AVAILABLE",
+      "value": {
+        "timeZone": "Asia/Seoul",
+        "days": [
+          {
+            "day": "MON",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "00:00",
+                "end": "04:00",
+                "endsNextDay": false
+              },
+              {
+                "start": "08:00",
+                "end": "12:00",
+                "endsNextDay": false
+              },
+              {
+                "start": "20:00",
+                "end": "02:00",
+                "endsNextDay": true
+              }
+            ],
+            "breakIntervals": [
+              {
+                "start": "01:00",
+                "end": "02:00",
+                "endsNextDay": false
+              },
+              {
+                "start": "09:00",
+                "end": "10:00",
+                "endsNextDay": false
+              },
+              {
+                "start": "23:00",
+                "end": "01:00",
+                "endsNextDay": true
+              }
+            ]
+          },
+          {
+            "day": "TUE",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "day": "WED",
+            "status": "OPEN_24_HOURS",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "day": "THU",
+            "status": "NOT_STATED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "day": "FRI",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "23:00",
+                "end": "24:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "day": "SAT",
+            "status": "OPEN_24_HOURS",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "day": "SUN",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          }
+        ],
+        "exceptions": [
+          {
+            "kind": "PUBLIC_HOLIDAY",
+            "label": "공휴일",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "PUBLIC_HOLIDAY",
+            "label": "공휴일 2026-01-01",
+            "status": "OPEN_24_HOURS",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "LUNAR_NEW_YEAR",
+            "label": "설날",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "LUNAR_NEW_YEAR",
+            "label": "설날 2026-02-16~2026-02-18",
+            "status": "OPEN",
+            "openIntervals": [
+              {
+                "start": "10:00",
+                "end": "18:00",
+                "endsNextDay": false
+              }
+            ],
+            "breakIntervals": []
+          },
+          {
+            "kind": "CHUSEOK",
+            "label": "추석",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "CHUSEOK",
+            "label": "추석 9월 1일~9월 3일",
+            "status": "OPEN_24_HOURS",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "NTH_WEEKDAY",
+            "label": "매월 첫째 월요일",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          },
+          {
+            "kind": "NTH_WEEKDAY",
+            "label": "매월 마지막 수요일 9999-12-31~9999-12-31",
+            "status": "CLOSED",
+            "openIntervals": [],
+            "breakIntervals": []
+          }
+        ]
+      },
+      "provenance": "KAKAO_MAP_PLACE_PAGE",
+      "observedAt": "2026-09-01T00:00:00Z",
+      "citationIds": ["50000000-0000-4000-8000-000000000032"]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"type":"https://pinpop.example/problems/auth","title":"Authentication request failed","status":503,"code":"AUTH_INTERNAL_RETRYABLE","retryable":true}

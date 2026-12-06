@@ -1,0 +1,43 @@
+{
+  "name": "pinpop",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.10.0",
+  "engines": {
+    "node": ">=22.13.0 <23",
+    "pnpm": "11.10.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "web:lint": "turbo run lint --filter=@pinpop/web",
+    "web:typecheck": "turbo run typecheck --filter=@pinpop/web",
+    "web:build": "turbo run build --filter=@pinpop/web",
+    "native:typecheck": "turbo run typecheck --filter=@pinpop/native",
+    "map:shared:test": "vitest run --project shared",
+    "map:web:test": "vitest run --project web",
+    "map:native:test": "vitest run --project native",
+    "be:test": "cd backend && ./gradlew test",
+    "be:build": "cd backend && ./gradlew build",
+    "be:check": "cd backend && ./gradlew check",
+    "lint": "pnpm run web:lint",
+    "build": "pnpm run web:build && pnpm run be:build",
+    "verify": "pnpm run web:lint && pnpm run web:typecheck && pnpm run web:build && pnpm run be:check",
+    "frontend:verify": "pnpm --filter @pinpop/design-system run typecheck && pnpm --filter @pinpop/design-system run test && pnpm --filter @pinpop/shared run typecheck && pnpm run map:shared:test && pnpm run web:lint && pnpm run web:typecheck && pnpm run web:build && pnpm run map:web:test && pnpm run native:typecheck && pnpm run map:native:test",
+    "auth:verify": "bash scripts/auth/verify.sh",
+    "harness:quick": "bash scripts/harness/harness-quick.sh",
+    "harness:scoped": "bash scripts/harness/harness-scoped.sh",
+    "harness:full": "bash scripts/harness/harness-full.sh",
+    "harness:check": "bash scripts/harness/pre-pr-check.sh",
+    "harness:validate": "bash scripts/harness/validate-specs.sh && bash scripts/harness/validate-work-items.sh && bash scripts/harness/validate-executions.sh",
+    "harness:agents": "bash scripts/harness/check-agent-parity.sh",
+    "harness:secrets": "bash scripts/harness/check-secrets.sh",
+    "harness:test": "bash scripts/harness/test-policy.sh",
+    "harness:classifier": "bash scripts/harness/tests/run.sh classifier",
+    "test:unlink": "./backend/gradlew -p backend test --tests com.pinpop.auth.application.service.account.AccountSecurityServiceTest --tests com.pinpop.auth.infrastructure.messaging.account.RabbitUnlinkContractTest",
+    "test:share-route": "vitest run --project native frontend/apps/native/src/features/share-intent/share-entry.test.ts frontend/apps/native/src/features/map/saved-place-walking-route-runtime.test.ts"
+  },
+  "devDependencies": {
+    "turbo": "^2.10.3",
+    "vitest": "^4.1.10"
+  }
+}

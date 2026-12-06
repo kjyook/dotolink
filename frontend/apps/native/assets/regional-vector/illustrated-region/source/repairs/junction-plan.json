@@ -1,0 +1,13 @@
+[
+  {
+    "id": "river-crossing",
+    "axis": "horizontal",
+    "crop": [
+      300,
+      2355,
+      2500,
+      3255
+    ],
+    "seam": 450
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "horizontal-1-0",
+    "axis": "horizontal",
+    "crop": [
+      0,
+      535,
+      2400,
+      1335
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-1-1",
+    "axis": "horizontal",
+    "crop": [
+      2166,
+      535,
+      4566,
+      1335
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-1-2",
+    "axis": "horizontal",
+    "crop": [
+      4332,
+      535,
+      6732,
+      1335
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-2-0",
+    "axis": "horizontal",
+    "crop": [
+      0,
+      1470,
+      2400,
+      2270
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-2-1",
+    "axis": "horizontal",
+    "crop": [
+      2166,
+      1470,
+      4566,
+      2270
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-2-2",
+    "axis": "horizontal",
+    "crop": [
+      4332,
+      1470,
+      6732,
+      2270
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-3-0",
+    "axis": "horizontal",
+    "crop": [
+      0,
+      2405,
+      2400,
+      3205
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-3-1",
+    "axis": "horizontal",
+    "crop": [
+      2166,
+      2405,
+      4566,
+      3205
+    ],
+    "seam": 400
+  },
+  {
+    "id": "horizontal-3-2",
+    "axis": "horizontal",
+    "crop": [
+      4332,
+      2405,
+      6732,
+      3205
+    ],
+    "seam": 400
+  }
+]

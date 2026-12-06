@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "id": "TESTONLY001",
+      "status": { "privacyStatus": "public" },
+      "snippet": { "liveBroadcastContent": "none" },
+      "contentDetails": {}
+    }
+  ]
+}

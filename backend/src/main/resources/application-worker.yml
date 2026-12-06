@@ -1,0 +1,59 @@
+server:
+  port: 8081
+
+spring:
+  rabbitmq:
+    host: ${PINPOP_RABBITMQ_HOST:rabbitmq}
+    port: ${PINPOP_RABBITMQ_PORT:5672}
+    virtual-host: ${PINPOP_RABBITMQ_VHOST:/pinpop}
+    username: ${PINPOP_RABBITMQ_USERNAME:pinpop}
+    password: ${PINPOP_RABBITMQ_PASSWORD}
+    connection-timeout: 5s
+
+management:
+  endpoint:
+    health:
+      group:
+        liveness:
+          include: livenessState
+        readiness:
+          include: "*"
+  health:
+    rabbit:
+      enabled: true
+
+pinpop:
+  extraction:
+    direct-acquisition-enabled: ${PINPOP_INSTAGRAM_DIRECT_ACQUISITION_ENABLED:false}
+    tiktok:
+      acquisition-enabled: ${PINPOP_TIKTOK_ACQUISITION_ENABLED:false}
+      collection-authorized: ${PINPOP_TIKTOK_COLLECTION_AUTHORIZED:false}
+      model-input-authorized: ${PINPOP_TIKTOK_MODEL_INPUT_AUTHORIZED:false}
+      private-derived-display-authorized: ${PINPOP_TIKTOK_PRIVATE_DERIVED_DISPLAY_AUTHORIZED:false}
+  placeresolution:
+    source-context-cache:
+      flights-enabled: ${PINPOP_SOURCE_CONTEXT_CACHE_FLIGHTS_ENABLED:false}
+      flight-wait-millis: ${PINPOP_SOURCE_CONTEXT_CACHE_FLIGHT_WAIT_MILLIS:20000}
+  extraction-job:
+    youtube-worker-enabled: ${PINPOP_YOUTUBE_WORKER_ENABLED:false}
+    instagram-share-ocr:
+      enabled: ${PINPOP_INSTAGRAM_SHARE_OCR_ENABLED:false}
+    tiktok-carousel-ocr:
+      enabled: ${PINPOP_TIKTOK_CAROUSEL_OCR_ENABLED:false}
+      download-authorized: ${PINPOP_TIKTOK_CAROUSEL_OCR_DOWNLOAD_AUTHORIZED:false}
+      recognition-authorized: ${PINPOP_TIKTOK_CAROUSEL_OCR_RECOGNITION_AUTHORIZED:false}
+      model-input-authorized: ${PINPOP_TIKTOK_CAROUSEL_OCR_MODEL_INPUT_AUTHORIZED:false}
+      private-derived-save-authorized: ${PINPOP_TIKTOK_CAROUSEL_OCR_PRIVATE_DERIVED_SAVE_AUTHORIZED:false}
+  extraction-jobs:
+    consumers: ${EXTRACTION_JOBS_CONSUMERS:1}
+  apify-capacity:
+    enabled: ${PINPOP_APIFY_CAPACITY_ENABLED:false}
+    account-scope: ${PINPOP_APIFY_CAPACITY_ACCOUNT_SCOPE:}
+    max-runs: ${PINPOP_APIFY_CAPACITY_MAX_RUNS:1}
+    generation: ${PINPOP_APIFY_CAPACITY_GENERATION:1}
+  worker:
+    rabbitmq:
+      probe:
+        host: ${PINPOP_RABBITMQ_HOST:rabbitmq}
+        port: ${PINPOP_RABBITMQ_PORT:5672}
+        virtual-host: ${PINPOP_RABBITMQ_VHOST:/pinpop}

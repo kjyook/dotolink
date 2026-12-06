@@ -1,0 +1,80 @@
+[
+  {
+    "id": "seongsu",
+    "bounds": [
+      127.0298,
+      37.53744728314696,
+      127.0642,
+      37.5526
+    ],
+    "maxzoom": 18,
+    "focusBounds": [
+      127.0393669886,
+      37.5458516793,
+      127.0416330114,
+      37.5476483099
+    ],
+    "available": true
+  },
+  {
+    "id": "busan-seomyeon-jeonpo",
+    "bounds": [
+      129.046,
+      35.146,
+      129.075,
+      35.168
+    ],
+    "maxzoom": 19,
+    "available": false
+  },
+  {
+    "id": "daegu-central",
+    "bounds": [
+      128.585,
+      35.855,
+      128.617,
+      35.879
+    ],
+    "maxzoom": 19,
+    "available": false
+  },
+  {
+    "id": "seoul-city",
+    "bounds": [
+      126.7644328,
+      37.4285424,
+      127.1837702,
+      37.7014794
+    ],
+    "maxzoom": 19,
+    "available": true,
+    "municipal": true,
+    "maskSha256": "e02e73072030ae0d4f82987b5fb5f7dd0a39f32b7f1f0ceed0a174d03f4c7906"
+  },
+  {
+    "id": "daegu-city",
+    "bounds": [
+      128.3511837,
+      35.6067585,
+      128.8994336,
+      36.3271116
+    ],
+    "maxzoom": 19,
+    "available": true,
+    "municipal": true,
+    "maskSha256": "cbb0ba4c211de128d73c631025409cc5cfb5552778655c50af4f8be48095ff99"
+  },
+  {
+    "id": "busan-city",
+    "bounds": [
+      128.7568072,
+      34.7252504,
+      129.4889527,
+      35.3892236
+    ],
+    "maxzoom": 19,
+    "available": true,
+    "municipal": true,
+    "maskSha256": "ef075ebd896c42f71b6e91ef3d8134df1c840b557396b874f742eacab2529854"
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "instagram-place-candidate-resolution.v3",
+  "requestId": "hero-caption-excerpt",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_KAKAO_RESOLUTION_WITH_SOURCE_PRESENTATION_AND_SAVE_PROOF_V2",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/HeroCaption001/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/HeroCaption001/",
+    "shortcode": "HeroCaption001",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": " [#광고] ✨\n가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é가👩‍🔬é!\n성수 테스트 카페\n홍대 테스트 식당",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 999
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-public-derived-cache-v1",
+      "collectedAt": "2026-08-14T00:00:00.000Z"
+    },
+    "previewImageUrl": "https://scontent.cdninstagram.com/v/pinpop/hero.jpg?fixture=1"
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "contextExtraction": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": [],
+    "origin": "GEMINI_CURRENT_REQUEST"
+  },
+  "collectionContext": {
+    "regionText": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    },
+    "declaredPlaceCount": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    },
+    "multiPlaceIntent": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    }
+  },
+  "sourcePresentation": {
+    "status": "AVAILABLE",
+    "title": null,
+    "tags": [
+      {
+        "type": "THEME",
+        "text": "조용한 공간"
+      },
+      {
+        "type": "CATEGORY",
+        "text": "카페"
+      }
+    ]
+  },
+  "places": [
+    {
+      "placeContextId": "pc-1",
+      "placeName": {
+        "value": "성수 테스트 카페",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "성수 테스트 카페",
+          "startCodePoint": 341,
+          "endCodePoint": 350
+        },
+        "warningCodes": []
+      },
+      "branchHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "regionHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "addressHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "contextHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "effectiveRegion": null,
+      "regionStatus": "MISSING",
+      "lookup": {
+        "status": "SINGLE_CANDIDATE",
+        "reasonCode": null,
+        "warningCodes": [],
+        "retryable": false,
+        "observedCount": 1,
+        "retainedCount": 1,
+        "rejectedCount": 0,
+        "regionPolicyVersion": "korean-admin-region-v1",
+        "rejectionReasonCounts": {
+          "regionAddressConflict": 0,
+          "regionMismatch": 0,
+          "regionUnverifiable": 0,
+          "malformedDocument": 0,
+          "duplicateProviderId": 0,
+          "invalidPlaceUrl": 0
+        },
+        "requiresSelection": true,
+        "candidates": [
+          {
+            "candidateId": "kc-1-1",
+            "provider": "KAKAO",
+            "providerPlaceId": "1101",
+            "placeName": "테스트 단일 후보 1",
+            "categoryName": "카페",
+            "categoryGroupCode": "CE7",
+            "categoryGroupName": "카페",
+            "phone": null,
+            "addressName": "서울특별시 테스트구 1",
+            "roadAddressName": "서울특별시 테스트로 1",
+            "longitude": 126.91100000000002,
+            "latitude": 37.510999999999996,
+            "placeUrl": "https://place.map.kakao.com/1101",
+            "providerRank": 1,
+            "regionMatch": "NOT_CONSTRAINED"
+          }
+        ]
+      }
+    },
+    {
+      "placeContextId": "pc-2",
+      "placeName": {
+        "value": "홍대 테스트 식당",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "홍대 테스트 식당",
+          "startCodePoint": 351,
+          "endCodePoint": 360
+        },
+        "warningCodes": []
+      },
+      "branchHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "regionHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "addressHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "contextHint": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "effectiveRegion": null,
+      "regionStatus": "MISSING",
+      "lookup": {
+        "status": "SINGLE_CANDIDATE",
+        "reasonCode": null,
+        "warningCodes": [],
+        "retryable": false,
+        "observedCount": 1,
+        "retainedCount": 1,
+        "rejectedCount": 0,
+        "regionPolicyVersion": "korean-admin-region-v1",
+        "rejectionReasonCounts": {
+          "regionAddressConflict": 0,
+          "regionMismatch": 0,
+          "regionUnverifiable": 0,
+          "malformedDocument": 0,
+          "duplicateProviderId": 0,
+          "invalidPlaceUrl": 0
+        },
+        "requiresSelection": true,
+        "candidates": [
+          {
+            "candidateId": "kc-2-1",
+            "provider": "KAKAO",
+            "providerPlaceId": "2101",
+            "placeName": "테스트 단일 후보 2",
+            "categoryName": "카페",
+            "categoryGroupCode": "CE7",
+            "categoryGroupName": "카페",
+            "phone": null,
+            "addressName": "서울특별시 테스트구 2",
+            "roadAddressName": "서울특별시 테스트로 2",
+            "longitude": 126.921,
+            "latitude": 37.521,
+            "placeUrl": "https://place.map.kakao.com/2101",
+            "providerRank": 1,
+            "regionMatch": "NOT_CONSTRAINED"
+          }
+        ]
+      }
+    }
+  ],
+  "saveProof": "ppsp1.synthetic.AAAAAAAAAAAAAAAA.AAAAAAAAAAAAAAAAAAAAAAA",
+  "status": "READY",
+  "reasonCode": null,
+  "warningCodes": [
+    "SOME_CANDIDATES_UNVERIFIED"
+  ],
+  "retryable": false
+}

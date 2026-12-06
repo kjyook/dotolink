@@ -1,0 +1,51 @@
+{
+  "query": "합성카페 성수점",
+  "images": [
+    {
+      "url": "https://images.example.org/unbound.jpg",
+      "description": "query-level image"
+    }
+  ],
+  "results": [
+    {
+      "url": "https://example.org/a",
+      "title": "합성카페 성수점",
+      "content": "합성카페 성수점 주차 불가",
+      "raw_content": "합성카페 성수점 주차 불가",
+      "score": 0.9,
+      "images": [
+        {
+          "url": "https://images.example.org/menu.jpg",
+          "description": "메뉴판"
+        },
+        {
+          "url": "https://images.example.org/a-search.jpg"
+        }
+      ]
+    },
+    {
+      "url": "https://example.org/b",
+      "title": "합성카페 성수점",
+      "content": "합성카페 성수점 주차 불가",
+      "raw_content": "합성카페 성수점 주차 불가",
+      "score": 0.8,
+      "images": [
+        {
+          "url": "https://images.example.org/b-search.jpg"
+        }
+      ]
+    },
+    {
+      "url": "https://example.org/c",
+      "title": "다른카페",
+      "content": "다른 장소",
+      "score": 0.7,
+      "images": [
+        {
+          "url": "https://images.example.org/unselected.jpg"
+        }
+      ]
+    }
+  ],
+  "response_time": 0.1
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "prices": [
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "gemini",
+      "operation": "generate_content",
+      "model": "gemini-3.5-flash-lite",
+      "unit": "input_uncached_token",
+      "usdPerUnit": "0.00000030",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "gemini",
+      "operation": "generate_content",
+      "model": "gemini-3.5-flash-lite",
+      "unit": "input_cached_token",
+      "usdPerUnit": "0.00000003",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "gemini",
+      "operation": "generate_content",
+      "model": "gemini-3.5-flash-lite",
+      "unit": "output_token",
+      "usdPerUnit": "0.00000250",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "gemini",
+      "operation": "generate_content",
+      "model": "gemini-3.5-flash-lite",
+      "unit": "thinking_token",
+      "usdPerUnit": "0.00000250",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "tavily",
+      "operation": "research_run",
+      "model": "none",
+      "unit": "credit",
+      "usdPerUnit": "0.008",
+      "sourceUrl": "https://docs.tavily.com/documentation/api-credits",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "tavily",
+      "operation": "search",
+      "model": "none",
+      "unit": "credit",
+      "usdPerUnit": "0.008",
+      "sourceUrl": "https://docs.tavily.com/documentation/api-credits",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "tavily",
+      "operation": "extract",
+      "model": "none",
+      "unit": "credit",
+      "usdPerUnit": "0.008",
+      "sourceUrl": "https://docs.tavily.com/documentation/api-credits",
+      "basis": "public_list"
+    },
+    {
+      "version": "public-20261010",
+      "effectiveFrom": "2026-10-09T15:00:00Z",
+      "provider": "tavily",
+      "operation": "serp_extract",
+      "model": "none",
+      "unit": "credit",
+      "usdPerUnit": "0.008",
+      "sourceUrl": "https://docs.tavily.com/documentation/api-credits",
+      "basis": "public_list"
+    },
+    {
+      "version": "embedding-20261023",
+      "effectiveFrom": "2026-10-22T15:00:00Z",
+      "provider": "gemini",
+      "operation": "batch_embed_contents",
+      "model": "gemini-embedding-2",
+      "unit": "input_uncached_token",
+      "usdPerUnit": "0.00000020",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "basis": "public_list"
+    }
+  ]
+}

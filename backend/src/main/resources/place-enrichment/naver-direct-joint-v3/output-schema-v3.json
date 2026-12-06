@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "applicability": {
+      "description": "FOOD, NON_FOOD or UNKNOWN; absent classification must not hide menus"
+    },
+    "facts": {
+      "description": "Array of source-bound useful facts with field, status, value, sourceIds"
+    },
+    "sources": {
+      "description": "Array of sourceId, relation, optional venueAddress and observedId"
+    },
+    "introductionObservations": {
+      "description": "Array of kind, topic, value, sourceIds"
+    },
+    "photos": {
+      "description": "Array of observed sourceId, listKind, order, url, optional description and observed type/mediaType/contentType/variants"
+    },
+    "fieldSummaries": {
+      "description": "Optional per-field summary strings; malformed members are isolated by this feature normalizer"
+    },
+    "practicalDetails": {
+      "description": "Optional MENU/PRICE structured rows and PARKING/BUSINESS_HOURS label/value rows, independently normalized; preserve normal facts if absent or malformed"
+    }
+  },
+  "additionalProperties": true
+}

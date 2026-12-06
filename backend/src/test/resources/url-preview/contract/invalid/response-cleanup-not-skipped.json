@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-invalid-cleanup-state",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/ClnUp5555/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "NOT_EVALUATED",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": null,
+  "acquisition": {
+    "status": "FAILED",
+    "reasonCode": "APIFY_RUN_ID_UNKNOWN",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "FAILED",
+    "reasonCode": "PROVIDER_CLEANUP_UNCONFIRMED",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "NOT_STARTED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": false
+}

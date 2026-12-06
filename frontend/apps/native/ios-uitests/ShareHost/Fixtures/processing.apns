@@ -1,0 +1,12 @@
+{
+  "aps": {
+    "alert": {
+      "title": "PinPop",
+      "body": "공유한 링크에서 장소 추출을 시작했어요."
+    },
+    "sound": "default"
+  },
+  "schemaVersion": "native-extraction-notification.v1",
+  "type": "EXTRACTION_PROCESSING",
+  "resumeId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}

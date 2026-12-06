@@ -1,0 +1,43 @@
+import { expect, it, vi } from 'vitest';
+vi.mock('../../auth', async () => ({ ...await import('../../auth/course-schedule-request/contract'), ...await import('../../auth/recommendation-request/contract'), ...await import('../../auth/recommendation-preference-request/contract') }));
+import { createScheduleTransport } from './synthetic-transport';
+import { decodeKeywordPreference } from '../preference-keywords';
+import { nativeCourseToday } from '../course-controller';
+const wait = async (test: () => boolean) => vi.waitFor(() => expect(test()).toBe(true));
+it('consumes original paths and neutral validators from keywords through recommendation, course receipt, schedule and home', async () => {
+  const f = createScheduleTransport(), c = f.controller; c.setContext(1, true, true); c.openRecommendation();
+  await wait(() => c.getSnapshot().preference.phase === 'input');
+  for (const id of ['quiet', 'modern', 'coffee'] as const) c.togglePreferenceKeyword(id);
+  await c.savePreference(); expect(c.getSnapshot().view.kind).toBe('recommendation');
+  c.discardAndReturn(); c.openRecommendation(); await wait(() => c.getSnapshot().view.kind === 'recommendation');
+  expect(decodeKeywordPreference(c.getSnapshot().preference.saved!)).toEqual(['quiet', 'modern', 'coffee']);
+  await c.requestRecommendation(); expect(c.getSnapshot().recommendation.phase).toBe('ready'); c.createCourseFromRecommendation();
+  c.openPlaceDetail(f.items[0]!.cardId); const before = c.getSnapshot().courseDraft; c.closePlaceDetail(); expect(c.getSnapshot().courseDraft).toBe(before);
+  c.movePlace(f.items[2]!.cardId, 0); c.setCourseName('취향 코스'); await c.saveCourse();
+  expect(c.getSnapshot().operation.phase).toBe('saved'); expect(c.getSnapshot().view.kind).toBe('date'); const {parseNeutralCourseDetail}=await import('@pinpop/shared/saved-place-course'); parseNeutralCourseDetail(f.store.course); await wait(() => c.getSnapshot().reads.course === 'ready');
+  c.setScheduleDate(nativeCourseToday(Date.now())); c.setScheduleTime('12:07'); await c.saveSchedule();
+  expect(c.getSnapshot().operation.phase).toBe('saved'); expect(f.store.schedules[0].startTime).toBe('12:07');
+  const paths = f.store.requests.map(r => r.method + ' ' + r.path);
+  expect(paths.filter(p => p === 'PUT /api/v1/recommendation-preferences')).toHaveLength(1);
+  expect(paths).toContain('POST /api/v1/saved-place-courses'); expect(paths).toContain('POST /api/v1/saved-place-schedules');
+  expect(f.store.requests.find(r => r.method === 'PUT')?.body).toEqual({ preferenceText: f.store.preference }); c.dispose();
+});
+it('keeps legacy and completes EMPTY → manual mixed selections, detail return, ten stops and later null-time schedule', async () => {
+  const f = createScheduleTransport(true), c = f.controller; c.setContext(1, true, true); c.openRecommendation();
+  await wait(() => c.getSnapshot().view.kind === 'recommendation'); await c.requestRecommendation(); expect(c.getSnapshot().recommendation.phase).toBe('empty');
+  c.switchCreationMethod('manual'); await wait(() => c.getSnapshot().reads.library === 'ready'); c.openLibraryPicker();
+  expect(c.getSnapshot().category).toBe('CAFE'); c.setSearch('카페'); await c.loadLibrary();
+  const first = c.getSnapshot().library[0]!.cardId; c.togglePlace(first); c.rememberLibraryPresentation(1, 240); c.openPlaceDetail(first);
+  const context = { draft: c.getSnapshot().courseDraft, picker: c.getSnapshot().picker, search: c.getSnapshot().search, cursor: c.getSnapshot().libraryCursor };
+  c.closePlaceDetail(); expect({ draft: c.getSnapshot().courseDraft, picker: c.getSnapshot().picker, search: c.getSnapshot().search, cursor: c.getSnapshot().libraryCursor }).toEqual(context);
+  await c.loadLibrary(true); expect(c.getSnapshot().library).toHaveLength(40);
+  for (const item of c.getSnapshot().library.slice(1, 9)) c.togglePlace(item.cardId);
+  c.setSearch(''); c.setCategory('FOOD'); await wait(() => c.getSnapshot().reads.library === 'ready');
+  c.togglePlace(c.getSnapshot().library[0]!.cardId); c.togglePlace(c.getSnapshot().library[1]!.cardId); expect(c.getSnapshot().courseDraft!.cardIds).toHaveLength(10);
+  const last = c.getSnapshot().courseDraft!.cardIds[9]!; c.movePlace(last, 0); c.closeLibraryPicker(); c.showOrder(); c.setCourseName('직접 고른 열 곳'); await c.saveCourse();
+  expect(c.getSnapshot().view.kind).toBe('date'); await wait(() => c.getSnapshot().reads.course === 'ready'); c.discardAndReturn(); expect(f.store.schedules).toHaveLength(0);
+  await wait(() => c.getSnapshot().reads.course === 'ready'); c.registerCourse(f.store.course.courseId); await c.saveSchedule(); expect(f.store.schedules[0].startTime).toBeNull();
+  expect(f.store.requests.some(r => r.path.endsWith('recommendation-preferences') && r.method === 'PUT')).toBe(false); c.dispose();
+});
+
+it('diagnoses fixture wire through the actual neutral parser', async () => { const {decodeNeutralLibraryUxPage} = await import('@pinpop/shared/saved-place-library-ux'); const f=createScheduleTransport(); const r=await f.transport('https://api.pinpop.test/api/v2/saved-place-library?category=CAFE&limit=20'); expect(()=>decodeNeutralLibraryUxPage(new TextEncoder().encode(''))).toThrow(); const parsed=decodeNeutralLibraryUxPage(new Uint8Array(await r.arrayBuffer())); expect(parsed.items).toHaveLength(20); });

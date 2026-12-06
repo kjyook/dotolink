@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-ready-one-0001",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/DLxk2AbcDe/",
+    "shortcode": "DLxk2AbcDe",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": "성수동 카페 어니언 성수점 다녀왔어요! 주소는 서울 성동구 아차산로9길 8 이고 매일 10:00-22:00 영업해요. 분위기 좋은 베이커리 카페입니다.",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 186
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:03:11.482Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [
+    {
+      "candidateId": "p-1",
+      "placeName": {
+        "value": "어니언 성수점",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "카페 어니언 성수점",
+          "startCodePoint": 4,
+          "endCodePoint": 14
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": "서울 성동구 아차산로9길 8",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "주소는 서울 성동구 아차산로9길 8 이고",
+          "startCodePoint": 22,
+          "endCodePoint": 44
+        },
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": "10:00-22:00",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "매일 10:00-22:00 영업해요",
+          "startCodePoint": 45,
+          "endCodePoint": 64
+        },
+        "warningCodes": []
+      },
+      "description": {
+        "value": "분위기 좋은 베이커리 카페",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "분위기 좋은 베이커리 카페입니다.",
+          "startCodePoint": 66,
+          "endCodePoint": 84
+        },
+        "warningCodes": []
+      }
+    }
+  ],
+  "warningCodes": [],
+  "retryable": false,
+  "extraField": true
+}

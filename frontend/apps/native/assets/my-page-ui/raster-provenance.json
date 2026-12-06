@@ -1,0 +1,86 @@
+{
+  "encoding": "Lossless WebP. Room RGBA pixels identical to original PNG; 3 action illustrations downsampled from 1254px to 512px before encoding.",
+  "figmaFile": "public-design",
+  "greenhousePreview": {
+    "method": "built-in image_gen edit",
+    "prompt": "Keep cottage-preview 4:3 composition and floor geometry; apply existing greenhouse palette and plants from greenhouse portrait. No avatar, UI, text or new furniture.",
+    "size": [1448, 1086]
+  },
+  "files": [
+    {
+      "file": "cottage-preview.webp",
+      "bytes": 971782,
+      "size": [1448, 1086],
+      "sha256": "e2373faf657667b3baa820e80f104bf04f2470200e78ffc4b49f8a2d48cf5e15",
+      "originalPngSha256": "635b9dfb5e63ef4386d45ec575dd4a13935f78f65bfacf70b1b965b21791b94c",
+      "rgbaSha256": "697dd62d16d65af2f98741536b9fe252cc575b1baf629e4703e31f9220880ddd"
+    },
+    {
+      "file": "cottage.webp",
+      "bytes": 877594,
+      "size": [863, 1823],
+      "sha256": "1af8a83bda0a2faffc0f9038f620767fd9ec642a639e985c0f1bb82bee753c2d",
+      "originalPngSha256": "70d0b385f0437dadc25b4eb2164b047bb6fda1797f9eab4fc93fcaeb0ae65eb0",
+      "rgbaSha256": "5ad3603b7fd2d20cab6efbfe968347bb8abc0b0f092d87601f630ac661ffb162"
+    },
+    {
+      "file": "decorate.webp",
+      "bytes": 126918,
+      "size": [512, 512],
+      "sha256": "f3989c485f4e9c0ac03c9f2c24c93479b78f4ea6e33306a27df445095cbef96f",
+      "originalPngSha256": "8d8c493bd858f96d86cd1a36b51136ad556cb2645a20ea50944845abc76899c2",
+      "rgbaSha256": "84b6a2c7833994d15050a92bc0c6d9972823cd743a7a5713b736c2b80840dd9d",
+      "optimization": "512px illustration; exceeds 3x of largest 76pt display slot"
+    },
+    {
+      "file": "greenhouse-preview.webp",
+      "bytes": 1116182,
+      "size": [1448, 1086],
+      "sha256": "1395a0d9270c11ad5d159044aeceea8b495f7112714b509afdd32d5cf0992d35",
+      "originalPngSha256": "12b666ff8fb4a2f54ffd9da0c765df9f4c9d970f6ad9e9afd3d42b306ac3dfda",
+      "rgbaSha256": "a202dccc40b39b31d4e4789ffbce914e43918e3ec84fbd61b0de26c5f3e6558d"
+    },
+    {
+      "file": "greenhouse.webp",
+      "bytes": 940000,
+      "size": [863, 1823],
+      "sha256": "9f3db053b5b3ea250f693623283b1d27a6b2d03cec54d1699e5dc8b1a4cd2f1e",
+      "originalPngSha256": "b5edf87b886334de575a0323112c5c1629b9c229449015ec984db3a341dd7df4",
+      "rgbaSha256": "5ad1070ec6085b199c91d7f34fc2e75a85a3b45ce3ff60c0d1c9676c3d1fe9b1"
+    },
+    {
+      "file": "moonroom-preview.webp",
+      "bytes": 1014732,
+      "size": [1448, 1086],
+      "sha256": "e1cf771935356e1fc503117423abca2faefcb3fe91df7edb87101e4ea4a6969a",
+      "originalPngSha256": "6af484fb0f8d8f52d5ad1eb082b3e208f3bbe67ac3bb38930a2bdf49ca4a354c",
+      "rgbaSha256": "f0dc29d1181a039abef2747245bec60c6811f345b3fe530b6d676744c6215c29"
+    },
+    {
+      "file": "moonroom.webp",
+      "bytes": 986698,
+      "size": [863, 1823],
+      "sha256": "24928c14a71f0c5e9c86ec84ef264c3f53dc2c33475182ddb91c170cbf1f11cb",
+      "originalPngSha256": "1204aaa40fc4e875bb3d4fa98b4619f26b61223da81683cdbf222a7f11eef7c2",
+      "rgbaSha256": "6393f18a3c8920c4a8d04e1fd18c3adb978c265a98828c33d07df58fb09da983"
+    },
+    {
+      "file": "quest.webp",
+      "bytes": 114190,
+      "size": [512, 512],
+      "sha256": "ff33ceaa001ed9b78ecf88b3c222b5d1910236252015dea6c36a4e2a490e5142",
+      "originalPngSha256": "d63fd49cb5fe09e72cdc508c7a4662f3bc0bad833e3ac11808dd4455628e4696",
+      "rgbaSha256": "0269c6418b6507cf2b110a7d41500fcb7f78d977fc3bb9b2ad91c05e4261b3ff",
+      "optimization": "512px illustration; exceeds 3x of largest 76pt display slot"
+    },
+    {
+      "file": "shop.webp",
+      "bytes": 99694,
+      "size": [512, 512],
+      "sha256": "c45290fcb3ec12aa7bac256230b5dac289ca4c538f294d280d14323219710927",
+      "originalPngSha256": "6aceb5b9f0fc7f248d0d856038a9887b95b9b85e683fb3af487ffbfa515c4210",
+      "rgbaSha256": "25e711697c716686f1096921153e0171232dba1aaa948bd86c94e1b1780e580c",
+      "optimization": "512px illustration; exceeds 3x of largest 76pt display slot"
+    }
+  ]
+}

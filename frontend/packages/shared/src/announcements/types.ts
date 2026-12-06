@@ -1,0 +1,14 @@
+export const ANNOUNCEMENT_SCHEMA_VERSION = 1 as const;
+export const ANNOUNCEMENT_CATEGORIES = ["GENERAL", "UPDATE", "MAINTENANCE", "INCIDENT"] as const;
+export const ANNOUNCEMENT_STATUSES = ["DRAFT", "PUBLISHED", "WITHDRAWN"] as const;
+export type AnnouncementCategory = typeof ANNOUNCEMENT_CATEGORIES[number];
+export type AnnouncementStatus = typeof ANNOUNCEMENT_STATUSES[number];
+export type AnnouncementSummary = Readonly<{id: string; category: AnnouncementCategory; title: string;
+  pinned: boolean; publishedAt: string; updatedAt: string}>;
+export type AnnouncementDetail = Readonly<AnnouncementSummary & {body: string}>;
+export type AnnouncementWrite = Readonly<{schemaVersion: 1; category: AnnouncementCategory; title: string;
+  body: string; pinned: boolean; status: AnnouncementStatus}>;
+export type AnnouncementUpdate = Readonly<AnnouncementWrite & {expectedRevision: number}>;
+export type AnnouncementMutationReceipt = Readonly<{id: string; revision: number}>;
+export type OperatorAnnouncement = Readonly<{id: string; category: AnnouncementCategory; title: string; body: string;
+  pinned: boolean; status: AnnouncementStatus; revision: number; publishedAt: string | null; createdAt: string; updatedAt: string}>;

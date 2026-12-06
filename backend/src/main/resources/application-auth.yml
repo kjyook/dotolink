@@ -1,0 +1,15 @@
+pinpop:
+  auth:
+    credential-digest-keys: ${PINPOP_AUTH_CREDENTIAL_DIGEST_KEYS:}
+    credential-digest-active-kid: ${PINPOP_AUTH_CREDENTIAL_DIGEST_ACTIVE_KID:}
+    binding-hmac-keys: ${PINPOP_AUTH_BINDING_HMAC_KEYS:}
+    binding-hmac-active-kid: ${PINPOP_AUTH_BINDING_HMAC_ACTIVE_KID:}
+    subject-lookup-key-v1: ${PINPOP_AUTH_SUBJECT_LOOKUP_KEY_V1:}
+    login-attempt-keys: ${PINPOP_AUTH_LOGIN_ATTEMPT_KEYS:}
+    login-attempt-active-kid: ${PINPOP_AUTH_LOGIN_ATTEMPT_ACTIVE_KID:}
+    pii-keys: ${PINPOP_AUTH_PII_KEYS:}
+    pii-active-kid: ${PINPOP_AUTH_PII_ACTIVE_KID:}
+    retry-envelope-keys: ${PINPOP_AUTH_RETRY_ENVELOPE_KEYS:}
+    retry-envelope-active-kid: ${PINPOP_AUTH_RETRY_ENVELOPE_ACTIVE_KID:}
+    apple-provider-token-keys: ${PINPOP_AUTH_APPLE_PROVIDER_TOKEN_KEYS:}
+    apple-provider-token-active-kid: ${PINPOP_AUTH_APPLE_PROVIDER_TOKEN_ACTIVE_KID:}

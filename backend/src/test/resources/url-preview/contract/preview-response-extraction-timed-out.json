@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-timeout-0010",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/reel/TmOut43210/",
+    "inputRouteKind": "REEL"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/reel/TmOut43210/",
+    "shortcode": "TmOut43210",
+    "resolvedContentType": "REEL",
+    "caption": {
+      "text": "제주 여행 마지막 날 기록. 바다 보면서 하루 정리했어요.",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 76
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:47:38.559Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "TIMED_OUT",
+    "reasonCode": "GEMINI_TIMED_OUT",
+    "retryable": true,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": true
+}

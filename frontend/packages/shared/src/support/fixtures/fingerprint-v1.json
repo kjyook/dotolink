@@ -1,0 +1,47 @@
+[
+  {
+    "request": {
+      "schemaVersion": 1,
+      "category": "BUG",
+      "title": "  문의 😀　",
+      "body": "1단계\r\n2단계\t",
+      "diagnostics": null
+    },
+    "canonical": "{\"schemaVersion\":1,\"category\":\"BUG\",\"title\":\"문의 😀\",\"body\":\"1단계\\n2단계\",\"diagnostics\":null}",
+    "sha256": "9e68356109a14603e4ba7a181af40f2f0f7dc83e73362e47fe25f61660f32283"
+  },
+  {
+    "request": {
+      "schemaVersion": 1,
+      "category": "USABILITY",
+      "title": "키보드",
+      "body": "입력\r확인   끝",
+      "diagnostics": {
+        "platform": "IOS",
+        "appVersion": "1.2.3+test",
+        "buildVersion": "44",
+        "osMajor": 18,
+        "screen": "MY_PAGE"
+      }
+    },
+    "canonical": "{\"schemaVersion\":1,\"category\":\"USABILITY\",\"title\":\"키보드\",\"body\":\"입력\\n확인   끝\",\"diagnostics\":{\"platform\":\"IOS\",\"appVersion\":\"1.2.3+test\",\"buildVersion\":\"44\",\"osMajor\":18,\"screen\":\"MY_PAGE\"}}",
+    "sha256": "44c3b7f2c6bd7a5726d88a98b85482cf0c144935c3973e86df4603b2fba5156e"
+  },
+  {
+    "request": {
+      "body": "입력\r확인   끝",
+      "diagnostics": {
+        "screen": "MY_PAGE",
+        "osMajor": 18,
+        "buildVersion": "44",
+        "appVersion": "1.2.3+test",
+        "platform": "IOS"
+      },
+      "title": "키보드",
+      "category": "USABILITY",
+      "schemaVersion": 1
+    },
+    "canonical": "{\"schemaVersion\":1,\"category\":\"USABILITY\",\"title\":\"키보드\",\"body\":\"입력\\n확인   끝\",\"diagnostics\":{\"platform\":\"IOS\",\"appVersion\":\"1.2.3+test\",\"buildVersion\":\"44\",\"osMajor\":18,\"screen\":\"MY_PAGE\"}}",
+    "sha256": "44c3b7f2c6bd7a5726d88a98b85482cf0c144935c3973e86df4603b2fba5156e"
+  }
+]

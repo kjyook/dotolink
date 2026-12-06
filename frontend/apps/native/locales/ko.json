@@ -1,0 +1,5 @@
+{
+  "CFBundleDisplayName": "도토링크",
+  "NSLocationWhenInUseUsageDescription": "현재 위치를 지도에 표시하고 선택한 저장 장소까지의 도보 경로를 계산하기 위해 사용합니다.",
+  "NSLocalNetworkUsageDescription": "개발 중 Mac에서 실행 중인 PinPop 서버와 연결하기 위해 로컬 네트워크를 사용합니다."
+}

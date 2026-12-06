@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review From Spec"
+  short_description: "Review a PinPop work closure or execution record"
+  default_prompt: "Use $review-from-spec to review the active work PR closure or execution record."

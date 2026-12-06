@@ -1,0 +1,24 @@
+{
+  "name": "@pinpop/design-system",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tokens": {
+      "types": "./src/tokens.ts",
+      "default": "./src/tokens.ts"
+    },
+    "./native": {
+      "types": "./src/native.ts",
+      "default": "./src/native.ts"
+    },
+    "./web.css": "./src/web.css"
+  },
+  "sideEffects": [
+    "./src/web.css"
+  ],
+  "scripts": {
+    "test": "pnpm --dir ../../.. exec vitest run --config frontend/packages/design-system/vitest.config.ts",
+    "typecheck": "pnpm --dir ../../apps/web exec tsc --noEmit -p ../../packages/design-system/tsconfig.json"
+  }
+}

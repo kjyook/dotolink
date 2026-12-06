@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+management:
+  health:
+    rabbit:
+      enabled: false
+
+pinpop:
+  extraction:
+    direct-acquisition-enabled: false
+  placeresolution:
+    source-context-cache:
+      flights-enabled: ${PINPOP_SOURCE_CONTEXT_CACHE_FLIGHTS_ENABLED:false}
+      flight-wait-millis: ${PINPOP_SOURCE_CONTEXT_CACHE_FLIGHT_WAIT_MILLIS:20000}
+  extraction-jobs:
+    backlog-enabled: ${EXTRACTION_JOBS_BACKLOG_ENABLED:false}
+    backlog-cap: ${EXTRACTION_JOBS_BACKLOG_CAP:6}
+  apify-capacity:
+    enabled: ${PINPOP_APIFY_CAPACITY_ENABLED:false}
+    account-scope: ${PINPOP_APIFY_CAPACITY_ACCOUNT_SCOPE:}
+    max-runs: ${PINPOP_APIFY_CAPACITY_MAX_RUNS:1}
+    generation: ${PINPOP_APIFY_CAPACITY_GENERATION:1}

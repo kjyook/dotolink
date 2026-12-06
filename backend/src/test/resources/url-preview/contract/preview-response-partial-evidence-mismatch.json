@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-partial-0004",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/PrT5aBcD/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/PrT5aBcD/",
+    "shortcode": "PrT5aBcD",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": "광화문 미술관 카페 소개! 이름은 뮤지엄 카페 한옥 이고 화-일 10:30-18:00 열어요. 조용해서 작업하기 좋아요.",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 143
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:25:04.940Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "PARTIAL",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [
+    {
+      "candidateId": "p-1",
+      "placeName": {
+        "value": "뮤지엄 카페 한옥",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "이름은 뮤지엄 카페 한옥 이고",
+          "startCodePoint": 15,
+          "endCodePoint": 31
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": [
+          "EVIDENCE_MISMATCH"
+        ]
+      },
+      "businessHours": {
+        "value": "화-일 10:30-18:00",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "화-일 10:30-18:00 열어요",
+          "startCodePoint": 32,
+          "endCodePoint": 51
+        },
+        "warningCodes": []
+      },
+      "description": {
+        "value": "조용해서 작업하기 좋아요",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "조용해서 작업하기 좋아요.",
+          "startCodePoint": 53,
+          "endCodePoint": 67
+        },
+        "warningCodes": []
+      }
+    }
+  ],
+  "warningCodes": [],
+  "retryable": false
+}

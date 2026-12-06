@@ -1,0 +1,7 @@
+{
+  "name": "pinpop-kakao-map",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.tsx",
+  "peerDependencies": { "expo": "*", "react": "*", "react-native": "*" }
+}

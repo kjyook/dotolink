@@ -1,0 +1,1296 @@
+{
+  "id": "nine-numbered-regions",
+  "caption": "9곳\n➊ 달빛콩 / 성수역\n고소한 쿠키가 있어요.\n➋ 노을잔 / 성수역\n고소한 쿠키가 있어요.\n➌ 별빛뜰 / 성수역\n고소한 쿠키가 있어요.\n➍ 숲속컵 / 성수역\n고소한 쿠키가 있어요.\n➎ 구름상자 / 성수역\n고소한 쿠키가 있어요.\n➏ 햇살정원 / 성수역\n고소한 쿠키가 있어요.\n➐ 바람그릇 / 성수역\n고소한 쿠키가 있어요.\n➑ 푸른의자 / 성수역\n고소한 쿠키가 있어요.\n➒ 고운접시 / 성수역\n고소한 쿠키가 있어요.",
+  "expectedPlaces": 9,
+  "expectedAddresses": 0,
+  "expectedBranches": 0,
+  "narrow": {
+    "collectionContext": {
+      "collectionRegionText": {
+        "value": null,
+        "evidenceQuote": null
+      },
+      "declaredPlaceCount": {
+        "value": 9,
+        "evidenceQuote": "9곳"
+      }
+    },
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": {
+        "value": null,
+        "evidenceQuotes": []
+      },
+      "tags": []
+    },
+    "sharedPlaceClaims": [],
+    "places": [
+      {
+        "placeName": {
+          "value": "달빛콩",
+          "evidenceQuote": "달빛콩"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "노을잔",
+          "evidenceQuote": "노을잔"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "별빛뜰",
+          "evidenceQuote": "별빛뜰"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "숲속컵",
+          "evidenceQuote": "숲속컵"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "구름상자",
+          "evidenceQuote": "구름상자"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "햇살정원",
+          "evidenceQuote": "햇살정원"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "바람그릇",
+          "evidenceQuote": "바람그릇"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "푸른의자",
+          "evidenceQuote": "푸른의자"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "고운접시",
+          "evidenceQuote": "고운접시"
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "성수역"
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      }
+    ]
+  },
+  "broad": {
+    "collectionContext": {
+      "collectionRegionText": {
+        "value": null,
+        "evidenceQuote": null
+      },
+      "declaredPlaceCount": {
+        "value": 9,
+        "evidenceQuote": "9곳"
+      }
+    },
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": {
+        "value": null,
+        "evidenceQuotes": []
+      },
+      "tags": []
+    },
+    "sharedPlaceClaims": [],
+    "places": [
+      {
+        "placeName": {
+          "value": "달빛콩",
+          "evidenceQuote": "➊ 달빛콩 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➊ 달빛콩 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "노을잔",
+          "evidenceQuote": "➋ 노을잔 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➋ 노을잔 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "별빛뜰",
+          "evidenceQuote": "➌ 별빛뜰 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➌ 별빛뜰 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "숲속컵",
+          "evidenceQuote": "➍ 숲속컵 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➍ 숲속컵 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "구름상자",
+          "evidenceQuote": "➎ 구름상자 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➎ 구름상자 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "햇살정원",
+          "evidenceQuote": "➏ 햇살정원 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➏ 햇살정원 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "바람그릇",
+          "evidenceQuote": "➐ 바람그릇 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➐ 바람그릇 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "푸른의자",
+          "evidenceQuote": "➑ 푸른의자 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➑ 푸른의자 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      },
+      {
+        "placeName": {
+          "value": "고운접시",
+          "evidenceQuote": "➒ 고운접시 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "branchHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidenceQuote": "➒ 고운접시 / 성수역\n고소한 쿠키가 있어요."
+        },
+        "addressHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "contextHint": {
+          "value": null,
+          "evidenceQuote": null
+        },
+        "attribution": {
+          "status": "NOT_STATED_FOR_PLACE",
+          "ambiguousEvidenceQuotes": []
+        },
+        "summary": {
+          "value": null,
+          "evidenceQuotes": []
+        },
+        "keywords": [],
+        "mentionedItems": [],
+        "businessHours": []
+      }
+    ]
+  },
+  "wire": {
+    "schemaVersion": "instagram-place-candidate-resolution.v3",
+    "requestId": "req-contract-fixture",
+    "processingPolicy": "PUBLIC_URL_TRANSIENT_KAKAO_RESOLUTION_WITH_SOURCE_PRESENTATION_AND_SAVE_PROOF_V2",
+    "input": {
+      "platform": "INSTAGRAM",
+      "normalizedUrl": "https://www.instagram.com/p/Abcde12345/",
+      "inputRouteKind": "POST"
+    },
+    "access": {
+      "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+      "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+    },
+    "document": {
+      "sourceUrl": "https://www.instagram.com/p/Abcde12345/",
+      "shortcode": "Abcde12345",
+      "resolvedContentType": "POST",
+      "caption": {
+        "text": "9곳\n➊ 달빛콩 / 성수역\n고소한 쿠키가 있어요.\n➋ 노을잔 / 성수역\n고소한 쿠키가 있어요.\n➌ 별빛뜰 / 성수역\n고소한 쿠키가 있어요.\n➍ 숲속컵 / 성수역\n고소한 쿠키가 있어요.\n➎ 구름상자 / 성수역\n고소한 쿠키가 있어요.\n➏ 햇살정원 / 성수역\n고소한 쿠키가 있어요.\n➐ 바람그릇 / 성수역\n고소한 쿠키가 있어요.\n➑ 푸른의자 / 성수역\n고소한 쿠키가 있어요.\n➒ 고운접시 / 성수역\n고소한 쿠키가 있어요.",
+        "status": "COLLECTED",
+        "omittedReason": null,
+        "byteLength": 532
+      },
+      "coverage": {
+        "overall": "PARTIAL",
+        "channels": {
+          "caption": {
+            "status": "COLLECTED",
+            "omittedReason": null
+          },
+          "body": {
+            "status": "OMITTED",
+            "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+          },
+          "visibleText": {
+            "status": "OMITTED",
+            "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+          }
+        }
+      },
+      "provenance": {
+        "method": "APIFY_ACTOR",
+        "actorId": "apify/instagram-scraper",
+        "configuredBuild": "3.1.24",
+        "returnedBuild": "3.1.24",
+        "profileVersion": "apify-instagram-caption-public-derived-cache-v1",
+        "collectedAt": "2026-08-09T00:00:00.000Z"
+      },
+      "previewImageUrl": "https://scontent.cdninstagram.com/v/t51.29350-15/synthetic.jpg?fixture=1"
+    },
+    "acquisition": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": []
+    },
+    "cleanup": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": []
+    },
+    "contextExtraction": {
+      "status": "SUCCEEDED",
+      "reasonCode": null,
+      "retryable": false,
+      "warningCodes": [],
+      "origin": "GEMINI_CURRENT_REQUEST"
+    },
+    "collectionContext": {
+      "regionText": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "declaredPlaceCount": {
+        "value": 9,
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "9곳",
+          "startCodePoint": 0,
+          "endCodePoint": 2
+        },
+        "warningCodes": []
+      },
+      "multiPlaceIntent": {
+        "value": true,
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "9곳",
+          "startCodePoint": 0,
+          "endCodePoint": 2
+        },
+        "warningCodes": []
+      }
+    },
+    "places": [
+      {
+        "placeContextId": "pc-1",
+        "placeName": {
+          "value": "달빛콩",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "달빛콩",
+            "startCodePoint": 5,
+            "endCodePoint": 8
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 11,
+            "endCodePoint": 14
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-2",
+        "placeName": {
+          "value": "노을잔",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "노을잔",
+            "startCodePoint": 30,
+            "endCodePoint": 33
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 36,
+            "endCodePoint": 39
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-3",
+        "placeName": {
+          "value": "별빛뜰",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "별빛뜰",
+            "startCodePoint": 55,
+            "endCodePoint": 58
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 61,
+            "endCodePoint": 64
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-4",
+        "placeName": {
+          "value": "숲속컵",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "숲속컵",
+            "startCodePoint": 80,
+            "endCodePoint": 83
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 86,
+            "endCodePoint": 89
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-5",
+        "placeName": {
+          "value": "구름상자",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "구름상자",
+            "startCodePoint": 105,
+            "endCodePoint": 109
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 112,
+            "endCodePoint": 115
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-6",
+        "placeName": {
+          "value": "햇살정원",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "햇살정원",
+            "startCodePoint": 131,
+            "endCodePoint": 135
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 138,
+            "endCodePoint": 141
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-7",
+        "placeName": {
+          "value": "바람그릇",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "바람그릇",
+            "startCodePoint": 157,
+            "endCodePoint": 161
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 164,
+            "endCodePoint": 167
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-8",
+        "placeName": {
+          "value": "푸른의자",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "푸른의자",
+            "startCodePoint": 183,
+            "endCodePoint": 187
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 190,
+            "endCodePoint": 193
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      },
+      {
+        "placeContextId": "pc-9",
+        "placeName": {
+          "value": "고운접시",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "고운접시",
+            "startCodePoint": 209,
+            "endCodePoint": 213
+          },
+          "warningCodes": []
+        },
+        "branchHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "regionHint": {
+          "value": "성수역",
+          "evidence": {
+            "channel": "CAPTION",
+            "quote": "성수역",
+            "startCodePoint": 216,
+            "endCodePoint": 219
+          },
+          "warningCodes": []
+        },
+        "addressHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "contextHint": {
+          "value": null,
+          "evidence": null,
+          "warningCodes": []
+        },
+        "effectiveRegion": null,
+        "regionStatus": "MISSING",
+        "lookup": {
+          "status": "NO_CANDIDATE",
+          "reasonCode": "KAKAO_ZERO_RESULTS",
+          "warningCodes": [],
+          "retryable": false,
+          "observedCount": 0,
+          "retainedCount": 0,
+          "rejectedCount": 0,
+          "regionPolicyVersion": "korean-admin-region-v1",
+          "rejectionReasonCounts": {
+            "regionAddressConflict": 0,
+            "regionMismatch": 0,
+            "regionUnverifiable": 0,
+            "malformedDocument": 0,
+            "duplicateProviderId": 0,
+            "invalidPlaceUrl": 0
+          },
+          "requiresSelection": false,
+          "candidates": []
+        }
+      }
+    ],
+    "saveProof": null,
+    "status": "NO_CANDIDATE",
+    "reasonCode": "NO_MATCHING_CANDIDATE",
+    "warningCodes": [],
+    "retryable": false,
+    "sourcePresentation": {
+      "status": "NOT_STATED",
+      "title": null,
+      "tags": []
+    }
+  }
+}

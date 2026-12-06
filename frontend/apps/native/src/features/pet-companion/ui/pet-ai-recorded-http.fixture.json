@@ -1,0 +1,70 @@
+{
+  "source" : "backend PetAiClosureHttpIntegrationTest (squirrel-pet-ai-questions AC10); kstDate/resetsAt normalized to 2026-11-21 and Retry-After to 2026-11-21T03:00:00Z; synthetic model transport, no real provider",
+  "exchanges" : {
+    "quota" : {
+      "request" : {
+        "method" : "GET",
+        "path" : "/api/v1/pet/quota"
+      },
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json",
+        "Cache-Control" : "no-store"
+      },
+      "body" : "{\"schemaVersion\":\"pet-quota.v1\",\"kstDate\":\"2026-11-21\",\"price\":10,\"dailyLimit\":10,\"used\":0,\"inFlight\":false,\"balance\":100,\"resetsAt\":\"2026-11-21T15:00:00Z\"}"
+    },
+    "understood" : {
+      "request" : {
+        "method" : "POST",
+        "path" : "/api/v1/pet/interpretations",
+        "body" : "{\"requestId\":\"0f8fad5b-d9cb-469f-a165-70867728950e\",\"text\":\"성수에 조용히 책 읽을 북카페 있어?\"}"
+      },
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json",
+        "Cache-Control" : "no-store"
+      },
+      "body" : "{\"schemaVersion\":\"pet-interpretation.v1\",\"policyVersion\":\"pet-intent-v1\",\"requestId\":\"0f8fad5b-d9cb-469f-a165-70867728950e\",\"kstDate\":\"2026-11-21\",\"outcome\":\"UNDERSTOOD\",\"intent\":\"SEARCH_LIBRARY\",\"slots\":{\"time\":null,\"category\":\"CAFE\",\"region\":{\"kind\":\"SPAN\",\"start\":0,\"end\":2},\"period\":null,\"visit\":null},\"charge\":{\"status\":\"CHARGED\",\"amount\":10},\"balance\":90,\"used\":1,\"dailyLimit\":10}"
+    },
+    "notUnderstood" : {
+      "request" : {
+        "method" : "POST",
+        "path" : "/api/v1/pet/interpretations",
+        "body" : "{\"requestId\":\"1f8fad5b-d9cb-469f-a165-70867728950e\",\"text\":\"성수에 조용히 책 읽을 북카페 있어?\"}"
+      },
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json",
+        "Cache-Control" : "no-store"
+      },
+      "body" : "{\"schemaVersion\":\"pet-interpretation.v1\",\"policyVersion\":\"pet-intent-v1\",\"requestId\":\"1f8fad5b-d9cb-469f-a165-70867728950e\",\"kstDate\":\"2026-11-21\",\"outcome\":\"NOT_UNDERSTOOD\",\"intent\":null,\"slots\":null,\"charge\":{\"status\":\"REFUNDED\",\"amount\":0,\"reason\":\"NOT_UNDERSTOOD\",\"refundBlocked\":null},\"balance\":90,\"used\":2,\"dailyLimit\":10}"
+    },
+    "preDispatchRefund" : {
+      "request" : {
+        "method" : "POST",
+        "path" : "/api/v1/pet/interpretations",
+        "body" : "{\"requestId\":\"2f8fad5b-d9cb-469f-a165-70867728950e\",\"text\":\"성수에 조용히 책 읽을 북카페 있어?\"}"
+      },
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json",
+        "Cache-Control" : "no-store"
+      },
+      "body" : "{\"schemaVersion\":\"pet-interpretation.v1\",\"policyVersion\":\"pet-intent-v1\",\"requestId\":\"2f8fad5b-d9cb-469f-a165-70867728950e\",\"kstDate\":\"2026-11-21\",\"outcome\":\"FAILED\",\"intent\":null,\"slots\":null,\"charge\":{\"status\":\"REFUNDED\",\"amount\":0,\"reason\":\"UNAVAILABLE\",\"refundBlocked\":null},\"balance\":90,\"used\":2,\"dailyLimit\":10}"
+    },
+    "dailyLimit" : {
+      "request" : {
+        "method" : "POST",
+        "path" : "/api/v1/pet/interpretations",
+        "body" : "{\"requestId\":\"3f8fad5b-d9cb-469f-a165-70867728950e\",\"text\":\"성수에 조용히 책 읽을 북카페 있어?\"}"
+      },
+      "status" : 429,
+      "headers" : {
+        "Content-Type" : "application/json",
+        "Cache-Control" : "no-store",
+        "Retry-After" : "43201"
+      },
+      "body" : "{\"code\":\"PET_DAILY_LIMIT\",\"retryable\":false,\"resetsAt\":\"2026-11-21T15:00:00Z\"}"
+    }
+  }
+}

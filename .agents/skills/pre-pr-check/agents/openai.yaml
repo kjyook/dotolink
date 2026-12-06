@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pre PR Check"
+  short_description: "Validate a PinPop spec work closure or execution PR"
+  default_prompt: "Use $pre-pr-check to infer and validate this branch PR phase."

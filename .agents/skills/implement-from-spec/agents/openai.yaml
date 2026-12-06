@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement From Spec"
+  short_description: "Implement one approved PinPop work item or close its spec"
+  default_prompt: "Use $implement-from-spec to implement one Planned work item or prepare its closure."

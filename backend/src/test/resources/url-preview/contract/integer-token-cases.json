@@ -1,0 +1,17 @@
+{
+  "accept": [
+    {
+      "json": "400.0",
+      "expected": 400
+    },
+    {
+      "json": "1e2",
+      "expected": 100
+    }
+  ],
+  "reject": [
+    {
+      "json": "186.5"
+    }
+  ]
+}

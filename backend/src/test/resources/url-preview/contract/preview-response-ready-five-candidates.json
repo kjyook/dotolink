@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-ready-five-0002",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/reel/Cq9XyzAb12_/",
+    "inputRouteKind": "REEL"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/reel/Cq9XyzAb12_/",
+    "shortcode": "Cq9XyzAb12_",
+    "resolvedContentType": "REEL",
+    "caption": {
+      "text": "연남동 데이트 코스 5곳 정리! 1) 소금집 델리 — 샌드위치 맛집 2) 카페 레이어드 연남점 (매일 09:00-21:00) 3) 툭툭누들타이 — 주소 서울 마포구 동교로27길 60 4) 서점 리스본 — 아늑한 독립서점 5) 바 사노바 — 재즈 바",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 284
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:10:42.007Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [
+    {
+      "candidateId": "p-1",
+      "placeName": {
+        "value": "소금집 델리",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "1) 소금집 델리 — 샌드위치 맛집",
+          "startCodePoint": 18,
+          "endCodePoint": 37
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": "샌드위치 맛집",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "소금집 델리 — 샌드위치 맛집",
+          "startCodePoint": 21,
+          "endCodePoint": 37
+        },
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-2",
+      "placeName": {
+        "value": "카페 레이어드 연남점",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "2) 카페 레이어드 연남점",
+          "startCodePoint": 38,
+          "endCodePoint": 52
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": "09:00-21:00",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "(매일 09:00-21:00)",
+          "startCodePoint": 53,
+          "endCodePoint": 69
+        },
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-3",
+      "placeName": {
+        "value": "툭툭누들타이",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "3) 툭툭누들타이",
+          "startCodePoint": 70,
+          "endCodePoint": 79
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": "서울 마포구 동교로27길 60",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "주소 서울 마포구 동교로27길 60",
+          "startCodePoint": 82,
+          "endCodePoint": 101
+        },
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-4",
+      "placeName": {
+        "value": "서점 리스본",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "4) 서점 리스본",
+          "startCodePoint": 102,
+          "endCodePoint": 111
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": "아늑한 독립서점",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "서점 리스본 — 아늑한 독립서점",
+          "startCodePoint": 105,
+          "endCodePoint": 122
+        },
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-5",
+      "placeName": {
+        "value": "바 사노바",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "5) 바 사노바",
+          "startCodePoint": 123,
+          "endCodePoint": 131
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": "재즈 바",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "바 사노바 — 재즈 바",
+          "startCodePoint": 126,
+          "endCodePoint": 138
+        },
+        "warningCodes": []
+      }
+    }
+  ],
+  "warningCodes": [],
+  "retryable": false
+}

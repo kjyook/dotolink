@@ -1,0 +1,422 @@
+{
+  "ownerId": "10000000-0000-4000-8000-000000000001",
+  "key": "40000000-0000-4000-8000-000000000001",
+  "cards": [
+    "10000000-0000-4000-8000-000000000101",
+    "10000000-0000-4000-8000-000000000102",
+    "10000000-0000-4000-8000-000000000103"
+  ],
+  "course": {
+    "schemaVersion": "pinpop-saved-place-course.v1",
+    "courseId": "20000000-0000-4000-8000-000000000001",
+    "name": "성수 / 카페 ☕",
+    "revision": 2,
+    "stops": [
+      {
+        "ordinal": 0,
+        "cardId": "10000000-0000-4000-8000-000000000101",
+        "availability": "ACTIVE",
+        "place": {
+          "displayName": "합성 카페",
+          "address": {
+            "kind": "KAKAO",
+            "displayLabel": "서울 합성로 1",
+            "road": "서울 합성로 1",
+            "lot": "서울 합성동 1"
+          },
+          "category": {
+            "displayLabel": "카페",
+            "name": "음식점 > 카페",
+            "groupCode": "CE7",
+            "groupName": "카페"
+          },
+          "thumbnail": {
+            "kind": "SOURCE_PREVIEW",
+            "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "cardId": "10000000-0000-4000-8000-000000000102",
+        "availability": "ACTIVE",
+        "place": {
+          "displayName": "직접 정한 장소",
+          "address": {
+            "kind": "USER_CONFIRMED",
+            "displayLabel": "서울 합성 주소"
+          },
+          "category": {
+            "displayLabel": null,
+            "name": null,
+            "groupCode": null,
+            "groupName": null
+          },
+          "thumbnail": null
+        }
+      },
+      {
+        "ordinal": 2,
+        "cardId": "10000000-0000-4000-8000-000000000103",
+        "availability": "REMOVED",
+        "place": null
+      }
+    ],
+    "linkedScheduleCount": 4,
+    "canSchedule": false,
+    "createdAt": "2026-10-01T01:02:03.123456Z",
+    "updatedAt": "2026-10-02T01:02:03.123456Z"
+  },
+  "courses": {
+    "schemaVersion": "pinpop-saved-place-courses.v1",
+    "items": [
+      {
+        "courseId": "20000000-0000-4000-8000-000000000001",
+        "name": "성수 / 카페 ☕",
+        "revision": 2,
+        "stopCount": 3,
+        "hasRemovedStops": true,
+        "linkedScheduleCount": 4,
+        "representativeThumbnail": {
+          "kind": "SOURCE_PREVIEW",
+          "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+        },
+        "updatedAt": "2026-10-02T01:02:03.123456Z"
+      }
+    ],
+    "page": {
+      "limit": 20,
+      "nextCursor": null
+    }
+  },
+  "schedules": {
+    "schemaVersion": "pinpop-saved-place-schedules.v1",
+    "plannedForDate": "2026-10-09",
+    "timeZone": "Asia/Seoul",
+    "items": [
+      {
+        "schemaVersion": "pinpop-saved-place-schedule.v1",
+        "scheduleId": "30000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "plannedForDate": "2026-10-09",
+        "startTime": "00:00",
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "pinpop-saved-place-course.v1",
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "name": "성수 / 카페 ☕",
+          "revision": 2,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "10000000-0000-4000-8000-000000000101",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "합성 카페",
+                "address": {
+                  "kind": "KAKAO",
+                  "displayLabel": "서울 합성로 1",
+                  "road": "서울 합성로 1",
+                  "lot": "서울 합성동 1"
+                },
+                "category": {
+                  "displayLabel": "카페",
+                  "name": "음식점 > 카페",
+                  "groupCode": "CE7",
+                  "groupName": "카페"
+                },
+                "thumbnail": {
+                  "kind": "SOURCE_PREVIEW",
+                  "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+                }
+              }
+            },
+            {
+              "ordinal": 1,
+              "cardId": "10000000-0000-4000-8000-000000000102",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "직접 정한 장소",
+                "address": {
+                  "kind": "USER_CONFIRMED",
+                  "displayLabel": "서울 합성 주소"
+                },
+                "category": {
+                  "displayLabel": null,
+                  "name": null,
+                  "groupCode": null,
+                  "groupName": null
+                },
+                "thumbnail": null
+              }
+            },
+            {
+              "ordinal": 2,
+              "cardId": "10000000-0000-4000-8000-000000000103",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 4,
+          "canSchedule": false,
+          "createdAt": "2026-10-01T01:02:03.123456Z",
+          "updatedAt": "2026-10-02T01:02:03.123456Z"
+        },
+        "createdAt": "2026-10-01T01:02:03.123456Z",
+        "updatedAt": "2026-10-02T01:02:03.123456Z"
+      },
+      {
+        "schemaVersion": "pinpop-saved-place-schedule.v1",
+        "scheduleId": "30000000-0000-4000-8000-000000000002",
+        "revision": 1,
+        "plannedForDate": "2026-10-09",
+        "startTime": "00:00",
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "pinpop-saved-place-course.v1",
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "name": "성수 / 카페 ☕",
+          "revision": 2,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "10000000-0000-4000-8000-000000000101",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "합성 카페",
+                "address": {
+                  "kind": "KAKAO",
+                  "displayLabel": "서울 합성로 1",
+                  "road": "서울 합성로 1",
+                  "lot": "서울 합성동 1"
+                },
+                "category": {
+                  "displayLabel": "카페",
+                  "name": "음식점 > 카페",
+                  "groupCode": "CE7",
+                  "groupName": "카페"
+                },
+                "thumbnail": {
+                  "kind": "SOURCE_PREVIEW",
+                  "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+                }
+              }
+            },
+            {
+              "ordinal": 1,
+              "cardId": "10000000-0000-4000-8000-000000000102",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "직접 정한 장소",
+                "address": {
+                  "kind": "USER_CONFIRMED",
+                  "displayLabel": "서울 합성 주소"
+                },
+                "category": {
+                  "displayLabel": null,
+                  "name": null,
+                  "groupCode": null,
+                  "groupName": null
+                },
+                "thumbnail": null
+              }
+            },
+            {
+              "ordinal": 2,
+              "cardId": "10000000-0000-4000-8000-000000000103",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 4,
+          "canSchedule": false,
+          "createdAt": "2026-10-01T01:02:03.123456Z",
+          "updatedAt": "2026-10-02T01:02:03.123456Z"
+        },
+        "createdAt": "2026-10-01T01:02:03.123456Z",
+        "updatedAt": "2026-10-02T01:02:03.123456Z"
+      },
+      {
+        "schemaVersion": "pinpop-saved-place-schedule.v1",
+        "scheduleId": "30000000-0000-4000-8000-000000000003",
+        "revision": 1,
+        "plannedForDate": "2026-10-09",
+        "startTime": null,
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "pinpop-saved-place-course.v1",
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "name": "성수 / 카페 ☕",
+          "revision": 2,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "10000000-0000-4000-8000-000000000101",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "합성 카페",
+                "address": {
+                  "kind": "KAKAO",
+                  "displayLabel": "서울 합성로 1",
+                  "road": "서울 합성로 1",
+                  "lot": "서울 합성동 1"
+                },
+                "category": {
+                  "displayLabel": "카페",
+                  "name": "음식점 > 카페",
+                  "groupCode": "CE7",
+                  "groupName": "카페"
+                },
+                "thumbnail": {
+                  "kind": "SOURCE_PREVIEW",
+                  "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+                }
+              }
+            },
+            {
+              "ordinal": 1,
+              "cardId": "10000000-0000-4000-8000-000000000102",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "직접 정한 장소",
+                "address": {
+                  "kind": "USER_CONFIRMED",
+                  "displayLabel": "서울 합성 주소"
+                },
+                "category": {
+                  "displayLabel": null,
+                  "name": null,
+                  "groupCode": null,
+                  "groupName": null
+                },
+                "thumbnail": null
+              }
+            },
+            {
+              "ordinal": 2,
+              "cardId": "10000000-0000-4000-8000-000000000103",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 4,
+          "canSchedule": false,
+          "createdAt": "2026-10-01T01:02:03.123456Z",
+          "updatedAt": "2026-10-02T01:02:03.123456Z"
+        },
+        "createdAt": "2026-10-01T01:02:03.123456Z",
+        "updatedAt": "2026-10-02T01:02:03.123456Z"
+      },
+      {
+        "schemaVersion": "pinpop-saved-place-schedule.v1",
+        "scheduleId": "30000000-0000-4000-8000-000000000004",
+        "revision": 1,
+        "plannedForDate": "2026-10-09",
+        "startTime": null,
+        "timeZone": "Asia/Seoul",
+        "course": {
+          "schemaVersion": "pinpop-saved-place-course.v1",
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "name": "성수 / 카페 ☕",
+          "revision": 2,
+          "stops": [
+            {
+              "ordinal": 0,
+              "cardId": "10000000-0000-4000-8000-000000000101",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "합성 카페",
+                "address": {
+                  "kind": "KAKAO",
+                  "displayLabel": "서울 합성로 1",
+                  "road": "서울 합성로 1",
+                  "lot": "서울 합성동 1"
+                },
+                "category": {
+                  "displayLabel": "카페",
+                  "name": "음식점 > 카페",
+                  "groupCode": "CE7",
+                  "groupName": "카페"
+                },
+                "thumbnail": {
+                  "kind": "SOURCE_PREVIEW",
+                  "url": "https://scontent.example.cdninstagram.com/picture.jpg?mode=a%2Fb"
+                }
+              }
+            },
+            {
+              "ordinal": 1,
+              "cardId": "10000000-0000-4000-8000-000000000102",
+              "availability": "ACTIVE",
+              "place": {
+                "displayName": "직접 정한 장소",
+                "address": {
+                  "kind": "USER_CONFIRMED",
+                  "displayLabel": "서울 합성 주소"
+                },
+                "category": {
+                  "displayLabel": null,
+                  "name": null,
+                  "groupCode": null,
+                  "groupName": null
+                },
+                "thumbnail": null
+              }
+            },
+            {
+              "ordinal": 2,
+              "cardId": "10000000-0000-4000-8000-000000000103",
+              "availability": "REMOVED",
+              "place": null
+            }
+          ],
+          "linkedScheduleCount": 4,
+          "canSchedule": false,
+          "createdAt": "2026-10-01T01:02:03.123456Z",
+          "updatedAt": "2026-10-02T01:02:03.123456Z"
+        },
+        "createdAt": "2026-10-01T01:02:03.123456Z",
+        "updatedAt": "2026-10-02T01:02:03.123456Z"
+      }
+    ],
+    "page": {
+      "limit": 20,
+      "nextCursor": null
+    }
+  },
+  "calendar": {
+    "schemaVersion": "pinpop-saved-place-schedule-calendar.v1",
+    "timeZone": "Asia/Seoul",
+    "weekStart": "2026-10-05",
+    "days": [
+      {
+        "date": "2026-10-05",
+        "scheduleCount": 0
+      },
+      {
+        "date": "2026-10-06",
+        "scheduleCount": 0
+      },
+      {
+        "date": "2026-10-07",
+        "scheduleCount": 0
+      },
+      {
+        "date": "2026-10-08",
+        "scheduleCount": 0
+      },
+      {
+        "date": "2026-10-09",
+        "scheduleCount": 4
+      },
+      {
+        "date": "2026-10-10",
+        "scheduleCount": 0
+      },
+      {
+        "date": "2026-10-11",
+        "scheduleCount": 0
+      }
+    ]
+  }
+}

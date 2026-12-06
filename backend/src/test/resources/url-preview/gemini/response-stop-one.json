@@ -1,0 +1,21 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"places\":[{\"placeName\":{\"value\":\"카페 무브먼트\",\"evidenceQuote\":\"카페 무브먼트\"},\"address\":{\"value\":\"서울 성동구\",\"evidenceQuote\":\"서울 성동구\"},\"businessHours\":{\"value\":null,\"evidenceQuote\":null},\"description\":{\"value\":null,\"evidenceQuote\":null}}]}"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 41,
+    "candidatesTokenCount": 28,
+    "totalTokenCount": 69,
+    "thoughtsTokenCount": 3
+  }
+}

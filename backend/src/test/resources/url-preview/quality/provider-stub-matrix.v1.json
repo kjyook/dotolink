@@ -1,0 +1,248 @@
+{
+  "version": "provider-stub-matrix.v1",
+  "networkPolicy": "LOOPBACK_ONLY",
+  "liveCallCount": 0,
+  "coverageRule": "Every case names the offline test method that executes its hard gate. ProviderQualityMatrixTest resolves each reference reflectively, so deleting or renaming a covering test turns this manifest red instead of leaving a silently uncovered gate.",
+  "cases": [
+    {
+      "id": "preflight-disabled",
+      "area": "preflight",
+      "hardGate": "ZERO_PROVIDER_CALLS",
+      "coveredBy": "com.pinpop.extraction.application.ExtractionPreviewServiceTest#preflightRejectsBeforeEitherProvider"
+    },
+    {
+      "id": "preflight-missing-secret",
+      "area": "preflight",
+      "hardGate": "ZERO_PROVIDER_CALLS",
+      "coveredBy": "com.pinpop.extraction.config.ProviderPreflightTest#requiresNumericBuildAndBothServerOnlySecrets"
+    },
+    {
+      "id": "preflight-cap-zero",
+      "area": "cost",
+      "hardGate": "CAP_REJECTED",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#preflightRejectsInvalidCapsAndNeverExposesCredentials"
+    },
+    {
+      "id": "preflight-cap-over-005",
+      "area": "cost",
+      "hardGate": "CAP_REJECTED",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#preflightRejectsInvalidCapsAndNeverExposesCredentials"
+    },
+    {
+      "id": "apify-cap-provider-rejection",
+      "area": "cost",
+      "hardGate": "NO_RETRY",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#mapsClearCreateRejectionWithoutCleanupOrRetry"
+    },
+    {
+      "id": "apify-cap-response-drift",
+      "area": "cost",
+      "hardGate": "RESULT_REJECTED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsBuildCostAndRestartInvariantDriftThenCleansTheKnownRun"
+    },
+    {
+      "id": "apify-restart-option-false",
+      "area": "restart",
+      "hardGate": "EXACT_REQUEST",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#apifyStubExercisesExactCapRestartRouteBindingCleanupAndAccessFailClosed"
+    },
+    {
+      "id": "apify-restart-count-nonzero",
+      "area": "restart",
+      "hardGate": "RESULT_REJECTED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsBuildCostAndRestartInvariantDriftThenCleansTheKnownRun"
+    },
+    {
+      "id": "apify-build-mismatch",
+      "area": "build",
+      "hardGate": "RESULT_REJECTED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsBuildCostAndRestartInvariantDriftThenCleansTheKnownRun"
+    },
+    {
+      "id": "apify-reels-outbound-alias",
+      "area": "route",
+      "hardGate": "PUBLIC_ROUTE_PRESERVED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#aliasesOnlyReelsOutboundWhilePreservingPublicCanonicalSourceAndClipsType"
+    },
+    {
+      "id": "apify-clips-on-p",
+      "area": "resolved-type",
+      "hardGate": "REEL",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#apifyStubExercisesExactCapRestartRouteBindingCleanupAndAccessFailClosed"
+    },
+    {
+      "id": "apify-route-neutral-p",
+      "area": "resolved-type",
+      "hardGate": "UNKNOWN",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#apifyStubExercisesExactCapRestartRouteBindingCleanupAndAccessFailClosed"
+    },
+    {
+      "id": "apify-undocumented-access",
+      "area": "access",
+      "hardGate": "FAIL_CLOSED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#failsClosedForEmptyFanoutMalformedAndUndocumentedProviderSignals"
+    },
+    {
+      "id": "apify-carousel-query",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-empty-dataset",
+      "area": "binding",
+      "hardGate": "RESULT_EMPTY",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#failsClosedForEmptyFanoutMalformedAndUndocumentedProviderSignals"
+    },
+    {
+      "id": "apify-fanout-dataset",
+      "area": "binding",
+      "hardGate": "RESULT_FANOUT",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#failsClosedForEmptyFanoutMalformedAndUndocumentedProviderSignals"
+    },
+    {
+      "id": "apify-wrong-scheme",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-wrong-host",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-wrong-port",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-userinfo",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-wrong-path",
+      "area": "binding",
+      "hardGate": "TARGET_MISMATCH",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#rejectsEveryReturnedUrlIdentityEscape"
+    },
+    {
+      "id": "apify-timeout-abort-terminal",
+      "area": "cleanup",
+      "hardGate": "BOUNDED_ABORT_POLL",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#doesNotStartDatasetReadAfterTheAcquisitionDeadline"
+    },
+    {
+      "id": "apify-delete-retry",
+      "area": "cleanup",
+      "hardGate": "ONE_RETRY_PER_TARGET",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#retriesOnlyFailedDeleteOnceAndAcceptsAuthenticatedStorageRecordNotFound"
+    },
+    {
+      "id": "apify-terminal-unconfirmed",
+      "area": "cleanup",
+      "hardGate": "CLEANUP_FAILED",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#terminalUnconfirmedProducesDistinctCleanupReasonAndAttemptsKnownStorages"
+    },
+    {
+      "id": "apify-run-id-unknown",
+      "area": "cleanup",
+      "hardGate": "NO_CREATE_RETRY",
+      "coveredBy": "com.pinpop.extraction.provider.apify.ApifyClientTest#runIdUnknownIsNeverRetriedAndCleanupIsUnconfirmed"
+    },
+    {
+      "id": "apify-cancellation",
+      "area": "cleanup",
+      "hardGate": "CLEANUP_THEN_RELEASE",
+      "coveredBy": "com.pinpop.extraction.application.ExtractionPreviewServiceTest#asyncRequestCancellationInterruptsProviderAndSkipsExtraction"
+    },
+    {
+      "id": "gemini-caption-missing",
+      "area": "call-count",
+      "hardGate": "ZERO_GEMINI_CALLS",
+      "coveredBy": "com.pinpop.extraction.application.ExtractionPreviewServiceTest#acquisitionCleanupAndCaptionGatesKeepExtractionAtZeroCalls"
+    },
+    {
+      "id": "gemini-safety",
+      "area": "response",
+      "hardGate": "SAFETY_BLOCKED",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#mapsSafetyOutputLimitInvalidJsonFanoutAndUnknownFinishWithoutRepair"
+    },
+    {
+      "id": "gemini-output-limit",
+      "area": "response",
+      "hardGate": "NO_REPAIR",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#mapsSafetyOutputLimitInvalidJsonFanoutAndUnknownFinishWithoutRepair"
+    },
+    {
+      "id": "gemini-invalid-json",
+      "area": "response",
+      "hardGate": "INVALID_OUTPUT",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#outerAndModelTrailingDocumentsAreInvalidJson"
+    },
+    {
+      "id": "gemini-schema-drift",
+      "area": "response",
+      "hardGate": "INVALID_OUTPUT",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#validJsonWithMissingOrUnknownSchemaFieldsIsSchemaMismatch"
+    },
+    {
+      "id": "gemini-exact-ten",
+      "area": "candidate-count",
+      "hardGate": "LIMIT_WARNING",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#exactTenRawCandidatesKeepLimitWarningAfterValidationRemovesThem"
+    },
+    {
+      "id": "gemini-eleven",
+      "area": "candidate-count",
+      "hardGate": "SCHEMA_REJECTION",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.QualityCorpusTest#rejectsTheElevenCandidateAndEvidenceDriftBoundariesWithoutNetwork"
+    },
+    {
+      "id": "gemini-evidence-mismatch",
+      "area": "evidence",
+      "hardGate": "NULL_OR_REJECT",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#mismatchedFieldIsNulledAndPartialWhileAllNullCandidatesAreRemoved"
+    },
+    {
+      "id": "gemini-no-candidate",
+      "area": "evidence",
+      "hardGate": "NO_CANDIDATE",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#supportsZeroFiveAndTenCandidatesInSourceOrder"
+    },
+    {
+      "id": "gemini-response-cap",
+      "area": "response",
+      "hardGate": "BODY_REJECTED",
+      "coveredBy": "com.pinpop.extraction.provider.gemini.GeminiClientTest#mapsRateLimitUpstreamAndBothResponseCapPathsWithoutLeakingProviderText"
+    },
+    {
+      "id": "network-deny-apify",
+      "area": "network",
+      "hardGate": "NO_DNS_OR_SOCKET",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#networkDenyGuardsBlockProductionBeforeDelegateDnsOrSocket"
+    },
+    {
+      "id": "network-deny-gemini",
+      "area": "network",
+      "hardGate": "NO_DNS_OR_SOCKET",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#networkDenyGuardsBlockProductionBeforeDelegateDnsOrSocket"
+    },
+    {
+      "id": "redaction-provider-secret",
+      "area": "redaction",
+      "hardGate": "SANITIZED_ONLY",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#preflightRejectsInvalidCapsAndNeverExposesCredentials"
+    },
+    {
+      "id": "redaction-caption-payload",
+      "area": "redaction",
+      "hardGate": "SANITIZED_ONLY",
+      "coveredBy": "com.pinpop.extraction.quality.ProviderQualityMatrixTest#geminiStubMapsResponsesOnceAndKeepsRequestAndResultSanitized"
+    }
+  ]
+}

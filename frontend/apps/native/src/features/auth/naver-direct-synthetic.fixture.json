@@ -1,0 +1,980 @@
+{
+  "detail": {
+    "schemaVersion": "saved-place-detail.neutral.v2",
+    "origin": "NAVER",
+    "sourceInformation": null,
+    "detail": {
+      "card": {
+        "id": "593b1b49-bd68-49af-bc08-394023461018",
+        "relationship": "OWNED",
+        "storageState": "ACTIVE",
+        "savedAt": "2026-10-16T15:48:29.104116Z",
+        "lastSavedAt": "2026-10-16T15:48:29.104116Z",
+        "updatedAt": "2026-10-16T15:48:29.104116Z",
+        "revision": 1
+      },
+      "place": {
+        "cardId": "593b1b49-bd68-49af-bc08-394023461018",
+        "placeId": "87fba49a-811d-502b-9a81-0b84c4f77e6b",
+        "dataEpoch": "fbd5c34c-dd45-4980-bd52-dcf1e33b0f10",
+        "origin": "NAVER",
+        "identityStatus": "CONFIRMED",
+        "rewardGroupId": "6433abb7-91fc-4374-ad9e-562acf5dab0b",
+        "visitAvailability": "ELIGIBLE",
+        "name": "다 상점",
+        "roadAddress": "서울특별시 중구 세종대로 1",
+        "lotAddress": "서울 중구 태평로1가 1",
+        "providerCategoryRaw": "생활>문구",
+        "category": {
+          "name": "생활>문구",
+          "groupCode": null,
+          "groupName": null
+        },
+        "libraryCategory": "OTHER",
+        "displayCategoryLabel": "문구",
+        "categoryPolicyVersion": "saved-place-library-category.v2",
+        "location": {
+          "longitude": "126.987388200000000",
+          "latitude": "37.566610300000000"
+        },
+        "coordinateKind": "NAVER_POI",
+        "mapAction": {
+          "provider": "NAVER",
+          "mode": "SEARCH",
+          "url": "https://map.naver.com/p/search/%EB%8B%A4%20%EC%83%81%EC%A0%90%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C%201",
+          "provenance": "NAME_ADDRESS"
+        },
+        "revision": 1,
+        "identityScheme": "NAVER_LOCAL_PUBLIC_V1"
+      },
+      "sources": {
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "id": "70000000-0000-4000-8000-000000000001",
+            "platform": "PINPOP_MAP",
+            "url": null,
+            "comparison": null
+          }
+        ]
+      },
+      "enrichment": {
+        "status": "NOT_AVAILABLE",
+        "reason": "ENRICHMENT_ABSENT"
+      },
+      "placeEnrichment": null,
+      "mapFirstEnrichment": null
+    }
+  },
+  "graph": {
+    "ready": {
+      "status": "READY",
+      "policyVersion": "naver-direct-enrichment.v1",
+      "researchedAt": "2026-10-17T00:00:00Z",
+      "reason": null,
+      "fields": {
+        "MENU": {
+          "applicability": "NOT_APPLICABLE",
+          "status": "NOT_APPLICABLE",
+          "factIds": []
+        },
+        "PRICE": {
+          "applicability": "NOT_APPLICABLE",
+          "status": "NOT_APPLICABLE",
+          "factIds": []
+        },
+        "PARKING": {
+          "applicability": "APPLICABLE",
+          "status": "PRESENT",
+          "factIds": [
+            "20000000-0000-4000-8000-000000000001"
+          ]
+        },
+        "BUSINESS_HOURS": {
+          "applicability": "APPLICABLE",
+          "status": "PRESENT",
+          "factIds": [
+            "20000000-0000-4000-8000-000000000002"
+          ]
+        }
+      },
+      "facts": [
+        {
+          "id": "20000000-0000-4000-8000-000000000001",
+          "field": "PARKING",
+          "value": "주차 불가",
+          "citationIds": [
+            "10000000-0000-4000-8000-000000000001"
+          ]
+        },
+        {
+          "id": "20000000-0000-4000-8000-000000000002",
+          "field": "BUSINESS_HOURS",
+          "value": "매일 10:00–18:00",
+          "citationIds": [
+            "10000000-0000-4000-8000-000000000001"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "10000000-0000-4000-8000-000000000001",
+          "sourceKind": "NAVER_PLACE_OBSERVATION",
+          "retrievalMethod": "NAVER_DIRECT_HTTP",
+          "sourceOrigin": "https://m.place.naver.com",
+          "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observedAt": "2026-10-17T00:00:00Z",
+          "publishedAt": null
+        }
+      ],
+      "keywords": [
+        {
+          "id": "30000000-0000-4000-8000-000000000001",
+          "text": "여유로운 공간",
+          "citationIds": [
+            "10000000-0000-4000-8000-000000000001"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "warnings": [],
+      "description": null
+    },
+    "valid": [
+      {
+        "name": "PENDING",
+        "result": {
+          "status": "PENDING",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": null,
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "PROCESSING",
+        "result": {
+          "status": "PROCESSING",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": null,
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "RETRY_WAIT",
+        "result": {
+          "status": "RETRY_WAIT",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": null,
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "PARTIAL",
+        "result": {
+          "status": "PARTIAL",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "SOURCE_INCOMPLETE",
+          "fields": {
+            "MENU": {
+              "applicability": "NOT_APPLICABLE",
+              "status": "NOT_APPLICABLE",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "NOT_APPLICABLE",
+              "status": "NOT_APPLICABLE",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "APPLICABLE",
+              "status": "PARTIAL",
+              "factIds": [
+                "20000000-0000-4000-8000-000000000001"
+              ]
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "APPLICABLE",
+              "status": "PRESENT",
+              "factIds": [
+                "20000000-0000-4000-8000-000000000002"
+              ]
+            }
+          },
+          "facts": [
+            {
+              "id": "20000000-0000-4000-8000-000000000001",
+              "field": "PARKING",
+              "value": "주차 불가",
+              "citationIds": [
+                "10000000-0000-4000-8000-000000000001"
+              ]
+            },
+            {
+              "id": "20000000-0000-4000-8000-000000000002",
+              "field": "BUSINESS_HOURS",
+              "value": "매일 10:00–18:00",
+              "citationIds": [
+                "10000000-0000-4000-8000-000000000001"
+              ]
+            }
+          ],
+          "citations": [
+            {
+              "id": "10000000-0000-4000-8000-000000000001",
+              "sourceKind": "NAVER_PLACE_OBSERVATION",
+              "retrievalMethod": "NAVER_DIRECT_HTTP",
+              "sourceOrigin": "https://m.place.naver.com",
+              "pageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "observedAt": "2026-10-17T00:00:00Z",
+              "publishedAt": null
+            }
+          ],
+          "keywords": [
+            {
+              "id": "30000000-0000-4000-8000-000000000001",
+              "text": "여유로운 공간",
+              "citationIds": [
+                "10000000-0000-4000-8000-000000000001"
+              ]
+            }
+          ],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED SOURCE_INCOMPLETE",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "SOURCE_INCOMPLETE",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED IDENTITY_UNVERIFIED",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "IDENTITY_UNVERIFIED",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED ACCESS_BLOCKED",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "ACCESS_BLOCKED",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED PROVIDER_UNAVAILABLE",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "PROVIDER_UNAVAILABLE",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED BUDGET_EXHAUSTED",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "BUDGET_EXHAUSTED",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED ATTEMPT_EXHAUSTED",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "ATTEMPT_EXHAUSTED",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED DEADLINE",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "DEADLINE",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "FAILED INTERNAL_FAILURE",
+        "result": {
+          "status": "FAILED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": "2026-10-17T00:00:00Z",
+          "reason": "INTERNAL_FAILURE",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "SKIPPED STALE_TARGET",
+        "result": {
+          "status": "SKIPPED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": "STALE_TARGET",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "SKIPPED CAPABILITY_EXPIRED",
+        "result": {
+          "status": "SKIPPED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": "CAPABILITY_EXPIRED",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      },
+      {
+        "name": "SKIPPED OWNER_INACTIVE",
+        "result": {
+          "status": "SKIPPED",
+          "policyVersion": "naver-direct-enrichment.v1",
+          "researchedAt": null,
+          "reason": "OWNER_INACTIVE",
+          "fields": {
+            "MENU": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PRICE": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "PARKING": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            },
+            "BUSINESS_HOURS": {
+              "applicability": "UNKNOWN",
+              "status": "UNKNOWN",
+              "factIds": []
+            }
+          },
+          "facts": [],
+          "citations": [],
+          "keywords": [],
+          "conflicts": [],
+          "warnings": [],
+          "description": null
+        }
+      }
+    ]
+  },
+  "library": {
+    "schemaVersion": "saved-place-library.neutral.v2",
+    "dataEpoch": "fbd5c34c-dd45-4980-bd52-dcf1e33b0f10",
+    "query": {
+      "category": "ALL",
+      "execution": "ALL",
+      "sort": "RECENT",
+      "favoriteOnly": false,
+      "timeZone": "Asia/Seoul",
+      "weekStart": "2026-10-12",
+      "weekEndExclusive": "2026-10-19",
+      "regionCode": null
+    },
+    "library": {
+      "activeTotal": 3
+    },
+    "counts": {
+      "total": 3,
+      "pending": 3,
+      "thisWeek": 0,
+      "visited": 0
+    },
+    "items": [
+      {
+        "cardId": "593b1b49-bd68-49af-bc08-394023461018",
+        "origin": "NAVER",
+        "displayName": "다 상점",
+        "region": {
+          "status": "AVAILABLE",
+          "code": "SEOUL",
+          "label": "서울",
+          "reason": null
+        },
+        "address": {
+          "kind": "NAVER",
+          "displayLabel": "서울특별시 중구 세종대로 1",
+          "road": "서울특별시 중구 세종대로 1",
+          "lot": "서울 중구 태평로1가 1"
+        },
+        "category": {
+          "displayLabel": "생활>문구",
+          "name": "생활>문구",
+          "groupCode": null,
+          "groupName": null
+        },
+        "lastSavedAt": "2026-10-16T15:48:29.104116Z",
+        "thumbnail": null,
+        "libraryCategory": "OTHER",
+        "displayCategoryLabel": "문구",
+        "displayKeywords": [],
+        "executionStatus": "PENDING",
+        "visitCount": 0,
+        "lastVisitedAt": null,
+        "nextPlannedForDate": null,
+        "favorite": false,
+        "keywordCount": 0,
+        "hasAdditionalKeywords": false,
+        "revision": 1,
+        "place": {
+          "cardId": "593b1b49-bd68-49af-bc08-394023461018",
+          "placeId": "87fba49a-811d-502b-9a81-0b84c4f77e6b",
+          "dataEpoch": "fbd5c34c-dd45-4980-bd52-dcf1e33b0f10",
+          "origin": "NAVER",
+          "identityStatus": "CONFIRMED",
+          "rewardGroupId": "6433abb7-91fc-4374-ad9e-562acf5dab0b",
+          "visitAvailability": "ELIGIBLE",
+          "name": "다 상점",
+          "roadAddress": "서울특별시 중구 세종대로 1",
+          "lotAddress": "서울 중구 태평로1가 1",
+          "providerCategoryRaw": "생활>문구",
+          "category": {
+            "name": "생활>문구",
+            "groupCode": null,
+            "groupName": null
+          },
+          "libraryCategory": "OTHER",
+          "displayCategoryLabel": "문구",
+          "categoryPolicyVersion": "saved-place-library-category.v2",
+          "location": {
+            "longitude": "126.987388200000000",
+            "latitude": "37.566610300000000"
+          },
+          "coordinateKind": "NAVER_POI",
+          "mapAction": {
+            "provider": "NAVER",
+            "mode": "SEARCH",
+            "url": "https://map.naver.com/p/search/%EB%8B%A4%20%EC%83%81%EC%A0%90%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C%201",
+            "provenance": "NAME_ADDRESS"
+          },
+          "revision": 1,
+          "identityScheme": "NAVER_LOCAL_PUBLIC_V1"
+        }
+      },
+      {
+        "cardId": "1b39ed5b-8f1b-4ecc-9fa8-736b911f8b10",
+        "origin": "NAVER",
+        "displayName": "나 식당",
+        "region": {
+          "status": "AVAILABLE",
+          "code": "SEOUL",
+          "label": "서울",
+          "reason": null
+        },
+        "address": {
+          "kind": "NAVER",
+          "displayLabel": "서울특별시 중구 세종대로 1",
+          "road": "서울특별시 중구 세종대로 1",
+          "lot": "서울 중구 태평로1가 1"
+        },
+        "category": {
+          "displayLabel": "음식점>한식",
+          "name": "음식점>한식",
+          "groupCode": null,
+          "groupName": null
+        },
+        "lastSavedAt": "2026-10-16T15:48:28.864350Z",
+        "thumbnail": null,
+        "libraryCategory": "FOOD",
+        "displayCategoryLabel": "한식",
+        "displayKeywords": [],
+        "executionStatus": "PENDING",
+        "visitCount": 0,
+        "lastVisitedAt": null,
+        "nextPlannedForDate": null,
+        "favorite": false,
+        "keywordCount": 0,
+        "hasAdditionalKeywords": false,
+        "revision": 1,
+        "place": {
+          "cardId": "1b39ed5b-8f1b-4ecc-9fa8-736b911f8b10",
+          "placeId": "7ae5fa7d-ad53-556d-8552-220832b7c6f2",
+          "dataEpoch": "fbd5c34c-dd45-4980-bd52-dcf1e33b0f10",
+          "origin": "NAVER",
+          "identityStatus": "CONFIRMED",
+          "rewardGroupId": "4dd7a10b-5081-4e84-9714-4b587c0941bf",
+          "visitAvailability": "ELIGIBLE",
+          "name": "나 식당",
+          "roadAddress": "서울특별시 중구 세종대로 1",
+          "lotAddress": "서울 중구 태평로1가 1",
+          "providerCategoryRaw": "음식점>한식",
+          "category": {
+            "name": "음식점>한식",
+            "groupCode": null,
+            "groupName": null
+          },
+          "libraryCategory": "FOOD",
+          "displayCategoryLabel": "한식",
+          "categoryPolicyVersion": "saved-place-library-category.v2",
+          "location": {
+            "longitude": "126.987388200000000",
+            "latitude": "37.566610300000000"
+          },
+          "coordinateKind": "NAVER_POI",
+          "mapAction": {
+            "provider": "NAVER",
+            "mode": "SEARCH",
+            "url": "https://map.naver.com/p/search/%EB%82%98%20%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C%201",
+            "provenance": "NAME_ADDRESS"
+          },
+          "revision": 1,
+          "identityScheme": "NAVER_LOCAL_PUBLIC_V1"
+        }
+      },
+      {
+        "cardId": "71b2c170-2de4-4fba-a44f-4f2e5b821b4a",
+        "origin": "NAVER",
+        "displayName": "가 카페",
+        "region": {
+          "status": "AVAILABLE",
+          "code": "SEOUL",
+          "label": "서울",
+          "reason": null
+        },
+        "address": {
+          "kind": "NAVER",
+          "displayLabel": "서울특별시 중구 세종대로 1",
+          "road": "서울특별시 중구 세종대로 1",
+          "lot": "서울 중구 태평로1가 1"
+        },
+        "category": {
+          "displayLabel": "카페,디저트>카페",
+          "name": "카페,디저트>카페",
+          "groupCode": null,
+          "groupName": null
+        },
+        "lastSavedAt": "2026-10-16T15:48:28.724958Z",
+        "thumbnail": null,
+        "libraryCategory": "CAFE",
+        "displayCategoryLabel": "카페",
+        "displayKeywords": [],
+        "executionStatus": "PENDING",
+        "visitCount": 0,
+        "lastVisitedAt": null,
+        "nextPlannedForDate": null,
+        "favorite": false,
+        "keywordCount": 0,
+        "hasAdditionalKeywords": false,
+        "revision": 1,
+        "place": {
+          "cardId": "71b2c170-2de4-4fba-a44f-4f2e5b821b4a",
+          "placeId": "52754993-bf9c-5fb7-9f3c-44e6ad18faed",
+          "dataEpoch": "fbd5c34c-dd45-4980-bd52-dcf1e33b0f10",
+          "origin": "NAVER",
+          "identityStatus": "CONFIRMED",
+          "rewardGroupId": "97ff2163-8e21-4102-aeac-c70e7d3e78c9",
+          "visitAvailability": "ELIGIBLE",
+          "name": "가 카페",
+          "roadAddress": "서울특별시 중구 세종대로 1",
+          "lotAddress": "서울 중구 태평로1가 1",
+          "providerCategoryRaw": "카페,디저트>카페",
+          "category": {
+            "name": "카페,디저트>카페",
+            "groupCode": null,
+            "groupName": null
+          },
+          "libraryCategory": "CAFE",
+          "displayCategoryLabel": "카페",
+          "categoryPolicyVersion": "saved-place-library-category.v2",
+          "location": {
+            "longitude": "126.987388200000000",
+            "latitude": "37.566610300000000"
+          },
+          "coordinateKind": "NAVER_POI",
+          "mapAction": {
+            "provider": "NAVER",
+            "mode": "SEARCH",
+            "url": "https://map.naver.com/p/search/%EA%B0%80%20%EC%B9%B4%ED%8E%98%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C%201",
+            "provenance": "NAME_ADDRESS"
+          },
+          "revision": 1,
+          "identityScheme": "NAVER_LOCAL_PUBLIC_V1"
+        }
+      }
+    ],
+    "page": {
+      "limit": 20,
+      "nextCursor": null
+    }
+  }
+}

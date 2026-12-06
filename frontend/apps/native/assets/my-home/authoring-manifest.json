@@ -1,0 +1,685 @@
+{
+  "catalogVersion": "my-home-v1",
+  "status": "HISTORICAL_AUTHORING_LEDGER",
+  "sourceApproval": "User requested use of the supplied PinPop Figma references; no independent third-party license claim.",
+  "runtimeReady": false,
+  "items": [
+    {
+      "itemId": "body.acorn",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15595",
+        "imageHash": "8fcfcb1964b950b5b708159dcdee89ed3cd47099",
+        "sha256": "82f2e857befa4ad1604032049f223ed6e22bd6b32b123ce736d98776eff8bcc9"
+      },
+      "files": [
+        {
+          "path": "draft/body.acorn.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 188198,
+          "sha256": "e044b8f48d9186612af40d2cd936e4e7d715fe8cfcf67991f2be6eaed453f82b",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.acorn@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 548259,
+          "sha256": "8eb12867454be08ab7e431a791408d59b8ed0cfaf18af6e79493e42f3de97981",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.acorn.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 21156,
+          "sha256": "6abb13befe6dcec81220df7d00bb422a36025cb836a373a8b8b81e33a9f125f8",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.chestnut",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15599",
+        "imageHash": "73a1c74d3c2f3e9f41142ff3fd4fc47bf75d4b1f",
+        "sha256": "c0790defce0134d61938bfbf91fbe7c8e152c40c8d05b32330d9d52a71396d9e"
+      },
+      "files": [
+        {
+          "path": "draft/body.chestnut.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 205351,
+          "sha256": "66096547922970b15d630ed5424006d0dd39e235bb0c5dbfacae86385c28ecce",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.chestnut@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 668861,
+          "sha256": "a70451a559d18776adc24b151a968fde0b49d24e9a9fd661f37eecdaf600d0e5",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.chestnut.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 22617,
+          "sha256": "70b6a6608d857689bc758fa6a623676fc95910cf6d48d394c9f4f801a9bf720d",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.milk-cream",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15603",
+        "imageHash": "199328807fa94026a98ab04cee08c35ee183cf3c",
+        "sha256": "ee9e7a5d15f5c36b405068db39e246325f5cdf46d5b8d3162e18b5ea5e128508"
+      },
+      "files": [
+        {
+          "path": "draft/body.milk-cream.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 203718,
+          "sha256": "0c7966fbcf522aa11ed833850f099e9b5658c855a8d72ebedfc268ac16a16d0f",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.milk-cream@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 631959,
+          "sha256": "1a1afc3f2663bbb65891f6754663883ad58fc4ce347711394593596726f08617",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.milk-cream.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 21612,
+          "sha256": "a575d1e43f9109e673231389bc91a289f941da93431740d0542b363fcb34f95e",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.black-sesame",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15607",
+        "imageHash": "e2ec97cf3bfe5efcdc3c4778c557a564385d3499",
+        "sha256": "d7c15fa55b7f1d1b881316205f496508e6543e622e8b61cd6daabcc24da56eb4"
+      },
+      "files": [
+        {
+          "path": "draft/body.black-sesame.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 204807,
+          "sha256": "c00ba7e1b4e7c797e63d8d2c6e896203694233683e60fc466cb4a0b1b3663100",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.black-sesame@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 668987,
+          "sha256": "06d02b297e259d54321f0b5730c59c6a7744fb1579945c35b4bc5eaf102f3591",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.black-sesame.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 22625,
+          "sha256": "f9a3bded71ed39c223e96421de857ac60efee30d2700fbe36b0395a4411d14f2",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.cookie-patches",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15612",
+        "imageHash": "cd9ca621289c31168ece941a724650d084ef1a84",
+        "sha256": "35d9c4f1892a35d4ffc1e6cd777b0e373bd558cd3a0f5009a539c93b796a3e99"
+      },
+      "files": [
+        {
+          "path": "draft/body.cookie-patches.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 210678,
+          "sha256": "34a49233d9518ba31575b0caf35aa72988114caeee00370eb96094b5e722f2f0",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.cookie-patches@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 673082,
+          "sha256": "a083ea3c83cc3c91a8b57df8ea353bf611d9d060ef881622d670ad48ff37cdc2",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.cookie-patches.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 22972,
+          "sha256": "e91296b9947b4a3455e3ea99fa2ae90d6d8917baafb2d9c456250183ec7e7a83",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.honey-butter",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15616",
+        "imageHash": "81130a188c7771f65cba38bc64701b49b49df54a",
+        "sha256": "843911f07f7dd2f605c23e25385acffe16298166e768ba36817e62ebd39f738f"
+      },
+      "files": [
+        {
+          "path": "draft/body.honey-butter.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 209313,
+          "sha256": "07a3f05d5c90e7c9efc76a83a2b2bba5db4a75d8855003d1c4c2d11cf1bdc2e1",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.honey-butter@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 680028,
+          "sha256": "8b89c957a85973cdeae12ea263801a701788931a323c55b4b3e7eb63e82e32ea",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.honey-butter.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23113,
+          "sha256": "d92f9731bab4fdb8ae7954d613759ec23f9da920a4f7f73e276eb5f669627d7f",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.strawberry-milk",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15620",
+        "imageHash": "ea3b8b96eaf6f6ee17561dfa77a38c765ddfeb5f",
+        "sha256": "0b38b64e85282a44d64301ac7eebe136526cdb2e7dc43b8171e0ac665f57eb6b"
+      },
+      "files": [
+        {
+          "path": "draft/body.strawberry-milk.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 206048,
+          "sha256": "fd7beee6e06dc838a2f7cd5f09d15d11a8c9e0c05c42ee3e438c72ecf2a39ab5",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.strawberry-milk@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 660545,
+          "sha256": "839082c2798caa797a30daacdfd453c1d961add8eb7b2665135dd2b4bd01de3b",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.strawberry-milk.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 22556,
+          "sha256": "36a658692fbcb8582977447e77f2dffb12d911e35045e21a9416644a73f7fb0e",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.mint-choco",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15624",
+        "imageHash": "5421cc63c298bfbbd8d37ec7905840f12d7dfa99",
+        "sha256": "1f5f32525ccef9bd530cd5c4df9b93fb9426917e1e1a33626003befb2dddb3a4"
+      },
+      "files": [
+        {
+          "path": "draft/body.mint-choco.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 214109,
+          "sha256": "cbe1e62506d66f2e739c31bf6a9aa5976c8aa17dd73fdb3b09b90a03fdc02204",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.mint-choco@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 692541,
+          "sha256": "8922971cc06a08fc73420d1c79d37c74b234edb3058d6dead435e8595159d84c",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.mint-choco.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23985,
+          "sha256": "d2a3bc67a5cddcc77fee85c924df5c70c090fb3bf4ea3f53420b0ef7836869b2",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.blueberry",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15629",
+        "imageHash": "d9fa19bc1593fc094c196e42a821e86d4c8ef9da",
+        "sha256": "be1a83032325beaa3f903b55c310842a0bcaa86ebdd5d0e80711c1bf213c1c11"
+      },
+      "files": [
+        {
+          "path": "draft/body.blueberry.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 211026,
+          "sha256": "87e72eedf7ff2d8148b0cc728cbe43c49fc6aa17a4bc273b90bd018d55bde7a3",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.blueberry@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 694941,
+          "sha256": "7f9d3f31045e10bce7c2aa6022f4d689e193286c877b6e627e1e305456505b12",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.blueberry.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23186,
+          "sha256": "009669af3fd34da0e4b6aac4fcb94a91d8a0f51015a5cb9f3248b3cb6d0fb061",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.matcha-forest",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15633",
+        "imageHash": "4f13a6de342a9767e6b94fd2df18b1326c99ba54",
+        "sha256": "2df489b99064462f3ade086430280676290cf0f36123ae97ef51c9a89e5121a9"
+      },
+      "files": [
+        {
+          "path": "draft/body.matcha-forest.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 212152,
+          "sha256": "023300d715038fc5a32dbe46fa63402fe1115802531b56da45d1b567ed41126b",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.matcha-forest@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 682435,
+          "sha256": "33e02e3ddacaffd092d7255fc53878fb69c4a4e445e32fe6bddc9ee269fd9721",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.matcha-forest.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23901,
+          "sha256": "be8fd4e66902f323ce82eccd831051f1f126def6c3d4d3c3154251e871aed39d",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.autumn-maple",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15637",
+        "imageHash": "ed82f1d7e7b4ae4eca0778667411a95b7350dc6a",
+        "sha256": "ee0ff940e9d80fdaeb9c1dbd1f38b0a040528d48fd9ed092179fd3279743dff7"
+      },
+      "files": [
+        {
+          "path": "draft/body.autumn-maple.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 212820,
+          "sha256": "863175576b60a760d738c00c7cd29b980d9bf37eaa1d89177c534d6cb2cb8e88",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.autumn-maple@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 695450,
+          "sha256": "2ff882ec747b85375adce7514f58243a1cee552017eeb8d1a007d93f9ada577b",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.autumn-maple.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23873,
+          "sha256": "b7c0f5b3cbd1184576b38f594b10b09319d479bbbf1a37c137c06e152a254ec7",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "body.starry-night",
+      "reviewStatus": "PENDING",
+      "method": "Figma original; resize only, no masking",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3080:15641",
+        "imageHash": "0e30629127e81cd579ea0582a06025e4bfdccac8",
+        "sha256": "1bd867ac1b59d2fbc470ec1e90449b46fa37f9042b41d13f3586b856910b69c0"
+      },
+      "files": [
+        {
+          "path": "draft/body.starry-night.png",
+          "width": 512,
+          "height": 512,
+          "bytes": 212881,
+          "sha256": "bc3f009bedc7a1c3b691eda846113b101e6f36179198c799b29043bbd963fb7a",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.starry-night@2x.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 709228,
+          "sha256": "912e59cfc765e2b46925a3659fc4c002293442c0a01802659612cb8e265c938e",
+          "alphaRange": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "draft/body.starry-night.thumb.png",
+          "width": 128,
+          "height": 128,
+          "bytes": 23730,
+          "sha256": "be027814953046946d90b0ad4192465b8455017875e158acc34aa44932f48a33",
+          "alphaRange": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "theme.cozy",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "3a9589e7115adae5c89c243d84b506aa08e3233a40bb9af8a3ba3632424502b1"
+      },
+      "prompt": "Use case precise-object-edit / production illustration. Create the EMPTY ROOM background layer for this exact PinPop tree-hollow home illustration. Preserve the warm watercolor-flat cartoon style, thick warm purple outline, wooden cutaway rim, floor perspective, wall, window/curtains and noticeboard, and sprout on roof. Remove ALL movable objects: squirrel, bed/basket/blanket, lamp, plant/basket, bookshelf/books, rug, table/mug, cushion, chest. Reconstruct clean wood floor and blank wall behind them. Empty cozy room only, no animal or furniture. Full tree hollow perimeter in frame with generous transparent outside. Target 4:3 composition 1024x768 logical room, wide enough floor for five fixed furniture slots and central avatar. Match reference design, no text/checkerboard. RGBA transparent background outside the room, fully opaque clean illustration inside.",
+      "authoringFile": "authoring/theme.cozy.png"
+    },
+    {
+      "itemId": "furniture.bed",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "48a12dd926b6a27545d0487b5f7d8cee0c655de1cc4939c6bd0e5dbe9394f741"
+      },
+      "prompt": "Use case: background-extraction. Produce a single independent production furniture sprite for PinPop: the woven acorn basket bed at left, INCLUDING the cream cushion and soft sage green floral blanket draped inside. No other room elements. Extract/reconstruct the object as depicted in the reference. Preserve cozy storybook 2D style, warm dark-purple outline, soft colors, original perspective and contours. Complete any obscured areas naturally. Object only centered fully in a square image, generous even transparent padding, genuine alpha transparency around it. No other furniture, animal, floor, room, labels or shadows outside object. No checkerboard. The object must be independently movable in a 2D room.",
+      "authoringFile": "authoring/furniture.bed.png"
+    },
+    {
+      "itemId": "furniture.lamp",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "41b3330cc6a1691ed91b26db0f5121affed9eeecda2746ce3328794459d6d03f"
+      },
+      "prompt": "Use case: background-extraction. Produce a single independent production furniture sprite for PinPop: the tall acorn-cap floor lamp at right, INCLUDING entire wooden leaf stem, glowing bulb, golden cap shade, and round wooden base. No plant. Extract/reconstruct the object as depicted in the reference. Preserve cozy storybook 2D style, warm dark-purple outline, soft colors, original perspective and contours. Complete any obscured areas naturally. Object only centered fully in a square image, generous even transparent padding, genuine alpha transparency around it. No other furniture, animal, floor, room, labels or shadows outside object. No checkerboard. The object must be independently movable in a 2D room.",
+      "authoringFile": "authoring/furniture.lamp.png"
+    },
+    {
+      "itemId": "furniture.plant",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "aeb39cb4800ae6628e3f7ea4bb5513b1462d70c6112fe71e9d3e7191a6400263"
+      },
+      "prompt": "Use case: background-extraction. Produce a single independent production furniture sprite for PinPop: the potted broad-leaf green plant in a small woven acorn basket at far right. Include basket and leaves only, no lamp. Extract/reconstruct the object as depicted in the reference. Preserve cozy storybook 2D style, warm dark-purple outline, soft colors, original perspective and contours. Complete any obscured areas naturally. Object only centered fully in a square image, generous even transparent padding, genuine alpha transparency around it. No other furniture, animal, floor, room, labels or shadows outside object. No checkerboard. The object must be independently movable in a 2D room.",
+      "authoringFile": "authoring/furniture.plant.png"
+    },
+    {
+      "itemId": "furniture.bookshelf",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "ea4f0057f3d6206e02e442fe895421419813801a424bbc6eda95dfc24170e174"
+      },
+      "prompt": "Production independent furniture sprite for PinPop. The low two-level wooden bookshelf against the back wall, with three pastel books and a small acorn ornament. Reconstruct the complete unobstructed bookshelf. Include shelf and contents only. Preserve reference cozy flat illustrated shading and thick warm dark-purple outlines. One complete isolated object, centered in a square canvas with even transparent margins, genuine RGBA alpha around it. No room, scenery, text, shadows outside object or checkerboard. No other furniture. This will be positioned separately in the user's room.",
+      "authoringFile": "authoring/furniture.bookshelf.png"
+    },
+    {
+      "itemId": "furniture.rug",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "225391b4243a64635476b14c1db0563afdcbdad8c4b9a666636778c559b54076"
+      },
+      "prompt": "Production independent furniture sprite for PinPop. The oval lavender braided floor rug with cream leaf embroidery in foreground. Remove table, mug, cushion, animal and all other objects; reconstruct a complete uninterrupted oval rug. Same oblique room-floor perspective, not straight top-down. Preserve reference cozy flat illustrated shading and thick warm dark-purple outlines. One complete isolated object, centered in a square canvas with even transparent margins, genuine RGBA alpha around it. No room, scenery, text, shadows outside object or checkerboard. No other furniture. This will be positioned separately in the user's room.",
+      "authoringFile": "authoring/furniture.rug.png"
+    },
+    {
+      "itemId": "furniture.hideaway",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "1f97f783733ae72337458ce5c28359378f18b08b941980a7fc1e7e4a031b912f"
+      },
+      "prompt": "Production independent furniture sprite for PinPop. A small cozy acorn-shaped squirrel hideaway/den, a resting-slot alternative to the basket bed: warm woven basket base, rounded wooden acorn-cap roof, large dark arched doorway with a soft sage-green cushion inside. Match the room reference illustration language and furniture perspective. One den only, no animal. Preserve reference cozy flat illustrated shading and thick warm dark-purple outlines. One complete isolated object, centered in a square canvas with even transparent margins, genuine RGBA alpha around it. No room, scenery, text, shadows outside object or checkerboard. No other furniture. This will be positioned separately in the user's room.",
+      "authoringFile": "authoring/furniture.hideaway.png"
+    },
+    {
+      "itemId": "outfit.moonlight-pajamas",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3081:15601",
+        "generatedSha256": "ea32a9093f1a5a4d76de4d1b6a667646108ae1476705b73615ebde16a4e70a77"
+      },
+      "prompt": "Precise-object-edit of this existing transparent clothing asset. Preserve the nightcap and the striped blue cream pajamas exactly, same layout/proportions/style. Remove ALL traces of the squirrel hands: the peach fur triangle visible inside left sleeve and the extra dark-purple paw/hand outline loops beneath both sleeve openings. These regions must be genuine alpha=0 holes, with no hand shapes and no outline around missing hands. Keep ONLY fabric, seams, buttons, pocket and crescent cap. The sleeve opening rims belonging to cloth stay; anything belonging to an animal underneath must be removed. Preserve transparent background. One transparent PNG garment overlay, no checkerboard, no animal, no text.",
+      "authoringFile": "authoring/outfit.moonlight-pajamas.png"
+    },
+    {
+      "itemId": "theme.sunny-forest",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "cb160dcb75a308551a728f7e9a094d2fe7f6c87e20ccfc523ccd0ecb1e5a00db"
+      },
+      "prompt": "Use case lighting-weather / theme variant. Change only the colors and mood of this exact empty tree-hollow room to sunny forest: warm morning sunlight, fresh gentle sage-green wall tint, pale golden wood floor, leafy green forest visible through the same window. Keep cozy indoor room. Every geometric boundary and furniture placement surface is LOCKED: retain same room perimeter, camera, horizon, wall/floor seam, window, curtains, noticeboard position, wooden rim and sprout. Keep the room EMPTY, no furnishings, animals or new props. This is one background theme for a common fixed room layout, so perspective and scale must not shift. Same 4:3 proportions and full transparent perimeter, real RGBA alpha outside. No text, checkerboard, borders or watermark.",
+      "authoringFile": "authoring/theme.sunny-forest.png"
+    },
+    {
+      "itemId": "theme.starry-forest",
+      "reviewStatus": "PENDING",
+      "method": "Built-in image_gen; draft requires alignment and owner visual acceptance",
+      "source": {
+        "fileKey": "public-design",
+        "nodeId": "3020:15242",
+        "generatedSha256": "173cf9e13e8be6d770b978e6948add862a4039facdde120397013c15c101f54f"
+      },
+      "prompt": "Use case lighting-weather / theme variant. Change only the colors and mood of this exact empty tree-hollow room to starry forest: quiet twilight indigo-blue wall tint, muted violet-blue wood floor, golden stars and crescent moon visible through the same window, soft warm golden interior light. Not overly dark. Every geometric boundary and furniture placement surface is LOCKED: retain same room perimeter, camera, horizon, wall/floor seam, window, curtains, noticeboard position, wooden rim and sprout. Keep the room EMPTY, no furnishings, animals or new props. This is one background theme for a common fixed room layout, so perspective and scale must not shift. Same 4:3 proportions and full transparent perimeter, real RGBA alpha outside. No text, checkerboard, borders or watermark.",
+      "authoringFile": "authoring/theme.starry-forest.png"
+    }
+  ],
+  "remaining": [
+    "Current production export and output hashes: provenance.json",
+    "Main full-size inspection and owner visual acceptance: review/main-visual-review.md",
+    "Independent verifier/reviewer after owner acceptance"
+  ]
+}

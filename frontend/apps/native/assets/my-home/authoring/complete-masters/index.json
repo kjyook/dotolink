@@ -1,0 +1,54 @@
+[
+  {
+    "name": "none",
+    "source": {
+      "fileKey": "public-design",
+      "nodeId": "3080:15595",
+      "imageHash": "8fcfcb1964b950b5b708159dcdee89ed3cd47099",
+      "sha256": "82f2e857befa4ad1604032049f223ed6e22bd6b32b123ce736d98776eff8bcc9"
+    },
+    "localInput": "references/body-01.png",
+    "actualInputSha256": "82f2e857befa4ad1604032049f223ed6e22bd6b32b123ce736d98776eff8bcc9",
+    "masterSha256": "f705e9326237302c0695047887148e629d4be253d75519834e7a83e364d3fdca",
+    "method": "Whole coherent reference portrait (right panel for outfits), alpha bbox crop, proportional 900px bound on a 1024px transparent canvas; centered x, foot baseline y968. No internal cutout/inpainting."
+  },
+  {
+    "name": "moonlight-pajamas",
+    "source": {
+      "fileKey": "public-design",
+      "nodeId": "3081:15601",
+      "imageHash": "ae14826daea600d6051388bb74a92e53b8b98356",
+      "sha256": "1afc03a9011ce1eaf47cec9da09714413e3af40735264074c231cec01e3bbd84"
+    },
+    "localInput": "raw-outfits/outfit-07.png",
+    "actualInputSha256": "1afc03a9011ce1eaf47cec9da09714413e3af40735264074c231cec01e3bbd84",
+    "masterSha256": "4377dd5ce44c45918f0a3911b9ada4d7cda84392004d9a307e357f02c4d10aea",
+    "method": "Whole coherent reference portrait (right panel for outfits), alpha bbox crop, proportional 900px bound on a 1024px transparent canvas; centered x, foot baseline y968. No internal cutout/inpainting."
+  },
+  {
+    "name": "honey-bear",
+    "source": {
+      "fileKey": "public-design",
+      "nodeId": "3081:15612",
+      "imageHash": "0ff80a7387e655af62cec5493593c32cc0faf59d",
+      "sha256": "fca22fcc332d4238e0f5f473fd699836e96d3e31a70081ecbd48d5aa985c4e47"
+    },
+    "localInput": "raw-outfits/outfit-01.png",
+    "actualInputSha256": "fca22fcc332d4238e0f5f473fd699836e96d3e31a70081ecbd48d5aa985c4e47",
+    "masterSha256": "b85cc46e2804e599805a0a1d556b759e833a501ce35d3e4a7e562886503d66ab",
+    "method": "Whole coherent reference portrait (right panel for outfits), alpha bbox crop, proportional 900px bound on a 1024px transparent canvas; centered x, foot baseline y968. No internal cutout/inpainting."
+  },
+  {
+    "name": "cloud-bunny",
+    "source": {
+      "fileKey": "public-design",
+      "nodeId": "3081:15624",
+      "imageHash": "99413f35dc086ae90fd4f8ef9a8adfdc06c4b2b4",
+      "sha256": "d0704126fa3eab7a5d58acf341f589b065dc499f5c669f2d979ddc7808348956"
+    },
+    "localInput": "raw-outfits/outfit-02.png",
+    "actualInputSha256": "d0704126fa3eab7a5d58acf341f589b065dc499f5c669f2d979ddc7808348956",
+    "masterSha256": "1ae26db11ff3f633532b0c501aff0bd0b61d77adf35c39bad0523bd912c60a99",
+    "method": "Whole coherent reference portrait (right panel for outfits), alpha bbox crop, proportional 900px bound on a 1024px transparent canvas; centered x, foot baseline y968. No internal cutout/inpainting."
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "vertical-1-0",
+    "axis": "vertical",
+    "crop": [
+      1235,
+      0,
+      2131,
+      1870
+    ],
+    "seam": 448
+  },
+  {
+    "id": "vertical-1-1",
+    "axis": "vertical",
+    "crop": [
+      1235,
+      1870,
+      2131,
+      3740
+    ],
+    "seam": 448
+  },
+  {
+    "id": "vertical-2-0",
+    "axis": "vertical",
+    "crop": [
+      2918,
+      0,
+      3814,
+      1870
+    ],
+    "seam": 448
+  },
+  {
+    "id": "vertical-2-1",
+    "axis": "vertical",
+    "crop": [
+      2918,
+      1870,
+      3814,
+      3740
+    ],
+    "seam": 448
+  },
+  {
+    "id": "vertical-3-0",
+    "axis": "vertical",
+    "crop": [
+      4601,
+      0,
+      5497,
+      1870
+    ],
+    "seam": 448
+  },
+  {
+    "id": "vertical-3-1",
+    "axis": "vertical",
+    "crop": [
+      4601,
+      1870,
+      5497,
+      3740
+    ],
+    "seam": 448
+  }
+]

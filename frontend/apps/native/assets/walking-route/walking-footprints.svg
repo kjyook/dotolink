@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+  <defs>
+    <!-- Original extraction-progress footprint; only its colour is changed. -->
+    <g id="footprint" fill="#2C8A7B">
+      <ellipse cx="1.37562" cy="4.58607" rx="1.375" ry="1.83333"/>
+      <ellipse cx="4.12506" cy="1.83451" rx="1.375" ry="1.83333"/>
+      <ellipse cx="6.87571" cy="1.83555" rx="1.375" ry="1.83333"/>
+      <ellipse cx="9.62441" cy="4.58012" rx="1.375" ry="1.83333"/>
+      <ellipse cx="5.49931" cy="7.78897" rx="2.75" ry="2.29167"/>
+    </g>
+  </defs>
+  <use href="#footprint" transform="translate(8 8) rotate(90) translate(-5.5 -5.5)"/>
+</svg>

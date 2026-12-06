@@ -1,0 +1,213 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "identityVerified",
+    "applicability",
+    "applicabilityEvidence",
+    "facts",
+    "introductionObservations"
+  ],
+  "properties": {
+    "identityVerified": {
+      "type": "boolean"
+    },
+    "applicability": {
+      "type": "string",
+      "enum": [
+        "FOOD",
+        "NON_FOOD",
+        "UNKNOWN"
+      ]
+    },
+    "applicabilityEvidence": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "ref",
+          "quote"
+        ],
+        "properties": {
+          "sourceId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "maxItems": 48,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "factId",
+          "field",
+          "status",
+          "value",
+          "menuRef",
+          "evidence"
+        ],
+        "properties": {
+          "factId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "field": {
+            "type": "string",
+            "enum": [
+              "FEATURE_REVIEW",
+              "MENU",
+              "PRICE",
+              "PARKING",
+              "BUSINESS_HOURS"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PRESENT",
+              "PARTIAL"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "menuRef": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 96
+          },
+          "evidence": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sourceId",
+                "ref",
+                "quote"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              }
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "introductionObservations": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "topic",
+          "value",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "VENUE_FACT",
+              "REVIEW_OBSERVATION"
+            ]
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "AMENITY",
+              "SEATING",
+              "ATMOSPHERE",
+              "USAGE",
+              "VISIT_EXPERIENCE",
+              "DISTINCTIVE_FEATURE"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sourceId",
+                "ref",
+                "quote"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1024
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

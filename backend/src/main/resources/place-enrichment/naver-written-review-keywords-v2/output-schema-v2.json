@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "applicability": {
+      "description": "FOOD, NON_FOOD or UNKNOWN; absent classification must not hide menus"
+    },
+    "facts": {
+      "description": "Array, including [] when empty, of {field: MENU|PRICE|PARKING|BUSINESS_HOURS|FEATURE_REVIEW, status: PRESENT|PARTIAL (optional), value: string, sourceIds: array of actual document sourceId strings}. FEATURE_REVIEW is independently allowed when keywordsAllowed, not restricted by practical requestedFields. Keyword value must fit 64 UTF-8 bytes; max16, representative3 first. Review IDs are not sourceIds. Do not place keywords in a separate key. Malformed optional rows are isolated by the feature normalizer, not rejected as a whole response."
+    },
+    "sources": {
+      "description": "Array of sourceId, relation, optional venueAddress and observedId"
+    },
+    "introductionObservations": {
+      "description": "Array of kind, topic, value, sourceIds"
+    },
+    "photos": {
+      "description": "Array of observed sourceId, listKind, order, url, optional description and observed type/mediaType/contentType/variants"
+    },
+    "fieldSummaries": {
+      "description": "Optional per-field summary strings; malformed members are isolated by this feature normalizer"
+    },
+    "practicalDetails": {
+      "description": "Optional MENU/PRICE structured rows and PARKING/BUSINESS_HOURS label/value rows, independently normalized; preserve normal facts if absent or malformed"
+    }
+  },
+  "additionalProperties": true
+}

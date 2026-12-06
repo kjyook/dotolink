@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "instagram-place-candidate-resolution.v3",
+  "requestId": "hero-existing-fallback",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_KAKAO_RESOLUTION_WITH_SOURCE_PRESENTATION_AND_SAVE_PROOF_V2",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/HeroFallback001/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/HeroFallback001/",
+    "shortcode": "HeroFallback001",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": "[광고]\n✨\nhttps://example.test/\n@pin.pop\n010-1234-5678",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 57
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-public-derived-cache-v1",
+      "collectedAt": "2026-08-14T00:00:00.000Z"
+    },
+    "previewImageUrl": null
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "contextExtraction": {
+    "status": "NO_CANDIDATE",
+    "reasonCode": "NO_SUPPORTED_PLACE",
+    "retryable": false,
+    "warningCodes": [],
+    "origin": "GEMINI_CURRENT_REQUEST"
+  },
+  "collectionContext": {
+    "regionText": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    },
+    "declaredPlaceCount": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    },
+    "multiPlaceIntent": {
+      "value": null,
+      "evidence": null,
+      "warningCodes": []
+    }
+  },
+  "sourcePresentation": {
+    "status": "NOT_STATED",
+    "title": null,
+    "tags": []
+  },
+  "places": [],
+  "saveProof": null,
+  "status": "NO_CANDIDATE",
+  "reasonCode": "NO_PLACE_EVIDENCE",
+  "warningCodes": [],
+  "retryable": false
+}

@@ -1,0 +1,1 @@
+{"type":"https://pinpop.example/problems/auth","title":"Authentication request failed","status":401,"code":"AUTH_REFRESH_INVALID","retryable":true,"retryable":false}

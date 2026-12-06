@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify From Spec"
+  short_description: "Verify a PinPop work closure or terminal execution result"
+  default_prompt: "Use $verify-from-spec to verify the active work PR closure or terminal execution result."

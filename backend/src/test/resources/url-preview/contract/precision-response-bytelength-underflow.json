@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-precision-0016",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/Precise001/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/Precise001/",
+    "shortcode": "Precise001",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": null,
+      "status": "OMITTED",
+      "omittedReason": "CAPTION_NOT_FOUND",
+      "byteLength": 1e-4000
+    },
+    "coverage": {
+      "overall": "UNKNOWN",
+      "channels": {
+        "caption": {
+          "status": "OMITTED",
+          "omittedReason": "CAPTION_NOT_FOUND"
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:36:16.204Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "SKIPPED",
+    "reasonCode": "CAPTION_NOT_FOUND",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": false
+}

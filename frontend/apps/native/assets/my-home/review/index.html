@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PinPop 색상과 잠옷 검토</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f0e7;color:#33253b;font:16px system-ui}header{padding:24px 4vw;background:#fffaf3}h1{font-size:26px;margin:0 0 10px}p{line-height:1.6;margin:6px 0}.controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 4vw;background:#fffaf3;position:sticky;top:0;z-index:2}select,button{font:inherit;padding:10px;border:1px solid #a294a0;border-radius:10px;background:white}main{padding:20px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px;max-width:1200px;margin:auto}.card{border:1px solid #d9cabc;border-radius:18px;background:#fffaf3;overflow:hidden}.card button{border:0;background:transparent;width:100%;padding:0;text-align:left;color:inherit}.card img{width:100%;display:block}.label{display:block;padding:12px;line-height:1.6}.pager{padding:12px 4vw;display:flex;gap:12px;align-items:center}dialog{width:min(96vw,620px);border:0;border-radius:18px;background:#fffaf3}dialog img{width:512px;max-width:100%;display:block;margin:auto}dialog a{color:inherit}dialog::backdrop{background:#211829b8}#close{float:right}.rooms{width:100%;grid-column:1/-1}small{color:#655570}.error{color:#953838}
+</style>
+<header><h1>완성형 다람쥐 · 색상과 잠옷</h1><p>색상 12종과 잠옷 3벌, 미착용을 조합한 <b>48가지 모습</b>입니다.</p><p>달빛 파자마 · 꿀곰 후드 잠옷 · 구름토끼 후드 잠옷</p><small>아트를 확인하는 검토 화면입니다. 그림을 누르면 512px로 확대됩니다. 앱의 저장·상점 화면과 실기기 검증은 후속 작업입니다.</small></header>
+<div class="controls"><label>색상 <select id="body"></select></label><label>잠옷 <select id="outfit"></select></label><label>배경 <select id="bg"><option value="#fffaf3">밝게</option><option value="#333344">어둡게</option><option value="checker">투명 체크</option></select></label><button id="rooms">집 보기</button><button id="avatars">다람쥐 보기</button></div>
+<div class="pager"><button id="prev">이전</button><span id="count" role="status"></span><button id="next">다음</button></div><main id="grid"></main>
+<dialog id="dialog"><button id="close">닫기</button><h2 id="title"></h2><img id="zoom"><a id="original" target="_blank" rel="noopener">1024px 원본 열기</a><p id="detail"></p></dialog>
+<script type="module">
+const $=id=>document.getElementById(id);let page=0;const PAGE=12;
+try {
+const [cases,M]=await Promise.all([fetch('cases.json',{cache:'no-store'}).then(r=>r.json()),fetch('../manifest.json',{cache:'no-store'}).then(r=>r.json())]);
+const artworkRevision=Date.now().toString(36);
+const asset=p=>p+'?v='+artworkRevision;
+function opt(id,value,label){const o=document.createElement('option');o.value=value;o.textContent=label;$(id).append(o)}
+opt('body','all','모든 색상');for(const i of Object.values(M.items))if(i.category==='BODY')opt('body',i.id,i.name);$('body').value='body.acorn';
+opt('outfit','all','모든 잠옷');opt('outfit','none','미착용');for(const i of Object.values(M.items))if(i.category==='OUTFIT')opt('outfit',i.id,i.name);
+const label=c=>M.items[c.selection.bodyId].name+' · '+(c.selection.outfitId?M.items[c.selection.outfitId].name:'잠옷 미착용');
+function background(el){const v=$('bg').value;el.style.color=v==='#333344'?'#fffaf3':'#33253b';el.style.background=v==='checker'?'repeating-conic-gradient(#fff 0% 25%, #c8c8cc 0% 50%) 0 / 24px 24px':v;}
+function draw(){const selected=cases.filter(c=>($('body').value==='all'||c.selection.bodyId===$('body').value)&&($('outfit').value==='all'||(c.selection.outfitId??'none')===$('outfit').value));page=Math.min(page,Math.max(0,Math.ceil(selected.length/PAGE)-1));$('grid').replaceChildren();$('count').textContent=`${selected.length}개 · ${page+1}/${Math.max(1,Math.ceil(selected.length/PAGE))}`;$('prev').disabled=page===0;$('next').disabled=(page+1)*PAGE>=selected.length;
+for(const c of selected.slice(page*PAGE,(page+1)*PAGE)){const card=document.createElement('div');card.className='card';background(card);const b=document.createElement('button'),im=document.createElement('img'),span=document.createElement('span');im.src=asset(c.image);im.loading='lazy';im.alt='';span.className='label';span.textContent=c.id+' · '+label(c);b.append(im,span);b.onclick=()=>{$('title').textContent=c.id+' · '+M.items[c.selection.bodyId].name;$('zoom').src=asset(c.image2x);$('original').href=asset(c.image2x);$('zoom').alt=label(c);$('detail').textContent=label(c);background($('dialog'));$('dialog').showModal()};card.append(b);$('grid').append(card)}}
+for(const id of ['body','outfit','bg'])$(id).onchange=()=>{page=0;draw()};$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()};$('close').onclick=()=>$('dialog').close();$('avatars').onclick=draw;$('rooms').onclick=()=>{const im=document.createElement('img');im.src=asset('rooms.jpg');im.alt='세 테마와 침대·아지트 배치';im.className='rooms';$('grid').replaceChildren(im);$('count').textContent='집 배치 6종';$('prev').disabled=true;$('next').disabled=true};draw();
+} catch(error){$('count').textContent='미리보기를 불러오지 못했어요. 새로고침해 주세요.';$('count').className='error'}
+</script></html>

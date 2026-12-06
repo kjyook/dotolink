@@ -1,0 +1,133 @@
+@import '@pinpop/design-system/web.css';
+@import 'tailwindcss';
+
+:root {
+  /* Renderer-owned local-map-canvas.tsx still consumes this pre-token alias;
+     the renderer file is outside this work item's approved path scope. */
+  --font-system-sans: var(--pp-font-family-sans);
+}
+
+@theme inline {
+  --color-background: var(--pp-color-canvas);
+  --color-foreground: var(--pp-color-content-primary);
+  --font-sans: var(--pp-font-family-sans);
+}
+
+body {
+  background: var(--pp-color-canvas);
+  color: var(--pp-color-content-primary);
+  font-family: var(--pp-font-family-sans);
+  font-synthesis: none;
+}
+
+.pp-text {
+  margin: 0;
+  font-family: var(--pp-font-family-sans);
+  font-synthesis: none;
+}
+
+.pp-text--caption {
+  font-size: var(--pp-typography-caption-font-size);
+  font-weight: var(--pp-typography-caption-font-weight);
+  line-height: var(--pp-typography-caption-line-height);
+}
+
+.pp-text--body {
+  font-size: var(--pp-typography-body-font-size);
+  font-weight: var(--pp-typography-body-font-weight);
+  line-height: var(--pp-typography-body-line-height);
+}
+
+.pp-text--label {
+  font-size: var(--pp-typography-label-font-size);
+  font-weight: var(--pp-typography-label-font-weight);
+  line-height: var(--pp-typography-label-line-height);
+}
+
+.pp-text--title {
+  font-size: var(--pp-typography-title-font-size);
+  font-weight: var(--pp-typography-title-font-weight);
+  line-height: var(--pp-typography-title-line-height);
+}
+
+.pp-surface {
+  box-sizing: border-box;
+  color: var(--pp-color-content-primary);
+}
+
+.pp-surface--canvas {
+  background: var(--pp-color-canvas);
+}
+
+.pp-surface--panel {
+  background: var(--pp-color-surface);
+}
+
+.pp-chrome-panel {
+  border: 1px solid var(--pp-color-border-subtle);
+  box-shadow: 0 18px 60px color-mix(in srgb, var(--pp-color-content-primary) 10%, transparent);
+}
+
+.pp-map-frame {
+  border-color: var(--pp-color-surface);
+  box-shadow: 0 30px 90px color-mix(in srgb, var(--pp-color-content-primary) 16%, transparent);
+}
+
+.pp-button {
+  min-width: 44px;
+  min-height: var(--pp-button-min-height);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-style: solid;
+  border-width: var(--pp-button-border-width);
+  border-color: var(--pp-button-default-border);
+  border-radius: var(--pp-button-radius);
+  background: var(--pp-button-default-background);
+  color: var(--pp-button-default-foreground);
+  padding-inline: var(--pp-button-padding-inline);
+  font-family: var(--pp-font-family-sans);
+  font-size: var(--pp-typography-label-font-size);
+  font-weight: var(--pp-typography-label-font-weight);
+  line-height: var(--pp-typography-label-line-height);
+  cursor: pointer;
+}
+
+.pp-button:not(:disabled):active {
+  border-color: var(--pp-button-pressed-border);
+  background: var(--pp-button-pressed-background);
+  color: var(--pp-button-pressed-foreground);
+  box-shadow: inset 0 0 0 var(--pp-button-pressed-inset-width) var(--pp-button-pressed-inset);
+}
+
+.pp-button:focus-visible {
+  outline: var(--pp-button-focus-width) solid var(--pp-button-focus-color);
+  outline-offset: var(--pp-button-focus-offset);
+}
+
+.pp-button:disabled {
+  border-color: var(--pp-button-disabled-border);
+  background: var(--pp-button-disabled-background);
+  color: var(--pp-button-disabled-foreground);
+  cursor: not-allowed;
+}
+
+.pp-button:disabled:focus {
+  outline: none;
+}
+
+.pp-map-status[data-status='ready'],
+.pp-map-status[data-status='fallback'] {
+  background: var(--pp-color-success-surface);
+  color: var(--pp-color-success-content);
+}
+
+.pp-map-status[data-status='error'] {
+  background: var(--pp-color-error-surface);
+  color: var(--pp-color-error-content);
+}
+
+.pp-map-overlay-scrim {
+  background: color-mix(in srgb, var(--pp-color-content-primary) 12%, transparent);
+}

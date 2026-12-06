@@ -1,0 +1,79 @@
+{
+  "catalogVersion": "my-home-v1",
+  "specRef": "my-home-customization",
+  "bodies": [
+    "body.acorn",
+    "body.chestnut",
+    "body.milk-cream",
+    "body.black-sesame",
+    "body.cookie-patches",
+    "body.honey-butter",
+    "body.strawberry-milk",
+    "body.mint-choco",
+    "body.blueberry",
+    "body.matcha-forest",
+    "body.autumn-maple",
+    "body.starry-night"
+  ],
+  "outfits": [
+    null,
+    "outfit.moonlight-pajamas",
+    "outfit.honey-bear",
+    "outfit.cloud-bunny"
+  ],
+  "furniture": [
+    {
+      "id": "furniture.lamp",
+      "slot": "lighting"
+    },
+    {
+      "id": "furniture.plant",
+      "slot": "greenery"
+    },
+    {
+      "id": "furniture.bookshelf",
+      "slot": "shelf"
+    },
+    {
+      "id": "furniture.bed",
+      "slot": "resting"
+    },
+    {
+      "id": "furniture.rug",
+      "slot": "floor"
+    },
+    {
+      "id": "furniture.hideaway",
+      "slot": "resting"
+    }
+  ],
+  "themes": [
+    "theme.cozy",
+    "theme.sunny-forest",
+    "theme.starry-forest"
+  ],
+  "retiredItemIds": [
+    "outfit.strawberry-gown",
+    "outfit.mint-dinosaur",
+    "outfit.star-cape",
+    "outfit.lemon-raincoat",
+    "outfit.acorn-overalls",
+    "outfit.winter-coat",
+    "outfit.cloud-sailor",
+    "outfit.forest-gardener",
+    "outfit.night-wizard",
+    "accessory.acorn-beret",
+    "accessory.wildflower-crown",
+    "accessory.strawberry-bow",
+    "accessory.round-glasses",
+    "accessory.cloud-sleep-mask",
+    "accessory.starlight-scarf",
+    "accessory.sprout-bandana",
+    "accessory.acorn-crossbody",
+    "accessory.leaf-backpack",
+    "accessory.pearl-flower",
+    "accessory.acorn-party-hat",
+    "accessory.tail-bow"
+  ],
+  "expectedAvatarCount": 48
+}

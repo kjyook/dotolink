@@ -1,0 +1,212 @@
+{
+  "mutations": [
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "CREATE_COURSE",
+        "targetId": null,
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": null,
+          "expectedLinkedScheduleCount": null
+        },
+        "body": {
+          "name": "﻿  성수 / 카페 ☕  ",
+          "cardIds": [
+            "10000000-0000-4000-8000-000000000101",
+            "10000000-0000-4000-8000-000000000102",
+            "10000000-0000-4000-8000-000000000103"
+          ]
+        }
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"CREATE_COURSE\",null,null,null,[\"성수 / 카페 ☕\",[\"10000000-0000-4000-8000-000000000101\",\"10000000-0000-4000-8000-000000000102\",\"10000000-0000-4000-8000-000000000103\"]]]",
+      "sha256": "9b03c4317eea5b2fada48e2ef57c5d77e6bf329f44935b96d5cc10e6d96bd35c",
+      "status": 201,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "CREATE_COURSE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "revision": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "UPDATE_COURSE",
+        "targetId": "20000000-0000-4000-8000-000000000001",
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": 9007199254740991,
+          "expectedLinkedScheduleCount": null
+        },
+        "body": {
+          "name": "﻿  성수 / 카페 ☕  ",
+          "cardIds": [
+            "10000000-0000-4000-8000-000000000101",
+            "10000000-0000-4000-8000-000000000102",
+            "10000000-0000-4000-8000-000000000103"
+          ]
+        }
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"UPDATE_COURSE\",\"20000000-0000-4000-8000-000000000001\",9007199254740991,null,[\"성수 / 카페 ☕\",[\"10000000-0000-4000-8000-000000000101\",\"10000000-0000-4000-8000-000000000102\",\"10000000-0000-4000-8000-000000000103\"]]]",
+      "sha256": "b3e9a338ad5c4169020a01e879f2ea0ea7ed21aeefbd6fc33c9ad77f510ebd7b",
+      "status": 200,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "UPDATE_COURSE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "revision": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "DELETE_COURSE",
+        "targetId": "20000000-0000-4000-8000-000000000001",
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": 9007199254740991,
+          "expectedLinkedScheduleCount": 4
+        },
+        "body": null
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"DELETE_COURSE\",\"20000000-0000-4000-8000-000000000001\",9007199254740991,4,[]]",
+      "sha256": "c7058acaf40d79b3cd9c12c54ebfdc6cb2c3957af73af6394ff76987426901b8",
+      "status": 200,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "DELETE_COURSE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "deletedScheduleCount": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "CREATE_SCHEDULE",
+        "targetId": "20000000-0000-4000-8000-000000000001",
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": null,
+          "expectedLinkedScheduleCount": null
+        },
+        "body": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "expectedCourseRevision": 2,
+          "plannedForDate": "2026-10-09"
+        }
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"CREATE_SCHEDULE\",\"20000000-0000-4000-8000-000000000001\",2,null,[\"20000000-0000-4000-8000-000000000001\",2,\"2026-10-09\",null]]",
+      "sha256": "96076356f71c25bfbb2de1a6b2280b09a6cfbdbe3a2e8284c339392635fa7e7d",
+      "status": 201,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "CREATE_SCHEDULE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "scheduleId": "30000000-0000-4000-8000-000000000001",
+          "revision": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "UPDATE_SCHEDULE",
+        "targetId": "30000000-0000-4000-8000-000000000001",
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": 9007199254740991,
+          "expectedLinkedScheduleCount": null
+        },
+        "body": {
+          "plannedForDate": "2026-10-09"
+        }
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"UPDATE_SCHEDULE\",\"30000000-0000-4000-8000-000000000001\",9007199254740991,null,[\"2026-10-09\",null]]",
+      "sha256": "bc78b66688423ff04151f8f92654f00b774e83f44f6b241b84dfb7d0c8e9c682",
+      "status": 200,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "UPDATE_SCHEDULE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "scheduleId": "30000000-0000-4000-8000-000000000001",
+          "revision": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "ownerId": "10000000-0000-4000-8000-000000000001",
+        "action": "DELETE_SCHEDULE",
+        "targetId": "30000000-0000-4000-8000-000000000001",
+        "metadata": {
+          "key": "40000000-0000-4000-8000-000000000001",
+          "expectedRevision": 9007199254740991,
+          "expectedLinkedScheduleCount": null
+        },
+        "body": null
+      },
+      "canonicalJson": "[\"pinpop-course-request.v1\",\"10000000-0000-4000-8000-000000000001\",\"DELETE_SCHEDULE\",\"30000000-0000-4000-8000-000000000001\",9007199254740991,null,[]]",
+      "sha256": "1185bd85ff6223f30509495739722f33196e3351801d15818ac3241893155dc9",
+      "status": 200,
+      "receipt": {
+        "schemaVersion": "pinpop-saved-place-course-mutation.v1",
+        "action": "DELETE_SCHEDULE",
+        "result": {
+          "courseId": "20000000-0000-4000-8000-000000000001",
+          "scheduleId": "30000000-0000-4000-8000-000000000001"
+        }
+      }
+    }
+  ],
+  "keyDigest": {
+    "key": "40000000-0000-4000-8000-000000000001",
+    "canonicalText": "pinpop-course-key.v1\n40000000-0000-4000-8000-000000000001",
+    "sha256": "75a00d8573c0ef6ba1b965ac68ceb677c9c5b599a469e1d2c41e60c4fe135ae0"
+  },
+  "ownerBinding": {
+    "ownerId": "10000000-0000-4000-8000-000000000001",
+    "canonicalText": "pinpop-course-cursor.v1\n10000000-0000-4000-8000-000000000001",
+    "sha256": "b3d09bc183bd535d9eb18cfbca2a74a1255ccf88238022438a660f756ecf3670"
+  },
+  "cursors": [
+    {
+      "payload": {
+        "v": 1,
+        "kind": "COURSES",
+        "ownerBinding": "b3d09bc183bd535d9eb18cfbca2a74a1255ccf88238022438a660f756ecf3670",
+        "limit": 20,
+        "updatedAt": "2026-10-02T01:02:03.123456Z",
+        "courseId": "20000000-0000-4000-8000-000000000001"
+      },
+      "encoded": "eyJ2IjoxLCJraW5kIjoiQ09VUlNFUyIsIm93bmVyQmluZGluZyI6ImIzZDA5YmMxODNiZDUzNWQ5ZWIxOGNmYmNhMmE3NGExMjU1Y2NmODgyMzgwMjI0MzhhNjYwZjc1NmVjZjM2NzAiLCJsaW1pdCI6MjAsInVwZGF0ZWRBdCI6IjIwMjYtMTAtMDJUMDE6MDI6MDMuMTIzNDU2WiIsImNvdXJzZUlkIjoiMjAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIn0"
+    },
+    {
+      "payload": {
+        "v": 1,
+        "kind": "SCHEDULES",
+        "ownerBinding": "b3d09bc183bd535d9eb18cfbca2a74a1255ccf88238022438a660f756ecf3670",
+        "limit": 20,
+        "plannedForDate": "2026-10-09",
+        "startTime": null,
+        "scheduleId": "30000000-0000-4000-8000-000000000003"
+      },
+      "encoded": "eyJ2IjoxLCJraW5kIjoiU0NIRURVTEVTIiwib3duZXJCaW5kaW5nIjoiYjNkMDliYzE4M2JkNTM1ZDllYjE4Y2ZiY2EyYTc0YTEyNTVjY2Y4ODIzODAyMjQzOGE2NjBmNzU2ZWNmMzY3MCIsImxpbWl0IjoyMCwicGxhbm5lZEZvckRhdGUiOiIyMDI2LTEwLTA5Iiwic3RhcnRUaW1lIjpudWxsLCJzY2hlZHVsZUlkIjoiMzAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAzIn0"
+    }
+  ],
+  "invalidCursors": [
+    "eyJ2IjoxLjAsImtpbmQiOiJDT1VSU0VTIiwib3duZXJCaW5kaW5nIjoiYjNkMDliYzE4M2JkNTM1ZDllYjE4Y2ZiY2EyYTc0YTEyNTVjY2Y4ODIzODAyMjQzOGE2NjBmNzU2ZWNmMzY3MCIsImxpbWl0IjoyMCwidXBkYXRlZEF0IjoiMjAyNi0xMC0wMlQwMTowMjowMy4xMjM0NTZaIiwiY291cnNlSWQiOiIyMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEifQ",
+    "eyJ2IjoxLCJ2IjoxLCJraW5kIjoiQ09VUlNFUyIsIm93bmVyQmluZGluZyI6ImIzZDA5YmMxODNiZDUzNWQ5ZWIxOGNmYmNhMmE3NGExMjU1Y2NmODgyMzgwMjI0MzhhNjYwZjc1NmVjZjM2NzAiLCJsaW1pdCI6MjAsInVwZGF0ZWRBdCI6IjIwMjYtMTAtMDJUMDE6MDI6MDMuMTIzNDU2WiIsImNvdXJzZUlkIjoiMjAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIn0",
+    "eyJ2IjoxLCJraW5kIjoiQ09VUlNFUyIsIm93bmVyQmluZGluZyI6ImIzZDA5YmMxODNiZDUzNWQ5ZWIxOGNmYmNhMmE3NGExMjU1Y2NmODgyMzgwMjI0MzhhNjYwZjc1NmVjZjM2NzAiLCJsaW1pdCI6MjAsInVwZGF0ZWRBdCI6IjIwMjYtMTAtMDJUMDE6MDI6MDMuMTIzNDU2WiIsImNvdXJzZUlkIjoiMjAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIn17fQ",
+    "eyJ2IjogMSwgImtpbmQiOiAiQ09VUlNFUyIsICJvd25lckJpbmRpbmciOiAiYjNkMDliYzE4M2JkNTM1ZDllYjE4Y2ZiY2EyYTc0YTEyNTVjY2Y4ODIzODAyMjQzOGE2NjBmNzU2ZWNmMzY3MCIsICJsaW1pdCI6IDIwLCAidXBkYXRlZEF0IjogIjIwMjYtMTAtMDJUMDE6MDI6MDMuMTIzNDU2WiIsICJjb3Vyc2VJZCI6ICIyMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEifQ",
+    "eyJjb3Vyc2VJZCI6IjIwMDAwMDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMSIsInVwZGF0ZWRBdCI6IjIwMjYtMTAtMDJUMDE6MDI6MDMuMTIzNDU2WiIsImxpbWl0IjoyMCwib3duZXJCaW5kaW5nIjoiYjNkMDliYzE4M2JkNTM1ZDllYjE4Y2ZiY2EyYTc0YTEyNTVjY2Y4ODIzODAyMjQzOGE2NjBmNzU2ZWNmMzY3MCIsImtpbmQiOiJDT1VSU0VTIiwidiI6MX0"
+  ]
+}

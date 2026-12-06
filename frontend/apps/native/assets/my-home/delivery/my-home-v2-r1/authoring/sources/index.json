@@ -1,0 +1,880 @@
+[
+  {
+    "body": "chestnut",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.chestnut.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a96139 main, #813c29 shadow, three small gold forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.chestnut.clover-frog.png",
+    "sha256": "5fe293b55d0d2c704dab7cfa18473b1c48f8da32c9b5c9ca06640ae64b1a83b9",
+    "bytes": 1186262,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-ea91021f-60b4-4dcd-ade6-30b597224e24.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+        "sha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e"
+      }
+    ]
+  },
+  {
+    "body": "black-sesame",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.black-sesame.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #60606a main, #888590 shadow, small pale forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.black-sesame.clover-frog.png",
+    "sha256": "92c622f79bf1bf706c1e37b7519967deee80a69cb00de539dce65a1d1fdf7744",
+    "bytes": 1187472,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-83a56954-6c86-46eb-873e-7939304764ad.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+        "sha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c"
+      }
+    ]
+  },
+  {
+    "body": "cookie-patches",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Image 1 is the target complete squirrel sprite. Image 2 is ONLY the existing cookie-patches fur identity reference. Fix ONLY the forehead cookie marking: the brown patch should occupy the UPPER LEFT of the squirrel forehead, ending above the left eye, with a soft curved edge, as Image 2. The rest of the forehead must be cream #faf4dc, including its middle point between the eyes. It must not be a solid brown forehead. Keep the current cream-and-brown wavy tail exactly, the cream paws, and all outfit colors, pose, silhouette, eyes, face, cheeks, nose, visible feet, tail and framing unchanged. One coherent complete transparent sprite; do not copy the bear outfit from Image 2. No text, no shadow, no background. Preserve transparency.",
+    "file": "authoring/sources/avatar.cookie-patches.clover-frog.png",
+    "sha256": "98834d1d7012d99c48cdb23278a3fee83e150ff568a4facc6f942329a41ee2bb",
+    "bytes": 1147292,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-ae97bdc2-b54f-4df5-97bc-04ff7adb2861.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+        "sha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834"
+      }
+    ],
+    "generationHistory": [
+      {
+        "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.cookie-patches.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #faf4dc cream main, #eedfbf shadow; broad brown #94624c forehead patch and #926048 wavy tail patch, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+        "sha256": "e20c6ada9ef0e080c330dbdff1ac50408fd526d06c6332af677df499d8c7d491",
+        "generatorOutput": "exec-ddd58165-e913-4ff3-8130-6457e49b390b.png"
+      }
+    ]
+  },
+  {
+    "body": "honey-butter",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.honey-butter.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #ffe27f main, #e9ad46 shadow; #b78044 broad wavy upper tail patch and small gold forehead marks, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.honey-butter.clover-frog.png",
+    "sha256": "17d614aaa16a631d1af351c4956bcb2e6cf229ffe6d0ee0a2936f487bc61d443",
+    "bytes": 1214825,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-c74ad4f6-dedb-4d59-a64a-6652e018c68e.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+        "sha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2"
+      }
+    ]
+  },
+  {
+    "body": "strawberry-milk",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.strawberry-milk.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #f6a4b9 main, #d66d91 shadow; one #ce557d heart on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.strawberry-milk.clover-frog.png",
+    "sha256": "6f79f3ec66d841a1325902fae0014248d955562497ef5cf0c5065396e4c33c54",
+    "bytes": 1113239,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-7aac641e-9f98-41dc-b2b3-91ef05f94802.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+        "sha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0"
+      }
+    ]
+  },
+  {
+    "body": "mint-choco",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.mint-choco.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #b7e8b2 main, #99c99c shadow; #765245 broad upper tail cap and three round chocolate tail spots, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.mint-choco.clover-frog.png",
+    "sha256": "50a6004d9b252335a9fd17174beac65c9ab8796295f79bede8be8f58a34e5480",
+    "bytes": 1245995,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-e4f6ab5f-a81e-41db-9547-fe958d3f3bd9.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+        "sha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90"
+      }
+    ]
+  },
+  {
+    "body": "blueberry",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.blueberry.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a698df main, #7969b9 shadow; cream #fcf6df upper tail tip, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.blueberry.clover-frog.png",
+    "sha256": "922d8f6d92fd4534228b9a1042115d02afe15934ab37b5c26ebcda5ab0668d16",
+    "bytes": 1211455,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-5aa06f74-395c-4f19-80fd-5848adc2de34.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+        "sha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43"
+      }
+    ]
+  },
+  {
+    "body": "matcha-forest",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.matcha-forest.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a7b980 main, #7b8e59 shadow; three #e3edb0 pale leaf markings on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.matcha-forest.clover-frog.png",
+    "sha256": "2413035c599c7fd80822feb8863869c5718c3cfa813a144439be8893e8e227b6",
+    "bytes": 1151534,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-35094733-4200-4407-944b-d49e7579e3f8.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+        "sha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633"
+      }
+    ]
+  },
+  {
+    "body": "autumn-maple",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.autumn-maple.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #e56b36 main, #a1442d shadow; three curved pale gold #ffd181 tail stripes, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.autumn-maple.clover-frog.png",
+    "sha256": "396d08d8f8349a4b4fabf0e1acb17b7f370c9d29041b9ead57fd9ef82a882035",
+    "bytes": 1203147,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-bed483ae-855d-42c2-9cd5-9f0117240927.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+        "sha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506"
+      }
+    ]
+  },
+  {
+    "body": "starry-night",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.starry-night.clover-frog. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #41629f main, #8183bb shadow; pale gold #ffe398 crescent moon and three stars on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: lime green frog hood, frog eyes/smile and cream trim, clover clasp and green onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.starry-night.clover-frog.png",
+    "sha256": "0713212e21b3f91f629c1a0efe6a54219d1932e8f75629ff3861ccb85f492058",
+    "bytes": 1256964,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-2a2c110a-1805-46e8-abb2-5a3aaf4eb634.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+        "sha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1"
+      }
+    ]
+  },
+  {
+    "body": "chestnut",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.chestnut.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a96139 main, #813c29 shadow, three small gold forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.chestnut.forest-mushroom.png",
+    "sha256": "aa947159a97a4932cda4ad39e7d8729707ffd98369a8cf9642af6721ed70d0e9",
+    "bytes": 1305877,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-b4bd567a-ed0c-42dc-b13d-54efef44545a.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+        "sha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e"
+      }
+    ]
+  },
+  {
+    "body": "milk-cream",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.milk-cream.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #fffbed main, #eee0c6 shadow, no added pattern, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.milk-cream.forest-mushroom.png",
+    "sha256": "ffaa3c221165c1bea9dfeeff88c2e39266c30b80d5da3e0e9994cedd41196e53",
+    "bytes": 1275785,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-8a8f347d-6a02-4901-a813-ced8c5b86ae8.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+        "sha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c"
+      }
+    ]
+  },
+  {
+    "body": "black-sesame",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.black-sesame.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #60606a main, #888590 shadow, small pale forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.black-sesame.forest-mushroom.png",
+    "sha256": "2b4b2f68ec2617139afe182191346bdf19a3fbddc9660f69d299689f0194496f",
+    "bytes": 1317132,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-a470a8eb-dbf3-4271-83d6-afa5d81f3382.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+        "sha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c"
+      }
+    ]
+  },
+  {
+    "body": "cookie-patches",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Image 1 is the target complete squirrel sprite. Image 2 is ONLY the existing cookie-patches fur identity reference. Fix ONLY the forehead cookie marking: the brown patch should occupy the UPPER LEFT of the squirrel forehead, ending above the left eye, with a soft curved edge, as Image 2. The rest of the forehead must be cream #faf4dc, including its middle point between the eyes. It must not be a solid brown forehead. Keep the current cream-and-brown wavy tail exactly, the cream paws, and all outfit colors, pose, silhouette, eyes, face, cheeks, nose, visible feet, tail and framing unchanged. One coherent complete transparent sprite; do not copy the bear outfit from Image 2. No text, no shadow, no background. Preserve transparency.",
+    "file": "authoring/sources/avatar.cookie-patches.forest-mushroom.png",
+    "sha256": "bebf1ea18554a8f049ac105b6bcb2f00c492c8c4d62f8e003a9a55824c11283d",
+    "bytes": 1221497,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-8cca92cd-76bc-4b99-82b2-42940ea99114.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+        "sha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834"
+      }
+    ],
+    "generationHistory": [
+      {
+        "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.cookie-patches.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #faf4dc cream main, #eedfbf shadow; broad brown #94624c forehead patch and #926048 wavy tail patch, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+        "sha256": "605de49abb88cbdd1c25f0cdad2f26d229bf23b69d964da6be9bb432abba4c4b",
+        "generatorOutput": "exec-17b75c74-a0b9-4dd6-9c28-af96e3bbc258.png"
+      }
+    ]
+  },
+  {
+    "body": "honey-butter",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.honey-butter.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #ffe27f main, #e9ad46 shadow; #b78044 broad wavy upper tail patch and small gold forehead marks, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.honey-butter.forest-mushroom.png",
+    "sha256": "35e580b55c6bb57e0ed27fdc2c88edce45091609be8de34674d899b18e97d616",
+    "bytes": 1279163,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-25670847-3a1a-43a4-b2cf-ffcf21686a45.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+        "sha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2"
+      }
+    ]
+  },
+  {
+    "body": "strawberry-milk",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.strawberry-milk.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #f6a4b9 main, #d66d91 shadow; one #ce557d heart on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.strawberry-milk.forest-mushroom.png",
+    "sha256": "903da42407aed4e54107d63f14210a16acf65b76a86ed942db4146aa0bb15f45",
+    "bytes": 1265195,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-9854fb4d-bf64-4e97-a3de-da4395d465a6.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+        "sha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0"
+      }
+    ]
+  },
+  {
+    "body": "mint-choco",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.mint-choco.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #b7e8b2 main, #99c99c shadow; #765245 broad upper tail cap and three round chocolate tail spots, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.mint-choco.forest-mushroom.png",
+    "sha256": "2a5387c53aeef0472e53ce9371f3037b390bbd62c0b10775a0775dbcd6493b7d",
+    "bytes": 1310909,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-d9cdc2be-1d34-4380-bc72-5f6d12b097bf.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+        "sha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90"
+      }
+    ]
+  },
+  {
+    "body": "blueberry",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.blueberry.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a698df main, #7969b9 shadow; cream #fcf6df upper tail tip, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.blueberry.forest-mushroom.png",
+    "sha256": "a87fe1be9a5206dfb418184e37afcd3c50d0d6bbe72b5d8aa61edca33104e238",
+    "bytes": 1245372,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-142fdb06-12a2-4aac-8db8-403939800075.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+        "sha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43"
+      }
+    ]
+  },
+  {
+    "body": "matcha-forest",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.matcha-forest.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a7b980 main, #7b8e59 shadow; three #e3edb0 pale leaf markings on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.matcha-forest.forest-mushroom.png",
+    "sha256": "7d834acff4579fdfaae89f391c4e21c3d77ac3c282218bcbd8d90af1c62c3f0c",
+    "bytes": 1251692,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-5ec6411f-f664-49aa-9bef-8d69857488d2.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+        "sha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633"
+      }
+    ]
+  },
+  {
+    "body": "autumn-maple",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.autumn-maple.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #e56b36 main, #a1442d shadow; three curved pale gold #ffd181 tail stripes, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.autumn-maple.forest-mushroom.png",
+    "sha256": "5cf2496f733754fa6e6bdd8078b21a552d3e1c50487d0a507c55aaef930da3f9",
+    "bytes": 1306877,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-24e06a1e-89a9-4e7b-9b86-3c737cd8dccb.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+        "sha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506"
+      }
+    ]
+  },
+  {
+    "body": "starry-night",
+    "outfit": "forest-mushroom",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.starry-night.forest-mushroom. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #41629f main, #8183bb shadow; pale gold #ffe398 crescent moon and three stars on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: coral red mushroom cap with cream spots/trim, green leaf bow and cream onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.starry-night.forest-mushroom.png",
+    "sha256": "4eb4115c17cb2dde13fb3f8072d28c54e70c6b7d882f0f0b5df53863555d247e",
+    "bytes": 1329738,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-2448d533-e079-48cb-820c-8604539e329a.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+        "sha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1"
+      }
+    ]
+  },
+  {
+    "body": "chestnut",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.chestnut.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a96139 main, #813c29 shadow, three small gold forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.chestnut.butter-chick.png",
+    "sha256": "53dd35b95f9d494fede62dc47a983c14a026352b60cae765e783c0bb37edb17b",
+    "bytes": 1222802,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-7133f72d-278b-40fb-af51-4640e7b31469.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.chestnut.honey-bear.png",
+        "sha256": "897696cc0248e7eb21277bad18eb08ff466f6b3000c7f7296716959e565baa2e"
+      }
+    ]
+  },
+  {
+    "body": "milk-cream",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.milk-cream.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #fffbed main, #eee0c6 shadow, no added pattern, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.milk-cream.butter-chick.png",
+    "sha256": "b6b5e0aa9c7bc64dc6285e0f2119a85b1f4f55de39f0cb877761bf7b5fbca59f",
+    "bytes": 1195224,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-03071c6e-205a-4808-8713-bc8a9d32b13d.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+        "sha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c"
+      }
+    ]
+  },
+  {
+    "body": "black-sesame",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.black-sesame.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #60606a main, #888590 shadow, small pale forehead spots, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.black-sesame.butter-chick.png",
+    "sha256": "206edbcbbed4b41744f3289761d56843a27efca8114e0959501ef13e29b2d5b9",
+    "bytes": 1191698,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-55855c07-897e-430a-80dc-ae469b6e2432.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.black-sesame.honey-bear.png",
+        "sha256": "1a02d52da24665cf6b4fba6afe3a86b400d25bf47ffbe6549c3654ebd8fea54c"
+      }
+    ]
+  },
+  {
+    "body": "cookie-patches",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.cookie-patches.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #faf4dc cream main, #eedfbf shadow; broad brown #94624c forehead patch and #926048 wavy tail patch, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.cookie-patches.butter-chick.png",
+    "sha256": "610f4f8d88a34ab352e18add64e91a21de053d0f2edd8f0213e81aeee8908a3b",
+    "bytes": 1168894,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-8707a0c2-afee-4fdf-b9a7-60dc6f1d3433.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.cookie-patches.honey-bear.png",
+        "sha256": "83c0109d667f1e2a16344cea54a944e7750d5a94181a77880aca488fb9882834"
+      }
+    ]
+  },
+  {
+    "body": "honey-butter",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.honey-butter.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #ffe27f main, #e9ad46 shadow; #b78044 broad wavy upper tail patch and small gold forehead marks, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.honey-butter.butter-chick.png",
+    "sha256": "bb1681405eff0373239fd0f915b66ff9d2c13e5f335049c6bd2b732ac5490917",
+    "bytes": 1235790,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-2d36077c-4a9e-4e9d-a81d-b748452eb100.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.honey-butter.honey-bear.png",
+        "sha256": "4f4f9886c60bb157e246ece1363b96198c4433cc7f8ca8f1bb9a6182023e2bb2"
+      }
+    ]
+  },
+  {
+    "body": "strawberry-milk",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.strawberry-milk.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #f6a4b9 main, #d66d91 shadow; one #ce557d heart on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.strawberry-milk.butter-chick.png",
+    "sha256": "d5674f4e9625e6d25c63dae37deb7535639dd0fb298c64b2c46d589c74fa1871",
+    "bytes": 1219010,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-a9754580-4e1b-4574-9cfa-695f0d354fc2.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.strawberry-milk.honey-bear.png",
+        "sha256": "f71d5ce3ab018e7243219c60e6af587cd0130af915b7efc16ff5bbb175c5beb0"
+      }
+    ]
+  },
+  {
+    "body": "mint-choco",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.mint-choco.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #b7e8b2 main, #99c99c shadow; #765245 broad upper tail cap and three round chocolate tail spots, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.mint-choco.butter-chick.png",
+    "sha256": "a613b9dbffac5c3f98f777f7bb562ffae808673f5b447a1b5e06d2a089c6a99f",
+    "bytes": 1125153,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-a2589075-ec03-4880-8b1a-e5a4260616f8.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.mint-choco.honey-bear.png",
+        "sha256": "afe0b692c483cb287bfe225e985b6a38d811d45e3909eb503f06a7663c10bd90"
+      }
+    ]
+  },
+  {
+    "body": "blueberry",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.blueberry.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a698df main, #7969b9 shadow; cream #fcf6df upper tail tip, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.blueberry.butter-chick.png",
+    "sha256": "97fa6ac70dd635cde1a50c5d59e27391cea274ec7c3582e2360a035f43aaaf69",
+    "bytes": 1173681,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-93414468-cada-4192-89cb-d02c0d90b1d9.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.blueberry.honey-bear.png",
+        "sha256": "2bfc49f0858207e6b3b6713e6e52b6f3bb460d459dac0b1b52b0f6e5e6dd0d43"
+      }
+    ]
+  },
+  {
+    "body": "matcha-forest",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.matcha-forest.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #a7b980 main, #7b8e59 shadow; three #e3edb0 pale leaf markings on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.matcha-forest.butter-chick.png",
+    "sha256": "ccb6d77f6b068fa879158278df9acdeb9893db0ac0fbbec4bc699e6bdef72d84",
+    "bytes": 1217182,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-ed754e9a-e0c9-4d6e-b8b4-bfef7a74b095.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.matcha-forest.honey-bear.png",
+        "sha256": "7369f214c1db96c53428bfb3121c87ed5c1ca6905d860cf0af54b59dc2503633"
+      }
+    ]
+  },
+  {
+    "body": "autumn-maple",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.autumn-maple.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #e56b36 main, #a1442d shadow; three curved pale gold #ffd181 tail stripes, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.autumn-maple.butter-chick.png",
+    "sha256": "5fc8ee71ff3a2875c4040b3b128c965fdfcfd55c46a554ce7551026462d30d37",
+    "bytes": 1188867,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-ef444412-dfaa-4543-80d9-fa968dd78295.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.autumn-maple.honey-bear.png",
+        "sha256": "b624791e3f93707525dac8070ab560edf2e3c498ce8385dbd487543318985506"
+      }
+    ]
+  },
+  {
+    "body": "starry-night",
+    "outfit": "butter-chick",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target; Image 2 is ONLY a fur palette and pattern reference. Produce avatar.starry-night.butter-chick. Change ONLY exposed squirrel fur on forehead, tail and paws to this existing identity: #41629f main, #8183bb shadow; pale gold #ffe398 crescent moon and three stars on upper tail, matching Image 2. Keep all clothing colors exactly from Image 1: butter yellow chick hood with orange beak and yellow tuft, cream trim and yellow onesie. Preserve Image 1's exact silhouette, sitting pose, face position, eyes, cream face markings, cheeks, outlines, entire tail, both front paws and short rear feet. The outfit, face, tail and body must remain one coherent complete drawing. Do not copy Image 2's bear outfit or change pose. No global tint, no removed feet, no clothing overlay, no new anatomy, no shadow, no text, no background. Transparent square full-body sprite, 1024x1024 preferred, same framing as Image 1.",
+    "file": "authoring/sources/avatar.starry-night.butter-chick.png",
+    "sha256": "70a777c816bdd2ed4b0df64b184854a91e400b84f6bb8c0010c456ff4224c875",
+    "bytes": 1237376,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-c0d4eb1d-9a2b-4830-84c5-85fde94e2a82.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.starry-night.honey-bear.png",
+        "sha256": "6280083273dea94a83788c73f577dd795ae4aa928b3e66cb0c67bd6ad3e906e1"
+      }
+    ]
+  },
+  {
+    "body": "acorn",
+    "outfit": "clover-frog",
+    "method": "selected-original-concept",
+    "prompt": "Previously generated complete transparent design candidate, selected by user and organized in the Native Figma costume collection.",
+    "file": "authoring/sources/avatar.acorn.clover-frog.png",
+    "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133",
+    "bytes": 1263579,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "clover-frog.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.acorn.honey-bear.png",
+        "sha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e"
+      }
+    ]
+  },
+  {
+    "body": "acorn",
+    "outfit": "forest-mushroom",
+    "method": "selected-original-concept",
+    "prompt": "Previously generated complete transparent design candidate, selected by user and organized in the Native Figma costume collection.",
+    "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+    "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4",
+    "bytes": 1384885,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "forest-mushroom.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.acorn.honey-bear.png",
+        "sha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e"
+      }
+    ]
+  },
+  {
+    "body": "acorn",
+    "outfit": "butter-chick",
+    "method": "selected-original-concept",
+    "prompt": "Previously generated complete transparent design candidate, selected by user and organized in the Native Figma costume collection.",
+    "file": "authoring/sources/avatar.acorn.butter-chick.png",
+    "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02",
+    "bytes": 1238255,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "butter-chick.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.acorn.honey-bear.png",
+        "sha256": "aa5be8c40e2fa6a2f2482e81b01b87ae746625edc55b763e065f76b633104f2e"
+      }
+    ]
+  },
+  {
+    "body": "milk-cream",
+    "outfit": "clover-frog",
+    "method": "builtin-imagegen-edit",
+    "prompt": "Use case: precise-object-edit. Asset type: production PinPop squirrel sprite, one complete transparent PNG. Image 1 is the edit target: preserve the exact frog outfit, lime green hood, frog face and cream trim, big dark eyes, face cream markings, cheeks, silhouette, sitting pose, tail, outline, face placement, front paws and short rear feet. Image 2 is ONLY the milk-cream fur palette reference, not clothing or pose. Change only the squirrel's exposed orange/brown fur on forehead, tail and paws to milk-cream (#fffbed highlights, #eee0c6 shadow), matching Image 2. Preserve all outfit colors and every contour. No whole-image tint, no new outfit, no missing feet, no detached clothing overlay, no shadow, no text, no background. Output a single 1024x1024 transparent square sprite, same subject framing and full body visible.",
+    "file": "authoring/sources/avatar.milk-cream.clover-frog.png",
+    "sha256": "53b43d361839927b25f88ebfdf0a8a03994c64f1c63a5c45c3c6521b6bfa2d4c",
+    "bytes": 1183007,
+    "width": 1254,
+    "height": 1254,
+    "generatorOutput": "exec-6887fed9-9ed4-4b72-98f6-832e6ebe1c24.png",
+    "references": [
+      {
+        "role": "selected-costume-concept",
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133"
+      },
+      {
+        "role": "existing-body-palette-and-pattern",
+        "file": "frontend/apps/native/assets/my-home/authoring/complete-avatars/avatar.milk-cream.honey-bear.png",
+        "sha256": "76315cc9878a9b1a3037f026aa3b8946359d5cec797df92083e3eb170042ed5c"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "type": "about:blank",
+  "title": "지원하지 않는 URL 호스트입니다.",
+  "status": 400,
+  "code": "UNSUPPORTED_HOST",
+  "requestId": "req-problem-0400"
+}

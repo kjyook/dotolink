@@ -1,0 +1,3126 @@
+{
+  "releaseId": "my-home-v4-r1",
+  "catalogVersion": "my-home-v4",
+  "geometryVersion": "squirrel-motion-v3",
+  "manifestSha256": "c436dd30c7f78a69d59ad3d0937eec0cddd4764e213ca068876b5d3339c7392c",
+  "manifestBytes": 107350,
+  "imageBytes": 41818914,
+  "imageCount": 351,
+  "source": {
+    "file": "pinpop-costume-q92-app-assets-recovered-2026-11-20.zip",
+    "sha256": "f1fe56ee02fce79ce7a2243588f7d1e3fa3e67f54ab6988c658f3f73416776b9",
+    "recovery": "iPhone review-app install cache; each WebP matched the app signature SHA-256",
+    "paths": [
+      "images/runtime/",
+      "images/thumbnails/",
+      "reports/"
+    ]
+  },
+  "originalDelivery": {
+    "file": "pinpop-costume-webp-q92-2026-11-15.zip",
+    "sha256": "de9a37f29c392ac9bdcbee32df85c7bbe4f428c25829191ff243cc8658d7a436"
+  },
+  "format": "WebP Q92 (as delivered; not re-encoded)",
+  "reports": {
+    "asset-bindings.json": "d47ca504247daf5a1bc9d91fb6fb07a53fd9b572090cbbf888f0ac7e721e504d",
+    "geometry.json": "86f3f17fd96620232e6d92a2e13a1acb28a97c6ba4b01ee4862baedb0125223c"
+  },
+  "reusedRelease": {
+    "releaseId": "my-home-v3-r1",
+    "manifestSha256": "76eb18b843d9752b7aa5a4162e0f000339a043e2b43daaeb91ac3ec90493afc6",
+    "imageBytes": 30624900,
+    "imageCount": 201
+  },
+  "geometry": {
+    "version": "costume-qa-2026-11-15-v1",
+    "canvas": 512,
+    "referenceMasterCanvas": 1024,
+    "geometries": {
+      "peach-mochi": {
+        "leftEye": [
+          105.5,
+          260.5,
+          18.5,
+          23.0
+        ],
+        "rightEye": [
+          220.0,
+          278.5,
+          27.5,
+          27.0
+        ],
+        "cream": [
+          163.0,
+          317.5
+        ],
+        "pivot": [
+          171.0,
+          358.0
+        ],
+        "headBottom": 355.0,
+        "tail": [
+          [
+            325.0,
+            90.0
+          ],
+          [
+            395.0,
+            73.0
+          ],
+          [
+            442.0,
+            90.5
+          ],
+          [
+            426.0,
+            108.0
+          ],
+          [
+            482.0,
+            163.5
+          ],
+          [
+            490.5,
+            233.0
+          ],
+          [
+            464.0,
+            277.5
+          ],
+          [
+            441.5,
+            283.0
+          ],
+          [
+            425.0,
+            266.0
+          ],
+          [
+            414.5,
+            268.0
+          ],
+          [
+            416.0,
+            287.5
+          ],
+          [
+            438.0,
+            335.5
+          ],
+          [
+            445.5,
+            394.0
+          ],
+          [
+            424.0,
+            445.0
+          ],
+          [
+            379.0,
+            476.0
+          ],
+          [
+            325.0,
+            482.0
+          ],
+          [
+            342.5,
+            440.5
+          ],
+          [
+            351.5,
+            397.5
+          ],
+          [
+            329.0,
+            361.5
+          ],
+          [
+            362.0,
+            328.5
+          ],
+          [
+            373.0,
+            267.0
+          ],
+          [
+            364.0,
+            210.0
+          ],
+          [
+            351.5,
+            158.5
+          ],
+          [
+            342.0,
+            124.5
+          ]
+        ]
+      },
+      "baby-dinosaur": {
+        "leftEye": [
+          91.5,
+          274.0,
+          18.5,
+          23.0
+        ],
+        "rightEye": [
+          204.0,
+          290.0,
+          28.0,
+          27.0
+        ],
+        "cream": [
+          151.0,
+          329.5
+        ],
+        "pivot": [
+          165.5,
+          365.0
+        ],
+        "headBottom": 364.0,
+        "tail": [
+          [
+            284.0,
+            101.5
+          ],
+          [
+            364.0,
+            86.5
+          ],
+          [
+            437.5,
+            103.5
+          ],
+          [
+            450.0,
+            122.0
+          ],
+          [
+            432.0,
+            136.0
+          ],
+          [
+            468.0,
+            162.5
+          ],
+          [
+            485.5,
+            212.5
+          ],
+          [
+            480.5,
+            250.5
+          ],
+          [
+            451.5,
+            289.0
+          ],
+          [
+            433.5,
+            275.5
+          ],
+          [
+            418.5,
+            265.0
+          ],
+          [
+            408.5,
+            274.0
+          ],
+          [
+            423.5,
+            306.0
+          ],
+          [
+            440.0,
+            348.5
+          ],
+          [
+            446.0,
+            397.5
+          ],
+          [
+            425.5,
+            443.5
+          ],
+          [
+            381.0,
+            475.0
+          ],
+          [
+            309.5,
+            482.5
+          ],
+          [
+            336.5,
+            434.0
+          ],
+          [
+            347.0,
+            389.5
+          ],
+          [
+            333.0,
+            360.5
+          ],
+          [
+            333.5,
+            292.5
+          ],
+          [
+            337.0,
+            228.5
+          ],
+          [
+            322.5,
+            163.0
+          ]
+        ]
+      },
+      "honey-bee": {
+        "leftEye": [
+          94.5,
+          271.0,
+          17.5,
+          22.0
+        ],
+        "rightEye": [
+          204.0,
+          288.0,
+          26.5,
+          26.0
+        ],
+        "cream": [
+          150.0,
+          321.0
+        ],
+        "pivot": [
+          168.0,
+          365.0
+        ],
+        "headBottom": 362.0,
+        "tail": [
+          [
+            286.5,
+            113.5
+          ],
+          [
+            357.0,
+            91.5
+          ],
+          [
+            423.5,
+            98.5
+          ],
+          [
+            438.0,
+            113.0
+          ],
+          [
+            421.5,
+            128.0
+          ],
+          [
+            466.0,
+            160.5
+          ],
+          [
+            485.0,
+            205.5
+          ],
+          [
+            485.0,
+            244.5
+          ],
+          [
+            458.0,
+            284.0
+          ],
+          [
+            437.5,
+            290.5
+          ],
+          [
+            423.5,
+            272.0
+          ],
+          [
+            413.5,
+            272.0
+          ],
+          [
+            412.5,
+            287.5
+          ],
+          [
+            430.0,
+            317.5
+          ],
+          [
+            442.5,
+            363.5
+          ],
+          [
+            441.5,
+            407.5
+          ],
+          [
+            422.5,
+            448.0
+          ],
+          [
+            383.0,
+            475.5
+          ],
+          [
+            322.0,
+            481.0
+          ],
+          [
+            350.0,
+            434.0
+          ],
+          [
+            379.0,
+            395.5
+          ],
+          [
+            379.0,
+            348.5
+          ],
+          [
+            363.5,
+            326.5
+          ],
+          [
+            335.0,
+            289.5
+          ]
+        ]
+      },
+      "strawberry-mochi": {
+        "leftEye": [
+          89.5,
+          273.0,
+          18.5,
+          23.0
+        ],
+        "rightEye": [
+          203.0,
+          289.5,
+          27.5,
+          27.0
+        ],
+        "cream": [
+          150.5,
+          327.5
+        ],
+        "pivot": [
+          158.5,
+          364.5
+        ],
+        "headBottom": 362.0,
+        "tail": [
+          [
+            245.0,
+            111.5
+          ],
+          [
+            282.0,
+            79.0
+          ],
+          [
+            346.5,
+            62.0
+          ],
+          [
+            415.5,
+            74.0
+          ],
+          [
+            442.5,
+            93.0
+          ],
+          [
+            427.0,
+            106.5
+          ],
+          [
+            475.0,
+            155.5
+          ],
+          [
+            487.5,
+            208.5
+          ],
+          [
+            481.5,
+            249.5
+          ],
+          [
+            457.0,
+            282.0
+          ],
+          [
+            434.0,
+            276.0
+          ],
+          [
+            417.5,
+            263.0
+          ],
+          [
+            406.0,
+            274.5
+          ],
+          [
+            420.5,
+            305.5
+          ],
+          [
+            440.5,
+            347.0
+          ],
+          [
+            446.5,
+            398.0
+          ],
+          [
+            429.0,
+            443.5
+          ],
+          [
+            382.0,
+            476.0
+          ],
+          [
+            312.5,
+            481.5
+          ],
+          [
+            350.5,
+            410.0
+          ],
+          [
+            340.0,
+            325.0
+          ],
+          [
+            335.5,
+            239.5
+          ],
+          [
+            312.0,
+            185.0
+          ],
+          [
+            282.0,
+            149.5
+          ]
+        ]
+      },
+      "baby-penguin": {
+        "leftEye": [
+          89.0,
+          267.0,
+          19.5,
+          24.5
+        ],
+        "rightEye": [
+          204.0,
+          285.0,
+          29.0,
+          28.5
+        ],
+        "cream": [
+          152.0,
+          322.5
+        ],
+        "pivot": [
+          160.0,
+          366.0
+        ],
+        "headBottom": 363.0,
+        "tail": [
+          [
+            233.0,
+            123.5
+          ],
+          [
+            269.5,
+            75.5
+          ],
+          [
+            342.5,
+            62.0
+          ],
+          [
+            412.5,
+            72.5
+          ],
+          [
+            442.0,
+            82.5
+          ],
+          [
+            416.5,
+            99.5
+          ],
+          [
+            465.0,
+            139.0
+          ],
+          [
+            488.0,
+            200.0
+          ],
+          [
+            484.5,
+            244.5
+          ],
+          [
+            455.0,
+            278.0
+          ],
+          [
+            434.0,
+            274.5
+          ],
+          [
+            417.5,
+            257.5
+          ],
+          [
+            408.0,
+            270.0
+          ],
+          [
+            422.5,
+            305.0
+          ],
+          [
+            441.5,
+            350.5
+          ],
+          [
+            446.0,
+            403.5
+          ],
+          [
+            424.5,
+            449.5
+          ],
+          [
+            379.5,
+            475.5
+          ],
+          [
+            308.5,
+            480.5
+          ],
+          [
+            350.5,
+            396.5
+          ],
+          [
+            340.0,
+            330.0
+          ],
+          [
+            335.5,
+            254.0
+          ],
+          [
+            310.0,
+            196.5
+          ],
+          [
+            279.0,
+            152.5
+          ]
+        ]
+      },
+      "lavender-lamb": {
+        "leftEye": [
+          93.5,
+          268.0,
+          18.5,
+          24.0
+        ],
+        "rightEye": [
+          207.0,
+          286.0,
+          27.5,
+          28.0
+        ],
+        "cream": [
+          155.0,
+          325.0
+        ],
+        "pivot": [
+          165.5,
+          371.0
+        ],
+        "headBottom": 369.0,
+        "tail": [
+          [
+            245.5,
+            113.5
+          ],
+          [
+            282.5,
+            76.5
+          ],
+          [
+            351.5,
+            65.5
+          ],
+          [
+            414.5,
+            79.0
+          ],
+          [
+            441.0,
+            86.5
+          ],
+          [
+            416.0,
+            105.5
+          ],
+          [
+            466.0,
+            144.0
+          ],
+          [
+            488.0,
+            203.5
+          ],
+          [
+            484.0,
+            246.5
+          ],
+          [
+            455.0,
+            281.0
+          ],
+          [
+            434.5,
+            277.0
+          ],
+          [
+            417.0,
+            261.0
+          ],
+          [
+            408.5,
+            272.0
+          ],
+          [
+            421.0,
+            305.5
+          ],
+          [
+            440.0,
+            350.0
+          ],
+          [
+            445.5,
+            401.0
+          ],
+          [
+            425.0,
+            447.0
+          ],
+          [
+            379.5,
+            475.0
+          ],
+          [
+            312.0,
+            481.5
+          ],
+          [
+            351.5,
+            396.5
+          ],
+          [
+            342.5,
+            332.5
+          ],
+          [
+            374.5,
+            252.0
+          ],
+          [
+            353.5,
+            197.0
+          ],
+          [
+            296.0,
+            140.5
+          ]
+        ]
+      }
+    }
+  },
+  "images": [
+    {
+      "bytes": 44940,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.acorn.baby-dinosaur",
+      "scale": 1,
+      "sha256": "ad73cdf967fc27536942531a863d9429b0adf49a5e19484683223156f050e4b5",
+      "width": 512
+    },
+    {
+      "bytes": 112274,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.baby-dinosaur",
+      "scale": 2,
+      "sha256": "0f700cdfdfcae41a999b17cfcbc00072383cf1f0eaaab20dab2be58ade87b976",
+      "width": 1024
+    },
+    {
+      "bytes": 42904,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.acorn.baby-penguin",
+      "scale": 1,
+      "sha256": "ea3e24624d9a2ecb9a15c73c875f79d8446b0e1adc046b21716e323733bc5ba4",
+      "width": 512
+    },
+    {
+      "bytes": 103896,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.baby-penguin",
+      "scale": 2,
+      "sha256": "2280fd37b472567ee8d3647157411e14814dcfef6171ad0aaa18a54c364f57b0",
+      "width": 1024
+    },
+    {
+      "bytes": 45834,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.acorn.honey-bee",
+      "scale": 1,
+      "sha256": "0ebcc2d190de75fb8f4022c38ede59752546902f29d7d51705a6f0372497fd4d",
+      "width": 512
+    },
+    {
+      "bytes": 110202,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.honey-bee",
+      "scale": 2,
+      "sha256": "7491e5812b17e088095143a080e0dcd89bd28b910c8a2b578a9c93afca1779a1",
+      "width": 1024
+    },
+    {
+      "bytes": 45294,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.acorn.lavender-lamb",
+      "scale": 1,
+      "sha256": "eff8a068cb629106676b93c852fcebf86743b51e12bb79f74e404d6484f586d6",
+      "width": 512
+    },
+    {
+      "bytes": 104914,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.lavender-lamb",
+      "scale": 2,
+      "sha256": "e0b686efd27ee656d06d2e371c9e520e63f92cdce7e46ed600fd81b808c9c19a",
+      "width": 1024
+    },
+    {
+      "bytes": 46750,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.acorn.peach-mochi",
+      "scale": 1,
+      "sha256": "c9217f16112114410f44b0fb8bc920f0ac5b4f5b4fa8a1a345398d97a7918765",
+      "width": 512
+    },
+    {
+      "bytes": 117248,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.peach-mochi",
+      "scale": 2,
+      "sha256": "308c5201bea54ef517c1ee15808f3c60e0f79ade896d088cf1178d489f5278ef",
+      "width": 1024
+    },
+    {
+      "bytes": 42202,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.acorn.strawberry-mochi",
+      "scale": 1,
+      "sha256": "311e8f99d8320b6f36510e1ce845098808edbe766b9a258915cc40ee3f1f6fd4",
+      "width": 512
+    },
+    {
+      "bytes": 98592,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.acorn.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.acorn.strawberry-mochi",
+      "scale": 2,
+      "sha256": "aefdb9fd8d8eab012a11dae64545b9d9bf391939076b24714342932c9042a559",
+      "width": 1024
+    },
+    {
+      "bytes": 48114,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.baby-dinosaur",
+      "scale": 1,
+      "sha256": "29fae07b9877a2d607985b173669e9956de7b3cc998e54181d9af5d11dcd4076",
+      "width": 512
+    },
+    {
+      "bytes": 121300,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.baby-dinosaur",
+      "scale": 2,
+      "sha256": "9f55c03c96d6e1fd8fe4d4fd27f1bbd998cc9a16571eaea1b50be046ffbcbdb3",
+      "width": 1024
+    },
+    {
+      "bytes": 48270,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.baby-penguin",
+      "scale": 1,
+      "sha256": "78c22a532819da00e77d3d346eb7d829009abb1f32f5fa4ae089622f495f3565",
+      "width": 512
+    },
+    {
+      "bytes": 115738,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.baby-penguin",
+      "scale": 2,
+      "sha256": "1a63b949309b7ae2816a0d7263085e6118a31f906e3c46f6c047f6686f11928d",
+      "width": 1024
+    },
+    {
+      "bytes": 52788,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.honey-bee",
+      "scale": 1,
+      "sha256": "1ccb4ff4357bef352f1f016e62ee52c7d2eac9a20656ac80ee9b643f91c8b8ef",
+      "width": 512
+    },
+    {
+      "bytes": 137030,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.honey-bee",
+      "scale": 2,
+      "sha256": "c9098d643b8aa28571fee685a11a75fd44381cc758e1d4aee93224efe79bf76b",
+      "width": 1024
+    },
+    {
+      "bytes": 47882,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.lavender-lamb",
+      "scale": 1,
+      "sha256": "65c94eb04422a9008346b0d6930022f3fa49594e0e3578dbb26aae9aa70e90b1",
+      "width": 512
+    },
+    {
+      "bytes": 112742,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.lavender-lamb",
+      "scale": 2,
+      "sha256": "4857dee43bdbe7eb09dc2f9566d06c371cb8a14e26e2ba25ecbe88f8958e949a",
+      "width": 1024
+    },
+    {
+      "bytes": 47308,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.peach-mochi",
+      "scale": 1,
+      "sha256": "406920e6db0e07b6dd974528cccaa2831e88c941196e84f5cd9cca3d2887ea93",
+      "width": 512
+    },
+    {
+      "bytes": 115304,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.peach-mochi",
+      "scale": 2,
+      "sha256": "8dceb303a54e97ff34a888978c9e06728f19f3f80bc7e4934644be234b99e13a",
+      "width": 1024
+    },
+    {
+      "bytes": 45466,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.autumn-maple.strawberry-mochi",
+      "scale": 1,
+      "sha256": "e3107f196dfe080e20ae17c04293d013fa2b814775f14afa5dad4a796306ac5f",
+      "width": 512
+    },
+    {
+      "bytes": 105376,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.autumn-maple.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.autumn-maple.strawberry-mochi",
+      "scale": 2,
+      "sha256": "0a1bc3b3400b8e0cbe96818ce1addc5e75b36381a59f76b88f3499ae33bf3e0e",
+      "width": 1024
+    },
+    {
+      "bytes": 43510,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.baby-dinosaur",
+      "scale": 1,
+      "sha256": "a2516fb53b4a777684358a79728ab098a80c03407b973e8c6ca801365424fe75",
+      "width": 512
+    },
+    {
+      "bytes": 111502,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.baby-dinosaur",
+      "scale": 2,
+      "sha256": "d3b237322706ee014afe022395cfb094f3b781a05e4221d968a75d7f8104e616",
+      "width": 1024
+    },
+    {
+      "bytes": 42004,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.baby-penguin",
+      "scale": 1,
+      "sha256": "322e1a85aacd2c42acf42d0017c8e881cbc404d35fe57be0c21a74d94c1f68a2",
+      "width": 512
+    },
+    {
+      "bytes": 99940,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.baby-penguin",
+      "scale": 2,
+      "sha256": "8cc3383c40996c70f0e0564b72e6167b555d32f1cd23eac11092a6b983fb827b",
+      "width": 1024
+    },
+    {
+      "bytes": 47364,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.honey-bee",
+      "scale": 1,
+      "sha256": "ce25fd1dcb07d6b3774caa253b96c5db1e9ac399bbd107a686a9ff6863ffeea5",
+      "width": 512
+    },
+    {
+      "bytes": 114036,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.honey-bee",
+      "scale": 2,
+      "sha256": "231dd28c9c06b78c67aee42110844ac3837450f97ee898ea4cfd35365ca7d770",
+      "width": 1024
+    },
+    {
+      "bytes": 43572,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.lavender-lamb",
+      "scale": 1,
+      "sha256": "c890f0c02e98bc9e5444a5bc9b53587076af4a01656cfcadddea0a6495846848",
+      "width": 512
+    },
+    {
+      "bytes": 104034,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.lavender-lamb",
+      "scale": 2,
+      "sha256": "d12d0e672b538ce1762a2a0b8d751a2e7e1057b0c1937c8cee594648514b7181",
+      "width": 1024
+    },
+    {
+      "bytes": 43420,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.peach-mochi",
+      "scale": 1,
+      "sha256": "12acfe2c8e84bedc83dbb11d53eb66e8487837386522372969af63f9032413dd",
+      "width": 512
+    },
+    {
+      "bytes": 107592,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.peach-mochi",
+      "scale": 2,
+      "sha256": "5c5a6dbf11043f5c1cc5cbda9259dcee3e1ed6dc28563242e67e6b1541d7a3bc",
+      "width": 1024
+    },
+    {
+      "bytes": 40674,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.black-sesame.strawberry-mochi",
+      "scale": 1,
+      "sha256": "526cd0a3bfb5bc1c3a497589ece979a0eb12535f9ca07781de761106a76f09b4",
+      "width": 512
+    },
+    {
+      "bytes": 97738,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.black-sesame.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.black-sesame.strawberry-mochi",
+      "scale": 2,
+      "sha256": "ae7e503df7e9636b17214e8d35e932b85b452b0b832555f8f276b3aa0e0207cd",
+      "width": 1024
+    },
+    {
+      "bytes": 44428,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.blueberry.baby-dinosaur",
+      "scale": 1,
+      "sha256": "9941d762d8b45e1b85c4fad87a803325f61631f4e1472e521b690de3f135cc93",
+      "width": 512
+    },
+    {
+      "bytes": 111366,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.baby-dinosaur",
+      "scale": 2,
+      "sha256": "ab2a1373f0c6192a2a592c9c568e8f1af36708972f34705a8eeb86911e85c026",
+      "width": 1024
+    },
+    {
+      "bytes": 45370,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.blueberry.baby-penguin",
+      "scale": 1,
+      "sha256": "52e6596d7b64c20cae4eda94b969693ba34522f11d14b6bb7ac8fef0dc56124c",
+      "width": 512
+    },
+    {
+      "bytes": 107914,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.baby-penguin",
+      "scale": 2,
+      "sha256": "f25f01417eb15eed3e4344e2a15ca51b2335d52748d248bfdfd50847c1e276e9",
+      "width": 1024
+    },
+    {
+      "bytes": 47986,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.blueberry.honey-bee",
+      "scale": 1,
+      "sha256": "6725bcb25f9127ef854eba60ccf957a98fd8a2551fc813fcde13357270d5e33a",
+      "width": 512
+    },
+    {
+      "bytes": 121146,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.honey-bee",
+      "scale": 2,
+      "sha256": "64b5c335d88cbd0be6a2038dabd14c58cb3b6968bb9ccb138a7306b4b817fac5",
+      "width": 1024
+    },
+    {
+      "bytes": 44796,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.blueberry.lavender-lamb",
+      "scale": 1,
+      "sha256": "17d0c3acaf693892b26bf2965f619a3020660e53d2dff834809552d2d9a0c7c2",
+      "width": 512
+    },
+    {
+      "bytes": 102648,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.lavender-lamb",
+      "scale": 2,
+      "sha256": "df93f57258a749d3ea97bd4025c4882a1dd373de77b4b26ccf06d308c659aae9",
+      "width": 1024
+    },
+    {
+      "bytes": 44772,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.blueberry.peach-mochi",
+      "scale": 1,
+      "sha256": "65837f2384915aa743b75b63ce122894bda1c71ae7ee85c381c14575a1045da3",
+      "width": 512
+    },
+    {
+      "bytes": 114332,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.peach-mochi",
+      "scale": 2,
+      "sha256": "37e72de1e988268d530306c29734f76f5f335d1f245f9e053c0a408a2bfb1be6",
+      "width": 1024
+    },
+    {
+      "bytes": 48162,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.blueberry.strawberry-mochi",
+      "scale": 1,
+      "sha256": "5b80de92d0464f31a94204324e2413495cd874c19f770f284f4212a4cd0d529d",
+      "width": 512
+    },
+    {
+      "bytes": 114866,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.blueberry.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.blueberry.strawberry-mochi",
+      "scale": 2,
+      "sha256": "fd39dda900169754bf360da75d0e6bc99f219b82e152b0096f2a48eb31aabe9b",
+      "width": 1024
+    },
+    {
+      "bytes": 42242,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.chestnut.baby-dinosaur",
+      "scale": 1,
+      "sha256": "b961a73ea8112776078ce1b0c13102b4e47efe585be84d074ea3e1b85cbe9d57",
+      "width": 512
+    },
+    {
+      "bytes": 105090,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.baby-dinosaur",
+      "scale": 2,
+      "sha256": "2fef7d9f4c8b5f67dfa16b17df751fbc23896fb8a0d3cf5b66f018805c0b121d",
+      "width": 1024
+    },
+    {
+      "bytes": 41048,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.chestnut.baby-penguin",
+      "scale": 1,
+      "sha256": "b6622744bf2cb6bc7f3a908cd1d0f40a37f527a8096b4157220e078dae15009a",
+      "width": 512
+    },
+    {
+      "bytes": 95748,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.baby-penguin",
+      "scale": 2,
+      "sha256": "1183765c5f41e250ae00eab91228dd6295446b701c9766a623b8b7f6ef46865e",
+      "width": 1024
+    },
+    {
+      "bytes": 47514,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.chestnut.honey-bee",
+      "scale": 1,
+      "sha256": "4b8f5f7cfa70ccdccccf815b5b8cba9d9bf02f8319350b145295a5f811f501c4",
+      "width": 512
+    },
+    {
+      "bytes": 116042,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.honey-bee",
+      "scale": 2,
+      "sha256": "1f5c9268ec2a690cef55d496eff3007f6e630e9897f303d1412f6eaf79d1eff0",
+      "width": 1024
+    },
+    {
+      "bytes": 43132,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.chestnut.lavender-lamb",
+      "scale": 1,
+      "sha256": "fe37b6688effde5188fe95d7956c6d9b95e13c10591d0ff7f60fc6dc258f5b33",
+      "width": 512
+    },
+    {
+      "bytes": 97960,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.lavender-lamb",
+      "scale": 2,
+      "sha256": "d237005d4b6e968e8a6f0d738f2bb6796e62279051c63c87920cd2d2a84196cd",
+      "width": 1024
+    },
+    {
+      "bytes": 44642,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.chestnut.peach-mochi",
+      "scale": 1,
+      "sha256": "f5b011e0ed5d67ca81ca28e1dcb0c02c9cf0a192b390322f678a304a72aa16ce",
+      "width": 512
+    },
+    {
+      "bytes": 111784,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.peach-mochi",
+      "scale": 2,
+      "sha256": "172200ad19a8bc20b8725d95af2e45ef73f772b8cff0c530743b99aefc27a727",
+      "width": 1024
+    },
+    {
+      "bytes": 41620,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.chestnut.strawberry-mochi",
+      "scale": 1,
+      "sha256": "18a7d5fa0a6e981637f303390f93afd6c62c91955f25625e9a1426715bee8997",
+      "width": 512
+    },
+    {
+      "bytes": 98360,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.chestnut.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.chestnut.strawberry-mochi",
+      "scale": 2,
+      "sha256": "7ebc11458043f7417c718037acd3911bdc96f2448285aa45f01cffd67f9406b5",
+      "width": 1024
+    },
+    {
+      "bytes": 44500,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.baby-dinosaur",
+      "scale": 1,
+      "sha256": "786d118ed6821d1b38b7078ac72b7af3aeb4b128e84fb04a8533e9f5d94ba4c6",
+      "width": 512
+    },
+    {
+      "bytes": 112002,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.baby-dinosaur",
+      "scale": 2,
+      "sha256": "cb821e9272500f4fcbda43c9939e38ebe3f05485cdaea8161438dd45fcc15c91",
+      "width": 1024
+    },
+    {
+      "bytes": 42276,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.baby-penguin",
+      "scale": 1,
+      "sha256": "4059381fe58036cd3733e0b0efba43c9e866069ec9310d625936a32d5c7383ca",
+      "width": 512
+    },
+    {
+      "bytes": 101388,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.baby-penguin",
+      "scale": 2,
+      "sha256": "eeb7a91366d59bb19aa61928363a2140a2d01447efd19c69b50acf24966be397",
+      "width": 1024
+    },
+    {
+      "bytes": 49826,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.honey-bee",
+      "scale": 1,
+      "sha256": "87757f568e59f7adc31cfb731c9e0ce01ff76dba1cd1a6b389bed190ce6a0329",
+      "width": 512
+    },
+    {
+      "bytes": 120762,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.honey-bee",
+      "scale": 2,
+      "sha256": "81229e6afa6cd362199d41ad5571e36453d2a49992c0e401897d273b6207dcb3",
+      "width": 1024
+    },
+    {
+      "bytes": 44178,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.lavender-lamb",
+      "scale": 1,
+      "sha256": "c81663d1e51d7732657c371b4e843361b4ca6bad42ea669b59205876622db589",
+      "width": 512
+    },
+    {
+      "bytes": 104494,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.lavender-lamb",
+      "scale": 2,
+      "sha256": "c937c8913bdda5cae6125fd6ea54923ff2364af16915d2fe43749d01f1e328b8",
+      "width": 1024
+    },
+    {
+      "bytes": 44180,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.peach-mochi",
+      "scale": 1,
+      "sha256": "389023ffd5509c63a68f322d89242f304dcc52f46d3428c8c1c93963b21c505e",
+      "width": 512
+    },
+    {
+      "bytes": 108410,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.peach-mochi",
+      "scale": 2,
+      "sha256": "26b496eb4cf95ed153cd8e853774ed63bd38f06d4f70f1cfa68c89d730647ebc",
+      "width": 1024
+    },
+    {
+      "bytes": 42390,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.cookie-patches.strawberry-mochi",
+      "scale": 1,
+      "sha256": "57fb6fa32303d40477b72fc875b3a3922fc92f24c61096786590f292f996901e",
+      "width": 512
+    },
+    {
+      "bytes": 99844,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.cookie-patches.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.cookie-patches.strawberry-mochi",
+      "scale": 2,
+      "sha256": "da96af83d2371322aeae5e58c5d37ec54fa760a87cc10c7a8fcb189a3f9a7118",
+      "width": 1024
+    },
+    {
+      "bytes": 43894,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.baby-dinosaur",
+      "scale": 1,
+      "sha256": "fe80d1fedd8f913c93a9b02ed30ff6d319f3e554dc76c0361a68ffc443283d60",
+      "width": 512
+    },
+    {
+      "bytes": 112184,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.baby-dinosaur",
+      "scale": 2,
+      "sha256": "67f4e254d6f79cfc7923ef712d7130a781151dc66ce07123ad413487a033fca1",
+      "width": 1024
+    },
+    {
+      "bytes": 44770,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.baby-penguin",
+      "scale": 1,
+      "sha256": "fc2a5547ac44e976eef8031797c5ef9992a785252751ddf9d83b72047475ee62",
+      "width": 512
+    },
+    {
+      "bytes": 110998,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.baby-penguin",
+      "scale": 2,
+      "sha256": "d833b33ae4abfde7e3f061f79732875d67c0941ab175e9a0183ba52362e457e9",
+      "width": 1024
+    },
+    {
+      "bytes": 47172,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.honey-bee",
+      "scale": 1,
+      "sha256": "45c9b65c44db44a96dc0cd40d2860a7eb35c68fcdb68b35a36d29cd987f23462",
+      "width": 512
+    },
+    {
+      "bytes": 113508,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.honey-bee",
+      "scale": 2,
+      "sha256": "424f2c08f968ba415c4a1e791926176ec9a1f3fb5e5a387d26bf070485c82978",
+      "width": 1024
+    },
+    {
+      "bytes": 44984,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.lavender-lamb",
+      "scale": 1,
+      "sha256": "4caddd5a9506a3436fbd5170a96ad178abaa2a25cd6a7fa1468593682adc5210",
+      "width": 512
+    },
+    {
+      "bytes": 104374,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.lavender-lamb",
+      "scale": 2,
+      "sha256": "8da5b774ea132a8c61e408747e13cce80d90f66bd204f341da904879631ac209",
+      "width": 1024
+    },
+    {
+      "bytes": 45502,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.peach-mochi",
+      "scale": 1,
+      "sha256": "eb25518a57b4efd26a0e3275a3e0cd7eceae55e5df3a5306ac727dd6e967d4eb",
+      "width": 512
+    },
+    {
+      "bytes": 111708,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.peach-mochi",
+      "scale": 2,
+      "sha256": "da7011c90add79605b9a71ccbf561c70d3c2eabec2a1950bd4ad5312e418e525",
+      "width": 1024
+    },
+    {
+      "bytes": 43908,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.honey-butter.strawberry-mochi",
+      "scale": 1,
+      "sha256": "8186c3d768c89f5e19a4dcd0475ca0e53d2ff0229dbbdac74d8e1451a2bdab84",
+      "width": 512
+    },
+    {
+      "bytes": 103564,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.honey-butter.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.honey-butter.strawberry-mochi",
+      "scale": 2,
+      "sha256": "5e4b694ed309236eb1ec1c5b2884d081524d0b4966d2f61e60361a0acbd590e0",
+      "width": 1024
+    },
+    {
+      "bytes": 44058,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.baby-dinosaur",
+      "scale": 1,
+      "sha256": "41cc13ad0a57a7a6447abcf7e99907210f410afb292aa53c816f8b914707ddcb",
+      "width": 512
+    },
+    {
+      "bytes": 115204,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.baby-dinosaur",
+      "scale": 2,
+      "sha256": "4efdc951f692078c0e49c3e11ea86ab5099c91723cdf20bd758b047cee0dbc86",
+      "width": 1024
+    },
+    {
+      "bytes": 44698,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.baby-penguin",
+      "scale": 1,
+      "sha256": "b32ec7934c9dae0be2b9cfdd2705c76a42f8b69169feaf843eb1fc054b867c45",
+      "width": 512
+    },
+    {
+      "bytes": 103022,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.baby-penguin",
+      "scale": 2,
+      "sha256": "c88521d0dc5f1bd1392bbe5d67c02b72e4aa4bbcdb94b500cc1e763fac9766b0",
+      "width": 1024
+    },
+    {
+      "bytes": 48788,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.honey-bee",
+      "scale": 1,
+      "sha256": "2e4e4854ec85b8dad8363467796ff92097e70561856bbea56af93c6dfb7d6643",
+      "width": 512
+    },
+    {
+      "bytes": 116834,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.honey-bee",
+      "scale": 2,
+      "sha256": "7f02524524b40b6922d08f8499b7541c9207c1216da0b996036d20e4b800db3d",
+      "width": 1024
+    },
+    {
+      "bytes": 45116,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.lavender-lamb",
+      "scale": 1,
+      "sha256": "eb423a5e0585b7c9ee7bb01684fc4dbeb314e162ea1f012ce060421d5452903b",
+      "width": 512
+    },
+    {
+      "bytes": 101396,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.lavender-lamb",
+      "scale": 2,
+      "sha256": "3a8b84e3faa5d4dd42526b73d1da7632f71a4a0746562de5d55590c0390c715d",
+      "width": 1024
+    },
+    {
+      "bytes": 47246,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.peach-mochi",
+      "scale": 1,
+      "sha256": "9426519c85669f42a402c35ebe98ed8cf04f52cb71bc59ed80421e1ef354da5e",
+      "width": 512
+    },
+    {
+      "bytes": 115830,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.peach-mochi",
+      "scale": 2,
+      "sha256": "3f3c9ecd31e168284e17b2ac022f8b067b1a3f329521ee09b6df66c67df7f802",
+      "width": 1024
+    },
+    {
+      "bytes": 43226,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.matcha-forest.strawberry-mochi",
+      "scale": 1,
+      "sha256": "b4b90a8a1f216155edc61e465bb71f923a69b3873e613b57661cb6d2bec461f7",
+      "width": 512
+    },
+    {
+      "bytes": 99030,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.matcha-forest.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.matcha-forest.strawberry-mochi",
+      "scale": 2,
+      "sha256": "e8d217dddc62cb0bd8708070bb06db1dd248bcee6dcc8791f026362cff39b06f",
+      "width": 1024
+    },
+    {
+      "bytes": 42718,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.baby-dinosaur",
+      "scale": 1,
+      "sha256": "6fe23dfebf0f42edbddb4c6f5729e2d973fe869a0774149ebfafef4caa4ed752",
+      "width": 512
+    },
+    {
+      "bytes": 105348,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.baby-dinosaur",
+      "scale": 2,
+      "sha256": "9dba752d7fa960f18b865d0e2eefbd3149c2260e7e705442aa5a7cc7e488015f",
+      "width": 1024
+    },
+    {
+      "bytes": 41796,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.baby-penguin",
+      "scale": 1,
+      "sha256": "88c259bf4c38ee2b6cea85336748d989384d469c4844035eba7b267d61c4f11d",
+      "width": 512
+    },
+    {
+      "bytes": 98084,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.baby-penguin",
+      "scale": 2,
+      "sha256": "80b4779aea76ab696a2f578689b3a8a2e466eb85a7ebbb21f9dacde68b4fb28f",
+      "width": 1024
+    },
+    {
+      "bytes": 46854,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.honey-bee",
+      "scale": 1,
+      "sha256": "bc2ac27d2646ef8a3b5f49125ee37f13420589693d46aa645108642433e96c71",
+      "width": 512
+    },
+    {
+      "bytes": 112434,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.honey-bee",
+      "scale": 2,
+      "sha256": "956d61e77f03b1c87119ee6faff7ec2c2488c4885b328ff7aa53364b0b8ee0b3",
+      "width": 1024
+    },
+    {
+      "bytes": 43768,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.lavender-lamb",
+      "scale": 1,
+      "sha256": "383050524927b618e11ce7195884cc4e2fbe451b8451fe1e45b46c69fcce3328",
+      "width": 512
+    },
+    {
+      "bytes": 102584,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.lavender-lamb",
+      "scale": 2,
+      "sha256": "69ea3fe57b8d41a1c82f797f844c389eb4612a2a0f922deb5c2877e3f24631a8",
+      "width": 1024
+    },
+    {
+      "bytes": 43250,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.peach-mochi",
+      "scale": 1,
+      "sha256": "88f880550cc03ffbcea537a401593219b898021bbdfdb551b90b82271b933c01",
+      "width": 512
+    },
+    {
+      "bytes": 106476,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.peach-mochi",
+      "scale": 2,
+      "sha256": "21952ac60d73c98be5bd926a938f3a45f4f4a0ead4e6a4756434a0df205ad4fc",
+      "width": 1024
+    },
+    {
+      "bytes": 41192,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.milk-cream.strawberry-mochi",
+      "scale": 1,
+      "sha256": "615aa9668d817ad7c85fba715ca6379b2fd8bf27d5c5704bd43925e26ccfb695",
+      "width": 512
+    },
+    {
+      "bytes": 98246,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.milk-cream.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.milk-cream.strawberry-mochi",
+      "scale": 2,
+      "sha256": "f779e2d814c9d2ac80c38b6d71d9aba0734eb3e1cdc25faf96b827bb6939feed",
+      "width": 1024
+    },
+    {
+      "bytes": 44832,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.baby-dinosaur",
+      "scale": 1,
+      "sha256": "a7a42b2a64b326e2b9e6158f6941f37194f51eb20aab61efd3dcee3a5405358b",
+      "width": 512
+    },
+    {
+      "bytes": 111652,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.baby-dinosaur",
+      "scale": 2,
+      "sha256": "20800973e9ecbffb8b9779955d741175e815db167a4e3f9a97c689874ca19c28",
+      "width": 1024
+    },
+    {
+      "bytes": 45796,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.baby-penguin",
+      "scale": 1,
+      "sha256": "f17228e4d52f7a722a58f23ebc56b2d6aa09227caa809932a7a92faf2709f77c",
+      "width": 512
+    },
+    {
+      "bytes": 108176,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.baby-penguin",
+      "scale": 2,
+      "sha256": "c9c4c04a761af70dfe14f4a378a6ccf12105ddd50979f3de108d0f124d419072",
+      "width": 1024
+    },
+    {
+      "bytes": 49004,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.honey-bee",
+      "scale": 1,
+      "sha256": "e50807caff100189c0687b1c162b977758bd2f40853ab3c78c2556f0af1e858e",
+      "width": 512
+    },
+    {
+      "bytes": 118302,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.honey-bee",
+      "scale": 2,
+      "sha256": "2d94a62beab63cb499839f705a2cc2d891dcfd1588a53e518ac9b7ab3fb52d3a",
+      "width": 1024
+    },
+    {
+      "bytes": 46430,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.lavender-lamb",
+      "scale": 1,
+      "sha256": "f98636ab0984b2724dd45a960031dd3f8063b85871b5a7843f5c2e5f10dd5c74",
+      "width": 512
+    },
+    {
+      "bytes": 104696,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.lavender-lamb",
+      "scale": 2,
+      "sha256": "02817891f3bfea78d9841e800c7110ff1d4a94f59ba973a79a8e542961037bc0",
+      "width": 1024
+    },
+    {
+      "bytes": 46668,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.peach-mochi",
+      "scale": 1,
+      "sha256": "848d1b6188b676eceababe5e1ffed92993f6819be296815608019ac760289057",
+      "width": 512
+    },
+    {
+      "bytes": 115470,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.peach-mochi",
+      "scale": 2,
+      "sha256": "f7ba6ab420cb2d1b2b50a9f47591069e54d22358354f70797c5137ddb41fd22f",
+      "width": 1024
+    },
+    {
+      "bytes": 43638,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.mint-choco.strawberry-mochi",
+      "scale": 1,
+      "sha256": "d6bc36d27c67a5a7aaf4d3f61e78bb69f67290eb731195b286c381ed5ab352f1",
+      "width": 512
+    },
+    {
+      "bytes": 103194,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.mint-choco.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.mint-choco.strawberry-mochi",
+      "scale": 2,
+      "sha256": "449e0b7ae49190011fca1ed39bfd5e6cb330b539bc9c5a19e747d44ce983a096",
+      "width": 1024
+    },
+    {
+      "bytes": 45194,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.starry-night.baby-dinosaur",
+      "scale": 1,
+      "sha256": "25d62baed0a16d38f232d485c73c4e0eb5f8e3c59ce6768547fda47033ff2bde",
+      "width": 512
+    },
+    {
+      "bytes": 116676,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.baby-dinosaur",
+      "scale": 2,
+      "sha256": "57ea689eb799bf3d0784d19cfa3fec1c3d7c2847dbf829e56fbb86c0984f09d2",
+      "width": 1024
+    },
+    {
+      "bytes": 44806,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.starry-night.baby-penguin",
+      "scale": 1,
+      "sha256": "0b424ff6f5145a94e6682d9f63cbb07c63e3d5629068b38a174079ed4f8fbba2",
+      "width": 512
+    },
+    {
+      "bytes": 106492,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.baby-penguin",
+      "scale": 2,
+      "sha256": "cb8349f0b7e387b08292fc0e827d2e883359a9c4f6fe3b67267bd4c267b3f9dc",
+      "width": 1024
+    },
+    {
+      "bytes": 49656,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.starry-night.honey-bee",
+      "scale": 1,
+      "sha256": "f0d64fb91ca7ea51da2743276ac16af19bf98aba8f0b3fe8d5bc5e199233deb7",
+      "width": 512
+    },
+    {
+      "bytes": 114912,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.honey-bee",
+      "scale": 2,
+      "sha256": "98a48c9b9b2ae7db305e0cba48257dd5239bf492657f123558175d20a8d7953d",
+      "width": 1024
+    },
+    {
+      "bytes": 46924,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.starry-night.lavender-lamb",
+      "scale": 1,
+      "sha256": "bbf025f7ab84fa43106b7d51844b25c79ff2d6b76d2b6b00a2330f104934bd78",
+      "width": 512
+    },
+    {
+      "bytes": 109606,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.lavender-lamb",
+      "scale": 2,
+      "sha256": "17f06579001e2cd4cf0192a7f6f8bf39e56fd3fc8870c608dba4eae83428cad7",
+      "width": 1024
+    },
+    {
+      "bytes": 46748,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.starry-night.peach-mochi",
+      "scale": 1,
+      "sha256": "4b9d4b9628e259b434c90898c230f0460bdb1578224b2f7748b2c43d52b2657e",
+      "width": 512
+    },
+    {
+      "bytes": 123822,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.peach-mochi",
+      "scale": 2,
+      "sha256": "d3dba0efa0c9820d1e1a11d5b3c55bf51b6d1565b9045160a0e48150d2b2f085",
+      "width": 1024
+    },
+    {
+      "bytes": 43802,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.starry-night.strawberry-mochi",
+      "scale": 1,
+      "sha256": "035fa8c63f484c1ff1c32034f9ea4a181a600888659f74fc5df21438f29024f7",
+      "width": 512
+    },
+    {
+      "bytes": 102698,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.starry-night.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.starry-night.strawberry-mochi",
+      "scale": 2,
+      "sha256": "2e4867b3d647005d9c3baa30d048629da4d6f7b74e1a8d7192c6c8bd7d568687",
+      "width": 1024
+    },
+    {
+      "bytes": 43782,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.baby-dinosaur.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.baby-dinosaur",
+      "scale": 1,
+      "sha256": "fef6f96c860cb053032f66fe918fdf8d0cf2346b9d22f0fc56924fcd1c41c243",
+      "width": 512
+    },
+    {
+      "bytes": 108378,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.baby-dinosaur@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.baby-dinosaur",
+      "scale": 2,
+      "sha256": "5a1e265bde60c07519f99e0ca8c57c0aec3a21e113f5c26dd7116bc9dd0e4058",
+      "width": 1024
+    },
+    {
+      "bytes": 46538,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.baby-penguin.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.baby-penguin",
+      "scale": 1,
+      "sha256": "8cc78656d1ba4396f41004d513509bb164ac205d405a4574da8174438658a454",
+      "width": 512
+    },
+    {
+      "bytes": 115256,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.baby-penguin@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.baby-penguin",
+      "scale": 2,
+      "sha256": "9cd7749db943b47e716b83533b29003601133c958a6f9d210dd7049b552df5cf",
+      "width": 1024
+    },
+    {
+      "bytes": 49004,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.honey-bee.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.honey-bee",
+      "scale": 1,
+      "sha256": "73dbc48413501765c763cdb89dda372b40fcc2b538e00f24513d317ed5d94224",
+      "width": 512
+    },
+    {
+      "bytes": 115430,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.honey-bee@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.honey-bee",
+      "scale": 2,
+      "sha256": "79b3fc4da6a29fabfac1c2405a3fe6f3577559ace429dd718809d35128c71af8",
+      "width": 1024
+    },
+    {
+      "bytes": 42342,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.lavender-lamb.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.lavender-lamb",
+      "scale": 1,
+      "sha256": "89add41a8f7c73b7b2b6bc775db79b3ae2c3021598831bf7127c489fa6ba987e",
+      "width": 512
+    },
+    {
+      "bytes": 98996,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.lavender-lamb@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.lavender-lamb",
+      "scale": 2,
+      "sha256": "24ad6361dae43471384e1bc9a75ce56dc9d59741d5fd6248bd44a33171476c0f",
+      "width": 1024
+    },
+    {
+      "bytes": 45588,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.peach-mochi.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.peach-mochi",
+      "scale": 1,
+      "sha256": "1afdbbc11860c97ce128336ff83572da0dc2fc6b31db395b1c1e82a438e10360",
+      "width": 512
+    },
+    {
+      "bytes": 114520,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.peach-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.peach-mochi",
+      "scale": 2,
+      "sha256": "b21cc3d0cb07a03ccd0cbd96b356682eb3969efd46b4af0a7bffd362d3b336e6",
+      "width": 1024
+    },
+    {
+      "bytes": 42128,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.strawberry-mochi.webp",
+      "height": 512,
+      "id": "avatar.strawberry-milk.strawberry-mochi",
+      "scale": 1,
+      "sha256": "6a8783b285453fbfca72f3f0e0821abd079cf7ba5b84da46cfc9a1409fc95e2d",
+      "width": 512
+    },
+    {
+      "bytes": 99896,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/runtime/avatar.strawberry-milk.strawberry-mochi@2x.webp",
+      "height": 1024,
+      "id": "avatar.strawberry-milk.strawberry-mochi",
+      "scale": 2,
+      "sha256": "81648529c749345e355462f203aaaab403f6e03b21d82327d29878192fe74261",
+      "width": 1024
+    },
+    {
+      "bytes": 15682,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.baby-dinosaur.webp",
+      "height": 128,
+      "id": "outfit.baby-dinosaur.thumbnail",
+      "scale": 1,
+      "sha256": "660f6391b01be3df0f8b63e9ce8224c914241a7cf1e676da522f97aef800253c",
+      "width": 128
+    },
+    {
+      "bytes": 15506,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.baby-penguin.webp",
+      "height": 128,
+      "id": "outfit.baby-penguin.thumbnail",
+      "scale": 1,
+      "sha256": "b30880af962704cf9081d4fd4fca25dadc0549aac405a43dd124520638fa2cb0",
+      "width": 128
+    },
+    {
+      "bytes": 15942,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.honey-bee.webp",
+      "height": 128,
+      "id": "outfit.honey-bee.thumbnail",
+      "scale": 1,
+      "sha256": "b76b5f9c0b5d270d958a19a7aeed693e4a018f796f32ce09100aabc119b6d862",
+      "width": 128
+    },
+    {
+      "bytes": 15818,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.lavender-lamb.webp",
+      "height": 128,
+      "id": "outfit.lavender-lamb.thumbnail",
+      "scale": 1,
+      "sha256": "9ca9936ddbd3176fd8ce527c4801ce865b3d8429984c97d92c39846541ba04a1",
+      "width": 128
+    },
+    {
+      "bytes": 16212,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.peach-mochi.webp",
+      "height": 128,
+      "id": "outfit.peach-mochi.thumbnail",
+      "scale": 1,
+      "sha256": "3f9a978c98d0bd6e01dc3ed2355883f76958ce2b3262dc82c0cc9f87333bc93f",
+      "width": 128
+    },
+    {
+      "bytes": 15066,
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v4-r1/images/thumbnails/outfit.strawberry-mochi.webp",
+      "height": 128,
+      "id": "outfit.strawberry-mochi.thumbnail",
+      "scale": 1,
+      "sha256": "aa7ce0f061e77c4fc3bb473f42251602887642a3cbabc75cc7882ad3cca15944",
+      "width": 128
+    }
+  ],
+  "reused": [
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.butter-chick.webp",
+      "id": "avatar.acorn.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.butter-chick@2x.webp",
+      "id": "avatar.acorn.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.cloud-bunny.webp",
+      "id": "avatar.acorn.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.cloud-bunny@2x.webp",
+      "id": "avatar.acorn.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.clover-frog.webp",
+      "id": "avatar.acorn.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.clover-frog@2x.webp",
+      "id": "avatar.acorn.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.forest-mushroom.webp",
+      "id": "avatar.acorn.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.acorn.forest-mushroom@2x.webp",
+      "id": "avatar.acorn.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.honey-bear.webp",
+      "id": "avatar.acorn.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.honey-bear@2x.webp",
+      "id": "avatar.acorn.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.moonlight-pajamas.webp",
+      "id": "avatar.acorn.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.moonlight-pajamas@2x.webp",
+      "id": "avatar.acorn.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.none.webp",
+      "id": "avatar.acorn.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.acorn.none@2x.webp",
+      "id": "avatar.acorn.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.butter-chick.webp",
+      "id": "avatar.autumn-maple.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.butter-chick@2x.webp",
+      "id": "avatar.autumn-maple.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.cloud-bunny.webp",
+      "id": "avatar.autumn-maple.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.cloud-bunny@2x.webp",
+      "id": "avatar.autumn-maple.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.clover-frog.webp",
+      "id": "avatar.autumn-maple.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.clover-frog@2x.webp",
+      "id": "avatar.autumn-maple.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.forest-mushroom.webp",
+      "id": "avatar.autumn-maple.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.autumn-maple.forest-mushroom@2x.webp",
+      "id": "avatar.autumn-maple.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.honey-bear.webp",
+      "id": "avatar.autumn-maple.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.honey-bear@2x.webp",
+      "id": "avatar.autumn-maple.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.moonlight-pajamas.webp",
+      "id": "avatar.autumn-maple.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.moonlight-pajamas@2x.webp",
+      "id": "avatar.autumn-maple.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.none.webp",
+      "id": "avatar.autumn-maple.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.autumn-maple.none@2x.webp",
+      "id": "avatar.autumn-maple.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.butter-chick.webp",
+      "id": "avatar.black-sesame.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.butter-chick@2x.webp",
+      "id": "avatar.black-sesame.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.cloud-bunny.webp",
+      "id": "avatar.black-sesame.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.cloud-bunny@2x.webp",
+      "id": "avatar.black-sesame.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.clover-frog.webp",
+      "id": "avatar.black-sesame.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.clover-frog@2x.webp",
+      "id": "avatar.black-sesame.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.forest-mushroom.webp",
+      "id": "avatar.black-sesame.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.black-sesame.forest-mushroom@2x.webp",
+      "id": "avatar.black-sesame.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.honey-bear.webp",
+      "id": "avatar.black-sesame.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.honey-bear@2x.webp",
+      "id": "avatar.black-sesame.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.moonlight-pajamas.webp",
+      "id": "avatar.black-sesame.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.moonlight-pajamas@2x.webp",
+      "id": "avatar.black-sesame.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.none.webp",
+      "id": "avatar.black-sesame.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.black-sesame.none@2x.webp",
+      "id": "avatar.black-sesame.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.butter-chick.webp",
+      "id": "avatar.blueberry.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.butter-chick@2x.webp",
+      "id": "avatar.blueberry.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.cloud-bunny.webp",
+      "id": "avatar.blueberry.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.cloud-bunny@2x.webp",
+      "id": "avatar.blueberry.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.clover-frog.webp",
+      "id": "avatar.blueberry.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.clover-frog@2x.webp",
+      "id": "avatar.blueberry.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.forest-mushroom.webp",
+      "id": "avatar.blueberry.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.blueberry.forest-mushroom@2x.webp",
+      "id": "avatar.blueberry.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.honey-bear.webp",
+      "id": "avatar.blueberry.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.honey-bear@2x.webp",
+      "id": "avatar.blueberry.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.moonlight-pajamas.webp",
+      "id": "avatar.blueberry.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.moonlight-pajamas@2x.webp",
+      "id": "avatar.blueberry.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.none.webp",
+      "id": "avatar.blueberry.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.blueberry.none@2x.webp",
+      "id": "avatar.blueberry.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.butter-chick.webp",
+      "id": "avatar.chestnut.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.butter-chick@2x.webp",
+      "id": "avatar.chestnut.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.cloud-bunny.webp",
+      "id": "avatar.chestnut.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.cloud-bunny@2x.webp",
+      "id": "avatar.chestnut.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.clover-frog.webp",
+      "id": "avatar.chestnut.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.clover-frog@2x.webp",
+      "id": "avatar.chestnut.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.forest-mushroom.webp",
+      "id": "avatar.chestnut.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.chestnut.forest-mushroom@2x.webp",
+      "id": "avatar.chestnut.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.honey-bear.webp",
+      "id": "avatar.chestnut.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.honey-bear@2x.webp",
+      "id": "avatar.chestnut.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.moonlight-pajamas.webp",
+      "id": "avatar.chestnut.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.moonlight-pajamas@2x.webp",
+      "id": "avatar.chestnut.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.none.webp",
+      "id": "avatar.chestnut.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.chestnut.none@2x.webp",
+      "id": "avatar.chestnut.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.butter-chick.webp",
+      "id": "avatar.cookie-patches.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.butter-chick@2x.webp",
+      "id": "avatar.cookie-patches.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.cloud-bunny.webp",
+      "id": "avatar.cookie-patches.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.cloud-bunny@2x.webp",
+      "id": "avatar.cookie-patches.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.clover-frog.webp",
+      "id": "avatar.cookie-patches.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.clover-frog@2x.webp",
+      "id": "avatar.cookie-patches.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.forest-mushroom.webp",
+      "id": "avatar.cookie-patches.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.cookie-patches.forest-mushroom@2x.webp",
+      "id": "avatar.cookie-patches.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.honey-bear.webp",
+      "id": "avatar.cookie-patches.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.honey-bear@2x.webp",
+      "id": "avatar.cookie-patches.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.moonlight-pajamas.webp",
+      "id": "avatar.cookie-patches.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.moonlight-pajamas@2x.webp",
+      "id": "avatar.cookie-patches.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.none.webp",
+      "id": "avatar.cookie-patches.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.cookie-patches.none@2x.webp",
+      "id": "avatar.cookie-patches.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.butter-chick.webp",
+      "id": "avatar.honey-butter.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.butter-chick@2x.webp",
+      "id": "avatar.honey-butter.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.cloud-bunny.webp",
+      "id": "avatar.honey-butter.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.cloud-bunny@2x.webp",
+      "id": "avatar.honey-butter.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.clover-frog.webp",
+      "id": "avatar.honey-butter.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.clover-frog@2x.webp",
+      "id": "avatar.honey-butter.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.forest-mushroom.webp",
+      "id": "avatar.honey-butter.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.honey-butter.forest-mushroom@2x.webp",
+      "id": "avatar.honey-butter.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.honey-bear.webp",
+      "id": "avatar.honey-butter.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.honey-bear@2x.webp",
+      "id": "avatar.honey-butter.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.moonlight-pajamas.webp",
+      "id": "avatar.honey-butter.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.moonlight-pajamas@2x.webp",
+      "id": "avatar.honey-butter.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.none.webp",
+      "id": "avatar.honey-butter.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.honey-butter.none@2x.webp",
+      "id": "avatar.honey-butter.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.butter-chick.webp",
+      "id": "avatar.matcha-forest.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.butter-chick@2x.webp",
+      "id": "avatar.matcha-forest.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.cloud-bunny.webp",
+      "id": "avatar.matcha-forest.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.cloud-bunny@2x.webp",
+      "id": "avatar.matcha-forest.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.clover-frog.webp",
+      "id": "avatar.matcha-forest.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.clover-frog@2x.webp",
+      "id": "avatar.matcha-forest.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.forest-mushroom.webp",
+      "id": "avatar.matcha-forest.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.matcha-forest.forest-mushroom@2x.webp",
+      "id": "avatar.matcha-forest.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.honey-bear.webp",
+      "id": "avatar.matcha-forest.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.honey-bear@2x.webp",
+      "id": "avatar.matcha-forest.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.moonlight-pajamas.webp",
+      "id": "avatar.matcha-forest.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.moonlight-pajamas@2x.webp",
+      "id": "avatar.matcha-forest.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.none.webp",
+      "id": "avatar.matcha-forest.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.matcha-forest.none@2x.webp",
+      "id": "avatar.matcha-forest.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.butter-chick.webp",
+      "id": "avatar.milk-cream.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.butter-chick@2x.webp",
+      "id": "avatar.milk-cream.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.cloud-bunny.webp",
+      "id": "avatar.milk-cream.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.cloud-bunny@2x.webp",
+      "id": "avatar.milk-cream.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.clover-frog.webp",
+      "id": "avatar.milk-cream.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.clover-frog@2x.webp",
+      "id": "avatar.milk-cream.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.forest-mushroom.webp",
+      "id": "avatar.milk-cream.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.milk-cream.forest-mushroom@2x.webp",
+      "id": "avatar.milk-cream.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.honey-bear.webp",
+      "id": "avatar.milk-cream.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.honey-bear@2x.webp",
+      "id": "avatar.milk-cream.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.moonlight-pajamas.webp",
+      "id": "avatar.milk-cream.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.moonlight-pajamas@2x.webp",
+      "id": "avatar.milk-cream.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.none.webp",
+      "id": "avatar.milk-cream.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.milk-cream.none@2x.webp",
+      "id": "avatar.milk-cream.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.butter-chick.webp",
+      "id": "avatar.mint-choco.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.butter-chick@2x.webp",
+      "id": "avatar.mint-choco.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.cloud-bunny.webp",
+      "id": "avatar.mint-choco.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.cloud-bunny@2x.webp",
+      "id": "avatar.mint-choco.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.clover-frog.webp",
+      "id": "avatar.mint-choco.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.clover-frog@2x.webp",
+      "id": "avatar.mint-choco.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.forest-mushroom.webp",
+      "id": "avatar.mint-choco.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.mint-choco.forest-mushroom@2x.webp",
+      "id": "avatar.mint-choco.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.honey-bear.webp",
+      "id": "avatar.mint-choco.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.honey-bear@2x.webp",
+      "id": "avatar.mint-choco.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.moonlight-pajamas.webp",
+      "id": "avatar.mint-choco.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.moonlight-pajamas@2x.webp",
+      "id": "avatar.mint-choco.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.none.webp",
+      "id": "avatar.mint-choco.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.mint-choco.none@2x.webp",
+      "id": "avatar.mint-choco.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.butter-chick.webp",
+      "id": "avatar.starry-night.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.butter-chick@2x.webp",
+      "id": "avatar.starry-night.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.cloud-bunny.webp",
+      "id": "avatar.starry-night.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.cloud-bunny@2x.webp",
+      "id": "avatar.starry-night.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.clover-frog.webp",
+      "id": "avatar.starry-night.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.clover-frog@2x.webp",
+      "id": "avatar.starry-night.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.forest-mushroom.webp",
+      "id": "avatar.starry-night.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.starry-night.forest-mushroom@2x.webp",
+      "id": "avatar.starry-night.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.honey-bear.webp",
+      "id": "avatar.starry-night.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.honey-bear@2x.webp",
+      "id": "avatar.starry-night.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.moonlight-pajamas.webp",
+      "id": "avatar.starry-night.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.moonlight-pajamas@2x.webp",
+      "id": "avatar.starry-night.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.none.webp",
+      "id": "avatar.starry-night.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.starry-night.none@2x.webp",
+      "id": "avatar.starry-night.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.butter-chick.webp",
+      "id": "avatar.strawberry-milk.butter-chick",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.butter-chick@2x.webp",
+      "id": "avatar.strawberry-milk.butter-chick",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.cloud-bunny.webp",
+      "id": "avatar.strawberry-milk.cloud-bunny",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.cloud-bunny@2x.webp",
+      "id": "avatar.strawberry-milk.cloud-bunny",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.clover-frog.webp",
+      "id": "avatar.strawberry-milk.clover-frog",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.clover-frog@2x.webp",
+      "id": "avatar.strawberry-milk.clover-frog",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.forest-mushroom.webp",
+      "id": "avatar.strawberry-milk.forest-mushroom",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/runtime/avatar.strawberry-milk.forest-mushroom@2x.webp",
+      "id": "avatar.strawberry-milk.forest-mushroom",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.honey-bear.webp",
+      "id": "avatar.strawberry-milk.honey-bear",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.honey-bear@2x.webp",
+      "id": "avatar.strawberry-milk.honey-bear",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.moonlight-pajamas.webp",
+      "id": "avatar.strawberry-milk.moonlight-pajamas",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.moonlight-pajamas@2x.webp",
+      "id": "avatar.strawberry-milk.moonlight-pajamas",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.none.webp",
+      "id": "avatar.strawberry-milk.none",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/runtime/avatar.strawberry-milk.none@2x.webp",
+      "id": "avatar.strawberry-milk.none",
+      "scale": 2
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.acorn.webp",
+      "id": "body.acorn.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.autumn-maple.webp",
+      "id": "body.autumn-maple.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.black-sesame.webp",
+      "id": "body.black-sesame.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.blueberry.webp",
+      "id": "body.blueberry.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.chestnut.webp",
+      "id": "body.chestnut.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.cookie-patches.webp",
+      "id": "body.cookie-patches.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.honey-butter.webp",
+      "id": "body.honey-butter.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.matcha-forest.webp",
+      "id": "body.matcha-forest.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.milk-cream.webp",
+      "id": "body.milk-cream.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.mint-choco.webp",
+      "id": "body.mint-choco.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.starry-night.webp",
+      "id": "body.starry-night.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/body.strawberry-milk.webp",
+      "id": "body.strawberry-milk.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/thumbnails/outfit.butter-chick.webp",
+      "id": "outfit.butter-chick.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/outfit.cloud-bunny.webp",
+      "id": "outfit.cloud-bunny.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/thumbnails/outfit.clover-frog.webp",
+      "id": "outfit.clover-frog.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v2-r1/images/thumbnails/outfit.forest-mushroom.webp",
+      "id": "outfit.forest-mushroom.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/outfit.honey-bear.webp",
+      "id": "outfit.honey-bear.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/thumbnails/outfit.moonlight-pajamas.webp",
+      "id": "outfit.moonlight-pajamas.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/cozy-attic.webp",
+      "id": "theme.cozy-attic.hero",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/cozy-attic-preview.webp",
+      "id": "theme.cozy-attic.preview",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/thumbnails/theme.cozy-attic.webp",
+      "id": "theme.cozy-attic.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/cottage.webp",
+      "id": "theme.cozy.hero",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/cottage-preview.webp",
+      "id": "theme.cozy.preview",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/thumbnails/theme.cozy.webp",
+      "id": "theme.cozy.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/rainy-bookroom.webp",
+      "id": "theme.rainy-bookroom.hero",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/rainy-bookroom-preview.webp",
+      "id": "theme.rainy-bookroom.preview",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/thumbnails/theme.rainy-bookroom.webp",
+      "id": "theme.rainy-bookroom.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/moonroom.webp",
+      "id": "theme.starry-forest.hero",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/moonroom-preview.webp",
+      "id": "theme.starry-forest.preview",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/thumbnails/theme.starry-forest.webp",
+      "id": "theme.starry-forest.thumbnail",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/greenhouse.webp",
+      "id": "theme.sunny-forest.hero",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/themes/greenhouse-preview.webp",
+      "id": "theme.sunny-forest.preview",
+      "scale": 1
+    },
+    {
+      "file": "frontend/apps/native/assets/my-home/delivery/my-home-v3-r1/images/thumbnails/theme.sunny-forest.webp",
+      "id": "theme.sunny-forest.thumbnail",
+      "scale": 1
+    }
+  ]
+}

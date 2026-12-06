@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Feature"
+  short_description: "Prepare a PinPop spec and merge-safe work decomposition"
+  default_prompt: "Use $plan-feature to prepare the spec and Planned work items for approval."

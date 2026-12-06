@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "batches": [
+    [{ "provider": "apify", "index": 0 }],
+    [{ "provider": "apify", "index": 1 }]
+  ]
+}

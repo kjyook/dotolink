@@ -1,0 +1,246 @@
+column-grant|community_comment|body|UPDATE
+column-grant|community_comment|deleted_at|UPDATE
+column-grant|community_comment|edited_at|UPDATE
+column-grant|community_comment|hidden_at|UPDATE
+column-grant|community_comment|moderated_at|UPDATE
+column-grant|community_comment|moderation_state|UPDATE
+column-grant|community_comment|revision|UPDATE
+column-grant|community_comment|updated_at|UPDATE
+column-grant|community_post|body|UPDATE
+column-grant|community_post|deleted_at|UPDATE
+column-grant|community_post|edited_at|UPDATE
+column-grant|community_post|hidden_at|UPDATE
+column-grant|community_post|moderated_at|UPDATE
+column-grant|community_post|moderation_state|UPDATE
+column-grant|community_post|revision|UPDATE
+column-grant|community_post|topic|UPDATE
+column-grant|community_post|updated_at|UPDATE
+column-grant|community_report|review_state|UPDATE
+column-grant|community_report|reviewed_at|UPDATE
+column|community_block|1|id|uuid|true|||
+column|community_block|2|blocker_id|uuid|true|||
+column|community_block|3|blocked_id|uuid|true|||
+column|community_block|4|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_comment|10|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_comment|11|updated_at|timestamp with time zone|true|||clock_timestamp()
+column|community_comment|12|edited_at|timestamp with time zone|false|||
+column|community_comment|1|id|uuid|true|||
+column|community_comment|2|post_id|uuid|true|||
+column|community_comment|3|author_id|uuid|true|||
+column|community_comment|4|body|text|true|||
+column|community_comment|5|moderation_state|text|true|||'VISIBLE'::text
+column|community_comment|6|hidden_at|timestamp with time zone|false|||
+column|community_comment|7|moderated_at|timestamp with time zone|false|||
+column|community_comment|8|deleted_at|timestamp with time zone|false|||
+column|community_comment|9|revision|integer|true|||1
+column|community_moderation_action|1|id|uuid|true|||
+column|community_moderation_action|2|actor_id|uuid|false|||
+column|community_moderation_action|3|target_kind|text|true|||
+column|community_moderation_action|4|target_id|uuid|true|||
+column|community_moderation_action|5|action|text|true|||
+column|community_moderation_action|6|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_post_place|1|post_id|uuid|true|||
+column|community_post_place|2|position|smallint|true|||
+column|community_post_place|3|place_scheme|text|true|||
+column|community_post_place|4|place_id|text|true|||
+column|community_post|10|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_post|11|updated_at|timestamp with time zone|true|||clock_timestamp()
+column|community_post|12|edited_at|timestamp with time zone|false|||
+column|community_post|1|id|uuid|true|||
+column|community_post|2|author_id|uuid|true|||
+column|community_post|3|topic|text|true|||
+column|community_post|4|body|text|true|||
+column|community_post|5|moderation_state|text|true|||'VISIBLE'::text
+column|community_post|6|hidden_at|timestamp with time zone|false|||
+column|community_post|7|moderated_at|timestamp with time zone|false|||
+column|community_post|8|deleted_at|timestamp with time zone|false|||
+column|community_post|9|revision|integer|true|||1
+column|community_reaction|1|post_id|uuid|true|||
+column|community_reaction|2|owner_id|uuid|true|||
+column|community_reaction|3|kind|text|true|||
+column|community_reaction|4|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_report|10|review_state|text|true|||'OPEN'::text
+column|community_report|11|created_at|timestamp with time zone|true|||clock_timestamp()
+column|community_report|12|reviewed_at|timestamp with time zone|false|||
+column|community_report|1|id|uuid|true|||
+column|community_report|2|reporter_id|uuid|true|||
+column|community_report|3|target_kind|text|true|||
+column|community_report|4|target_post_id|uuid|false|||
+column|community_report|5|target_comment_id|uuid|false|||
+column|community_report|6|target_user_id|uuid|false|||
+column|community_report|7|context_post_id|uuid|false|||
+column|community_report|8|context_comment_id|uuid|false|||
+column|community_report|9|reason|text|true|||
+column|community_request|1|owner_id|uuid|true|||
+column|community_request|2|request_id|uuid|true|||
+column|community_request|3|operation|text|true|||
+column|community_request|4|body_digest|text|true|||
+column|community_request|5|terminal_status|smallint|true|||
+column|community_request|6|terminal_body|bytea|true|||
+column|community_request|7|created_at|timestamp with time zone|true|||clock_timestamp()
+constraint|community_block|community_block_blocked_id_fkey|f|false|false|true|true|FOREIGN KEY (blocked_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_block|community_block_blocked_id_not_null|n|false|false|true|true|NOT NULL blocked_id
+constraint|community_block|community_block_blocker_id_fkey|f|false|false|true|true|FOREIGN KEY (blocker_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_block|community_block_blocker_id_not_null|n|false|false|true|true|NOT NULL blocker_id
+constraint|community_block|community_block_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_block|community_block_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|community_block|community_block_pair|u|false|false|true|true|UNIQUE (blocker_id, blocked_id)
+constraint|community_block|community_block_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|community_block|community_block_self|c|false|false|true|true|CHECK (blocker_id <> blocked_id)
+constraint|community_comment|community_comment_author_id_fkey|f|false|false|true|true|FOREIGN KEY (author_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_comment|community_comment_author_id_not_null|n|false|false|true|true|NOT NULL author_id
+constraint|community_comment|community_comment_body_not_null|n|false|false|true|true|NOT NULL body
+constraint|community_comment|community_comment_body|c|false|false|true|true|CHECK (char_length(body) >= 1 AND char_length(body) <= 300)
+constraint|community_comment|community_comment_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_comment|community_comment_hidden|c|false|false|true|true|CHECK (moderation_state <> 'HIDDEN'::text OR hidden_at IS NOT NULL)
+constraint|community_comment|community_comment_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|community_comment|community_comment_moderation_state_not_null|n|false|false|true|true|NOT NULL moderation_state
+constraint|community_comment|community_comment_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|community_comment|community_comment_post_id_fkey|f|false|false|true|true|FOREIGN KEY (post_id) REFERENCES community_post(id) ON DELETE CASCADE
+constraint|community_comment|community_comment_post_id_not_null|n|false|false|true|true|NOT NULL post_id
+constraint|community_comment|community_comment_removed|c|false|false|true|true|CHECK (moderation_state <> 'REMOVED'::text OR moderated_at IS NOT NULL)
+constraint|community_comment|community_comment_revision_not_null|n|false|false|true|true|NOT NULL revision
+constraint|community_comment|community_comment_revision|c|false|false|true|true|CHECK (revision >= 1)
+constraint|community_comment|community_comment_state|c|false|false|true|true|CHECK (moderation_state = ANY (ARRAY['VISIBLE'::text, 'HIDDEN'::text, 'REMOVED'::text]))
+constraint|community_comment|community_comment_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+constraint|community_moderation_action|community_moderation_action_action_not_null|n|false|false|true|true|NOT NULL action
+constraint|community_moderation_action|community_moderation_action_action|c|false|false|true|true|CHECK ((action = ANY (ARRAY['RESTORE'::text, 'REMOVE'::text, 'DISMISS'::text])) AND (target_kind <> 'USER'::text OR action = 'DISMISS'::text))
+constraint|community_moderation_action|community_moderation_action_actor_id_fkey|f|false|false|true|true|FOREIGN KEY (actor_id) REFERENCES auth_users(id) ON DELETE SET NULL
+constraint|community_moderation_action|community_moderation_action_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_moderation_action|community_moderation_action_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|community_moderation_action|community_moderation_action_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|community_moderation_action|community_moderation_action_target_id_not_null|n|false|false|true|true|NOT NULL target_id
+constraint|community_moderation_action|community_moderation_action_target_kind_not_null|n|false|false|true|true|NOT NULL target_kind
+constraint|community_moderation_action|community_moderation_action_target|c|false|false|true|true|CHECK (target_kind = ANY (ARRAY['POST'::text, 'COMMENT'::text, 'USER'::text]))
+constraint|community_post_place|community_post_place_id|c|false|false|true|true|CHECK (char_length(place_id) >= 1 AND char_length(place_id) <= 256)
+constraint|community_post_place|community_post_place_pkey|p|false|false|true|true|PRIMARY KEY (post_id, "position")
+constraint|community_post_place|community_post_place_place_id_not_null|n|false|false|true|true|NOT NULL place_id
+constraint|community_post_place|community_post_place_place_scheme_not_null|n|false|false|true|true|NOT NULL place_scheme
+constraint|community_post_place|community_post_place_position_not_null|n|false|false|true|true|NOT NULL "position"
+constraint|community_post_place|community_post_place_position|c|false|false|true|true|CHECK ("position" >= 0 AND "position" <= 4)
+constraint|community_post_place|community_post_place_post_id_fkey|f|false|false|true|true|FOREIGN KEY (post_id) REFERENCES community_post(id) ON DELETE CASCADE
+constraint|community_post_place|community_post_place_post_id_not_null|n|false|false|true|true|NOT NULL post_id
+constraint|community_post_place|community_post_place_scheme|c|false|false|true|true|CHECK (place_scheme = 'NAVER_LOCAL_PUBLIC_V1'::text)
+constraint|community_post_place|community_post_place_unique|u|false|false|true|true|UNIQUE (post_id, place_id)
+constraint|community_post|community_post_author_id_fkey|f|false|false|true|true|FOREIGN KEY (author_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_post|community_post_author_id_not_null|n|false|false|true|true|NOT NULL author_id
+constraint|community_post|community_post_body_not_null|n|false|false|true|true|NOT NULL body
+constraint|community_post|community_post_body|c|false|false|true|true|CHECK (char_length(body) >= 1 AND char_length(body) <= 1000)
+constraint|community_post|community_post_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_post|community_post_hidden|c|false|false|true|true|CHECK (moderation_state <> 'HIDDEN'::text OR hidden_at IS NOT NULL)
+constraint|community_post|community_post_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|community_post|community_post_moderation_state_not_null|n|false|false|true|true|NOT NULL moderation_state
+constraint|community_post|community_post_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|community_post|community_post_removed|c|false|false|true|true|CHECK (moderation_state <> 'REMOVED'::text OR moderated_at IS NOT NULL)
+constraint|community_post|community_post_revision_not_null|n|false|false|true|true|NOT NULL revision
+constraint|community_post|community_post_revision|c|false|false|true|true|CHECK (revision >= 1)
+constraint|community_post|community_post_state|c|false|false|true|true|CHECK (moderation_state = ANY (ARRAY['VISIBLE'::text, 'HIDDEN'::text, 'REMOVED'::text]))
+constraint|community_post|community_post_topic_not_null|n|false|false|true|true|NOT NULL topic
+constraint|community_post|community_post_topic|c|false|false|true|true|CHECK (topic = ANY (ARRAY['FOOD'::text, 'CAFE'::text, 'PLAY'::text, 'FREE'::text]))
+constraint|community_post|community_post_updated_at_not_null|n|false|false|true|true|NOT NULL updated_at
+constraint|community_reaction|community_reaction_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_reaction|community_reaction_kind_not_null|n|false|false|true|true|NOT NULL kind
+constraint|community_reaction|community_reaction_kind|c|false|false|true|true|CHECK (kind = ANY (ARRAY['LIKE'::text, 'WANT_TO_GO'::text]))
+constraint|community_reaction|community_reaction_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_reaction|community_reaction_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|community_reaction|community_reaction_pkey|p|false|false|true|true|PRIMARY KEY (post_id, owner_id, kind)
+constraint|community_reaction|community_reaction_post_id_fkey|f|false|false|true|true|FOREIGN KEY (post_id) REFERENCES community_post(id) ON DELETE CASCADE
+constraint|community_reaction|community_reaction_post_id_not_null|n|false|false|true|true|NOT NULL post_id
+constraint|community_report|community_report_context_comment_id_fkey|f|false|false|true|true|FOREIGN KEY (context_comment_id) REFERENCES community_comment(id) ON DELETE SET NULL
+constraint|community_report|community_report_context_post_id_fkey|f|false|false|true|true|FOREIGN KEY (context_post_id) REFERENCES community_post(id) ON DELETE SET NULL
+constraint|community_report|community_report_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_report|community_report_id_not_null|n|false|false|true|true|NOT NULL id
+constraint|community_report|community_report_pkey|p|false|false|true|true|PRIMARY KEY (id)
+constraint|community_report|community_report_reason_not_null|n|false|false|true|true|NOT NULL reason
+constraint|community_report|community_report_reason|c|false|false|true|true|CHECK (reason = ANY (ARRAY['SPAM'::text, 'ABUSE'::text, 'SEXUAL'::text, 'PRIVACY'::text, 'FALSE_INFO'::text, 'OTHER'::text]))
+constraint|community_report|community_report_reporter_id_fkey|f|false|false|true|true|FOREIGN KEY (reporter_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_report|community_report_reporter_id_not_null|n|false|false|true|true|NOT NULL reporter_id
+constraint|community_report|community_report_review_state_not_null|n|false|false|true|true|NOT NULL review_state
+constraint|community_report|community_report_review|c|false|false|true|true|CHECK ((review_state = ANY (ARRAY['OPEN'::text, 'UPHELD'::text, 'DISMISSED'::text])) AND (review_state = 'OPEN'::text) = (reviewed_at IS NULL))
+constraint|community_report|community_report_self|c|false|false|true|true|CHECK (target_user_id IS NULL OR target_user_id <> reporter_id)
+constraint|community_report|community_report_target_comment_id_fkey|f|false|false|true|true|FOREIGN KEY (target_comment_id) REFERENCES community_comment(id) ON DELETE CASCADE
+constraint|community_report|community_report_target_kind_not_null|n|false|false|true|true|NOT NULL target_kind
+constraint|community_report|community_report_target_post_id_fkey|f|false|false|true|true|FOREIGN KEY (target_post_id) REFERENCES community_post(id) ON DELETE CASCADE
+constraint|community_report|community_report_target_user_id_fkey|f|false|false|true|true|FOREIGN KEY (target_user_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_report|community_report_target|c|false|false|true|true|CHECK (target_kind = 'POST'::text AND target_post_id IS NOT NULL AND target_comment_id IS NULL AND target_user_id IS NULL AND context_post_id IS NULL AND context_comment_id IS NULL OR target_kind = 'COMMENT'::text AND target_comment_id IS NOT NULL AND target_post_id IS NULL AND target_user_id IS NULL AND context_post_id IS NULL AND context_comment_id IS NULL OR target_kind = 'USER'::text AND target_user_id IS NOT NULL AND target_post_id IS NULL AND target_comment_id IS NULL AND NOT (context_post_id IS NOT NULL AND context_comment_id IS NOT NULL))
+constraint|community_request|community_request_body_digest_not_null|n|false|false|true|true|NOT NULL body_digest
+constraint|community_request|community_request_body|c|false|false|true|true|CHECK (octet_length(terminal_body) <= 16384)
+constraint|community_request|community_request_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|community_request|community_request_digest|c|false|false|true|true|CHECK (body_digest ~ '^[a-f0-9]{64}$'::text)
+constraint|community_request|community_request_operation_not_null|n|false|false|true|true|NOT NULL operation
+constraint|community_request|community_request_operation|c|false|false|true|true|CHECK (operation = ANY (ARRAY['POST_CREATE'::text, 'COMMENT_CREATE'::text, 'PLACE_SAVE'::text, 'MODERATE'::text]))
+constraint|community_request|community_request_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES auth_users(id) ON DELETE CASCADE
+constraint|community_request|community_request_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|community_request|community_request_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, request_id)
+constraint|community_request|community_request_request_id_not_null|n|false|false|true|true|NOT NULL request_id
+constraint|community_request|community_request_status|c|false|false|true|true|CHECK (terminal_status = ANY (ARRAY[200, 201, 204, 404, 409]))
+constraint|community_request|community_request_terminal_body_not_null|n|false|false|true|true|NOT NULL terminal_body
+constraint|community_request|community_request_terminal_status_not_null|n|false|false|true|true|NOT NULL terminal_status
+grant|community_block|DELETE
+grant|community_block|INSERT
+grant|community_block|SELECT
+grant|community_comment|DELETE
+grant|community_comment|INSERT
+grant|community_comment|SELECT
+grant|community_moderation_action|DELETE
+grant|community_moderation_action|INSERT
+grant|community_moderation_action|SELECT
+grant|community_post_place|INSERT
+grant|community_post_place|SELECT
+grant|community_post|DELETE
+grant|community_post|INSERT
+grant|community_post|SELECT
+grant|community_reaction|DELETE
+grant|community_reaction|INSERT
+grant|community_reaction|SELECT
+grant|community_report|INSERT
+grant|community_report|SELECT
+grant|community_request|DELETE
+grant|community_request|INSERT
+grant|community_request|SELECT
+index|community_block|community_block_blocked_idx|true|true|CREATE INDEX community_block_blocked_idx ON pinpop.community_block USING btree (blocked_id)
+index|community_block|community_block_list_idx|true|true|CREATE INDEX community_block_list_idx ON pinpop.community_block USING btree (blocker_id, created_at DESC, id DESC)
+index|community_block|community_block_pair|true|true|CREATE UNIQUE INDEX community_block_pair ON pinpop.community_block USING btree (blocker_id, blocked_id)
+index|community_block|community_block_pkey|true|true|CREATE UNIQUE INDEX community_block_pkey ON pinpop.community_block USING btree (id)
+index|community_comment|community_comment_author_idx|true|true|CREATE INDEX community_comment_author_idx ON pinpop.community_comment USING btree (author_id, created_at)
+index|community_comment|community_comment_deleted_purge_idx|true|true|CREATE INDEX community_comment_deleted_purge_idx ON pinpop.community_comment USING btree (deleted_at) WHERE (deleted_at IS NOT NULL)
+index|community_comment|community_comment_pkey|true|true|CREATE UNIQUE INDEX community_comment_pkey ON pinpop.community_comment USING btree (id)
+index|community_comment|community_comment_post_idx|true|true|CREATE INDEX community_comment_post_idx ON pinpop.community_comment USING btree (post_id)
+index|community_comment|community_comment_post_list_idx|true|true|CREATE INDEX community_comment_post_list_idx ON pinpop.community_comment USING btree (post_id, created_at, id) WHERE ((deleted_at IS NULL) AND (moderation_state = 'VISIBLE'::text))
+index|community_comment|community_comment_removed_purge_idx|true|true|CREATE INDEX community_comment_removed_purge_idx ON pinpop.community_comment USING btree (moderated_at) WHERE (moderation_state = 'REMOVED'::text)
+index|community_moderation_action|community_moderation_action_actor_idx|true|true|CREATE INDEX community_moderation_action_actor_idx ON pinpop.community_moderation_action USING btree (actor_id) WHERE (actor_id IS NOT NULL)
+index|community_moderation_action|community_moderation_action_expiry_idx|true|true|CREATE INDEX community_moderation_action_expiry_idx ON pinpop.community_moderation_action USING btree (created_at)
+index|community_moderation_action|community_moderation_action_pkey|true|true|CREATE UNIQUE INDEX community_moderation_action_pkey ON pinpop.community_moderation_action USING btree (id)
+index|community_post_place|community_post_place_pkey|true|true|CREATE UNIQUE INDEX community_post_place_pkey ON pinpop.community_post_place USING btree (post_id, "position")
+index|community_post_place|community_post_place_unique|true|true|CREATE UNIQUE INDEX community_post_place_unique ON pinpop.community_post_place USING btree (post_id, place_id)
+index|community_post|community_post_author_idx|true|true|CREATE INDEX community_post_author_idx ON pinpop.community_post USING btree (author_id, created_at)
+index|community_post|community_post_deleted_purge_idx|true|true|CREATE INDEX community_post_deleted_purge_idx ON pinpop.community_post USING btree (deleted_at) WHERE (deleted_at IS NOT NULL)
+index|community_post|community_post_feed_idx|true|true|CREATE INDEX community_post_feed_idx ON pinpop.community_post USING btree (created_at DESC, id DESC) WHERE ((deleted_at IS NULL) AND (moderation_state = 'VISIBLE'::text))
+index|community_post|community_post_pkey|true|true|CREATE UNIQUE INDEX community_post_pkey ON pinpop.community_post USING btree (id)
+index|community_post|community_post_removed_purge_idx|true|true|CREATE INDEX community_post_removed_purge_idx ON pinpop.community_post USING btree (moderated_at) WHERE (moderation_state = 'REMOVED'::text)
+index|community_post|community_post_topic_feed_idx|true|true|CREATE INDEX community_post_topic_feed_idx ON pinpop.community_post USING btree (topic, created_at DESC, id DESC) WHERE ((deleted_at IS NULL) AND (moderation_state = 'VISIBLE'::text))
+index|community_reaction|community_reaction_count_idx|true|true|CREATE INDEX community_reaction_count_idx ON pinpop.community_reaction USING btree (post_id, kind)
+index|community_reaction|community_reaction_like_week_idx|true|true|CREATE INDEX community_reaction_like_week_idx ON pinpop.community_reaction USING btree (created_at) WHERE (kind = 'LIKE'::text)
+index|community_reaction|community_reaction_owner_idx|true|true|CREATE INDEX community_reaction_owner_idx ON pinpop.community_reaction USING btree (owner_id)
+index|community_reaction|community_reaction_pkey|true|true|CREATE UNIQUE INDEX community_reaction_pkey ON pinpop.community_reaction USING btree (post_id, owner_id, kind)
+index|community_report|community_report_comment_once_idx|true|true|CREATE UNIQUE INDEX community_report_comment_once_idx ON pinpop.community_report USING btree (reporter_id, target_comment_id) WHERE (target_kind = 'COMMENT'::text)
+index|community_report|community_report_comment_target_idx|true|true|CREATE INDEX community_report_comment_target_idx ON pinpop.community_report USING btree (target_comment_id, review_state) WHERE (target_comment_id IS NOT NULL)
+index|community_report|community_report_context_comment_idx|true|true|CREATE INDEX community_report_context_comment_idx ON pinpop.community_report USING btree (context_comment_id) WHERE (context_comment_id IS NOT NULL)
+index|community_report|community_report_context_post_idx|true|true|CREATE INDEX community_report_context_post_idx ON pinpop.community_report USING btree (context_post_id) WHERE (context_post_id IS NOT NULL)
+index|community_report|community_report_open_queue_idx|true|true|CREATE INDEX community_report_open_queue_idx ON pinpop.community_report USING btree (created_at, id) WHERE (review_state = 'OPEN'::text)
+index|community_report|community_report_pkey|true|true|CREATE UNIQUE INDEX community_report_pkey ON pinpop.community_report USING btree (id)
+index|community_report|community_report_post_once_idx|true|true|CREATE UNIQUE INDEX community_report_post_once_idx ON pinpop.community_report USING btree (reporter_id, target_post_id) WHERE (target_kind = 'POST'::text)
+index|community_report|community_report_post_target_idx|true|true|CREATE INDEX community_report_post_target_idx ON pinpop.community_report USING btree (target_post_id, review_state) WHERE (target_post_id IS NOT NULL)
+index|community_report|community_report_reporter_idx|true|true|CREATE INDEX community_report_reporter_idx ON pinpop.community_report USING btree (reporter_id, created_at)
+index|community_report|community_report_user_once_idx|true|true|CREATE UNIQUE INDEX community_report_user_once_idx ON pinpop.community_report USING btree (reporter_id, target_user_id) WHERE (target_kind = 'USER'::text)
+index|community_report|community_report_user_target_idx|true|true|CREATE INDEX community_report_user_target_idx ON pinpop.community_report USING btree (target_user_id, review_state) WHERE (target_user_id IS NOT NULL)
+index|community_request|community_request_expiry_idx|true|true|CREATE INDEX community_request_expiry_idx ON pinpop.community_request USING btree (created_at)
+index|community_request|community_request_pkey|true|true|CREATE UNIQUE INDEX community_request_pkey ON pinpop.community_request USING btree (owner_id, request_id)
+table|community_block|r|false|false
+table|community_comment|r|false|false
+table|community_moderation_action|r|false|false
+table|community_post_place|r|false|false
+table|community_post|r|false|false
+table|community_reaction|r|false|false
+table|community_report|r|false|false
+table|community_request|r|false|false

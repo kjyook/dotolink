@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["facts"],
+  "properties": {
+    "facts": {
+      "type": "array",
+      "maxItems": 48,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "value", "evidence"],
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": ["FEATURE_REVIEW", "MENU", "PRICE", "PARKING", "BUSINESS_HOURS"]
+          },
+          "value": {"type": "string", "minLength": 1, "maxLength": 4096},
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sourceId", "quote"],
+              "properties": {
+                "sourceId": {"type": "string", "minLength": 1, "maxLength": 96},
+                "quote": {"type": "string", "minLength": 1, "maxLength": 4096}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

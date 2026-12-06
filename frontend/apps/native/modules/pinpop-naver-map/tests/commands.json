@@ -1,0 +1,267 @@
+[
+  {
+    "name": "count0",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[],\"selected\":null}",
+    "valid": true
+  },
+  {
+    "name": "count1",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": true
+  },
+  {
+    "name": "count5",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m1\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m2\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m3\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m4\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": true
+  },
+  {
+    "name": "session-old",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"old\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "revision--1",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":-1,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "revision-0.5",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":0.5,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "revision-9007199254740992",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":9007199254740992,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "revision-True",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":true,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "version-True",
+    "raw": "{\"version\":true,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "selected-m9",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":\"m9\"}",
+    "valid": false
+  },
+  {
+    "name": "selected-1",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":1}",
+    "valid": false
+  },
+  {
+    "name": "type-save",
+    "raw": "{\"version\":1,\"type\":\"save\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "extra-private",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null,\"extra\":\"private\"}",
+    "valid": false
+  },
+  {
+    "name": "marker-id-m3",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m3\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "marker-latitude-91",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":91,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "marker-latitude-35",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":\"35\",\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "marker-longitude-181",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":181}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "marker-longitude-True",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":true}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "marker-name-private",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6,\"name\":\"private\"}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "six",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6},{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "selected",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":\"m0\"}",
+    "valid": true
+  },
+  {
+    "name": "bytes4095",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ",
+    "valid": true
+  },
+  {
+    "name": "bytes4096",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ",
+    "valid": true
+  },
+  {
+    "name": "bytes4097",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ",
+    "valid": false
+  },
+  {
+    "name": "malformed",
+    "raw": "null",
+    "valid": false
+  },
+  {
+    "name": "malformed",
+    "raw": "[]",
+    "valid": false
+  },
+  {
+    "name": "malformed",
+    "raw": "garbage",
+    "valid": false
+  },
+  {
+    "name": "malformed",
+    "raw": "{\"version\":1}",
+    "valid": false
+  },
+  {
+    "name": "malformed",
+    "raw": "{\"version\": 1, \"type\": \"render\", \"session\": \"00000000-0000-4000-8000-000000000210\", \"revision\": 2, \"markers\": [{\"id\": \"m0\", \"latitude\": 35.8, \"longitude\": 128.6}], \"selected\": null} trailing",
+    "valid": false
+  },
+  {
+    "name": "utf8-cap",
+    "raw": "{\"version\": 1, \"type\": \"render\", \"session\": \"00000000-0000-4000-8000-000000000210\", \"revision\": 2, \"markers\": [{\"id\": \"m0\", \"latitude\": 35.8, \"longitude\": 128.6}], \"selected\": null, \"extra\": \"가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가가\"}",
+    "valid": false
+  },
+  {
+    "name": "single-quoted",
+    "raw": "{'version':1,'type':'render','session':'00000000-0000-4000-8000-000000000210','revision':2,'markers':[{'id':'m0','latitude':35.8,'longitude':128.6}],'selected':null}",
+    "valid": false
+  },
+  {
+    "name": "unquoted-key",
+    "raw": "{version:1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "trailing-comma",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null,}",
+    "valid": false
+  },
+  {
+    "name": "leading-zero",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":02,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "leading-plus",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":+2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "missing-integer",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":.2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "missing-fraction",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2.,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "comment",
+    "raw": "{/*comment*/\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": false
+  },
+  {
+    "name": "exponent",
+    "raw": "{\"version\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2e0,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": true
+  },
+  {
+    "name": "escaped-key",
+    "raw": "{\"v\\u0065rsion\":1,\"type\":\"render\",\"session\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"markers\":[{\"id\":\"m0\",\"latitude\":35.8,\"longitude\":128.6}],\"selected\":null}",
+    "valid": true
+  },
+  {
+    "name": "pick-empty-is-display-only",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null}",
+    "valid": true
+  },
+  {
+    "name": "pick-center",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":{\"longitude\":128.6,\"latitude\":35.8}}",
+    "valid": true
+  },
+  {
+    "name": "pick-boundary",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":{\"longitude\":180,\"latitude\":-90}}",
+    "valid": true
+  },
+  {
+    "name": "pick-out-of-range",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":{\"longitude\":180.1,\"latitude\":35.8}}",
+    "valid": false
+  },
+  {
+    "name": "pick-center-extra",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":{\"longitude\":128.6,\"latitude\":35.8,\"name\":\"private\"}}",
+    "valid": false
+  },
+  {
+    "name": "pick-no-name",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null,\"name\":\"private\"}",
+    "valid": false
+  },
+  {
+    "name": "pick-boolean",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":{\"longitude\":true,\"latitude\":35.8}}",
+    "valid": false
+  },
+  {
+    "name": "pick-revision-fraction",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":0.5,\"mode\":\"PICK_LOCATION\",\"center\":null}",
+    "valid": false
+  },
+  {
+    "name": "pick-invalid-mode",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"CONFIRM\",\"center\":null}",
+    "valid": false
+  },
+  {
+    "name": "pick-duplicate-key",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":2,\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null}",
+    "valid": false
+  },
+  {
+    "name": "pick-escaped-duplicate",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revis\\u0069on\":2,\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null}",
+    "valid": false
+  },
+  {
+    "name": "pick-body-cap",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ",
+    "valid": true
+  },
+  {
+    "name": "pick-body-over-cap",
+    "raw": "{\"schemaVersion\":2,\"sessionId\":\"00000000-0000-4000-8000-000000000210\",\"revision\":3,\"mode\":\"PICK_LOCATION\",\"center\":null}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ",
+    "valid": false
+  }
+]

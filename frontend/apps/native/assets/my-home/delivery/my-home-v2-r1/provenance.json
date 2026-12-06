@@ -1,0 +1,2082 @@
+{
+  "status": "prepared-immutable-artwork",
+  "designReference": {
+    "fileKey": "public-design",
+    "pageId": "5031:2",
+    "collectionId": "5033:74"
+  },
+  "sourceApproval": "Selected frog, mushroom and chick concepts; delivery spec approved by Diwoni, 2026-10-23.",
+  "generation": "Built-in image_gen, one complete transparent portrait per color; prompts and input hashes in authoring/sources/index.json.",
+  "normalization": "Whole alpha>128 bounding box, matching prepare-complete-masters.py; uniform fit to 900px within 1024px canvas; centered x and bottom 968. No recoloring, anatomical edits or component assembly.",
+  "encoder": {
+    "pillow": "12.3.0",
+    "libwebp": "1.6.0",
+    "avatar": {
+      "quality": 95,
+      "method": 6,
+      "alpha_quality": 100
+    },
+    "thumbnail": {
+      "lossless": true,
+      "method": 6
+    }
+  },
+  "portraits": [
+    {
+      "body": "acorn",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.acorn.clover-frog.png",
+        "sha256": "4e6a33d4f2ca10b8586f380dd476c74be2a46d73b6e06360939ffafafa36b133",
+        "bytes": 1263579,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "82717a39a2d629b22fe8df6274dc03e11b003d8fb2668ffdb4c56f62c52992ec"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.acorn.clover-frog.png",
+        "sha256": "93f91da175854a4ba15f45663fb2e4c3425dab836df98b6d47557ade08bacd41",
+        "bytes": 877173,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "87f5912df2d6982c8234a358250b30e3bdfdee682dd7b7f74deb6ff1d31bcdf4"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.acorn.clover-frog.webp",
+          "sha256": "b0528cdf56a3db90d812c9140f43c65af1fbef269e24cfa89817e4127251a203",
+          "bytes": 54096,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "a2b4787a4d655f281537176ff7b261a59b527417b5cf4295468246f2da15855e"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.acorn.clover-frog@2x.webp",
+          "sha256": "9bb5daaec33e99d9a935002bfc3acaf71fa0634d72eb2e94b841162fd087650f",
+          "bytes": 133872,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "87f5912df2d6982c8234a358250b30e3bdfdee682dd7b7f74deb6ff1d31bcdf4"
+        }
+      ]
+    },
+    {
+      "body": "chestnut",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.chestnut.clover-frog.png",
+        "sha256": "5fe293b55d0d2c704dab7cfa18473b1c48f8da32c9b5c9ca06640ae64b1a83b9",
+        "bytes": 1186262,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "a9c7e76a6ac16df39b10ffc743f9393afd78bf8bb103c404c8384a513cd6ff98"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.chestnut.clover-frog.png",
+        "sha256": "7d0ffd3355f54177a5dc1ca5ffb5da22c68d54762e2568ee2830226cf34850ce",
+        "bytes": 815244,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "692ffdb58c01e3232265ec858b35a324d3021d6a8200f34e321400cd0b8345d5"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.chestnut.clover-frog.webp",
+          "sha256": "6560e82ddbb7bc8c964d5f0cc97fa5be7d3ec29853ed94bc11d5cf7c0b04e5a4",
+          "bytes": 51954,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "9768429cedd3fcedb8be068e07a538f875c5b47bf05fca20da73e9198e5a0292"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.chestnut.clover-frog@2x.webp",
+          "sha256": "349893edf0341b0dca4fcc817de55595efb5041d1b804397714e1848ea8c6793",
+          "bytes": 125500,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "692ffdb58c01e3232265ec858b35a324d3021d6a8200f34e321400cd0b8345d5"
+        }
+      ]
+    },
+    {
+      "body": "milk-cream",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.milk-cream.clover-frog.png",
+        "sha256": "53b43d361839927b25f88ebfdf0a8a03994c64f1c63a5c45c3c6521b6bfa2d4c",
+        "bytes": 1183007,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "73481414f6e0fe5c0edc83d887f6d3f1d0e148f09b0cc875654b2dc2e7dcf012"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.milk-cream.clover-frog.png",
+        "sha256": "05b3537d67d6521ad456b31e0044fa7e5410ee58bc79c4ec06c945904b14455c",
+        "bytes": 814782,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "816ac72d0dc893a792c6bdd20018bc3567782acc691fe3db67c3416e7c5c625a"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.milk-cream.clover-frog.webp",
+          "sha256": "05a501478e45c3f6f4784472e145fe434f31536f171a2971e2313691aeb95f83",
+          "bytes": 50570,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "1054ee96672c177cb3f52e77741c367a71c36c9862cb41e0475e154d6ed697c6"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.milk-cream.clover-frog@2x.webp",
+          "sha256": "8aaae0ef1fba5f7e31674bf4963b5090cc32df2eaa76d14c388986cf03a0398a",
+          "bytes": 123632,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "816ac72d0dc893a792c6bdd20018bc3567782acc691fe3db67c3416e7c5c625a"
+        }
+      ]
+    },
+    {
+      "body": "black-sesame",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.black-sesame.clover-frog.png",
+        "sha256": "92c622f79bf1bf706c1e37b7519967deee80a69cb00de539dce65a1d1fdf7744",
+        "bytes": 1187472,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "02f1bde0ddd80f4064f3258c910a46d1444b7307f42ee87cfbe69651f4e893da"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.black-sesame.clover-frog.png",
+        "sha256": "f096e889a60e09d1d0e348b2ca229a5564cce20df1de3c5ab2733c41a474d404",
+        "bytes": 828024,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "824ac95a1248e26e7f5e2133544711ac359de934c081d89eed81daf4b168d9ee"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.black-sesame.clover-frog.webp",
+          "sha256": "1fd58d823498ec84f124c4c8c5bdbfd80254bf097c2de64cc016dc8fd8d24ae3",
+          "bytes": 53362,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "1a2fdaef911f7537bf282bdb356160f1a3f5df67d15e0aaacff9231c072225fc"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.black-sesame.clover-frog@2x.webp",
+          "sha256": "40a0d99b7211a1989c8c3251e88285bd8cb5a97294b78590e889bc07c67bde43",
+          "bytes": 124954,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "824ac95a1248e26e7f5e2133544711ac359de934c081d89eed81daf4b168d9ee"
+        }
+      ]
+    },
+    {
+      "body": "cookie-patches",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.cookie-patches.clover-frog.png",
+        "sha256": "98834d1d7012d99c48cdb23278a3fee83e150ff568a4facc6f942329a41ee2bb",
+        "bytes": 1147292,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "e684484214c19063537cd701663a4a9282ced69847f6fa536fc964a29582f863"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.cookie-patches.clover-frog.png",
+        "sha256": "be1eb5a0455e1f63a8ad988ebe76c85a1ca64005835caa6797a282d9d68b7fe1",
+        "bytes": 808370,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "560cf5abd1e21cf8e82778c51d7fff4de7c4f11bbdf9266b64d83537af6a1487"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.cookie-patches.clover-frog.webp",
+          "sha256": "c85926e07a4e4cfc7b6178a5574e31b57df67309869ddcfaba4556c519663f52",
+          "bytes": 53588,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "c85ecdef0abfee379cbb4f9ace80e64930254c1319739c0cf959efdc5650c989"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.cookie-patches.clover-frog@2x.webp",
+          "sha256": "69539a58ecfd63ce0a7bcb566f3702dd5f66739590cb127747814fc1824ffc40",
+          "bytes": 130304,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "560cf5abd1e21cf8e82778c51d7fff4de7c4f11bbdf9266b64d83537af6a1487"
+        }
+      ]
+    },
+    {
+      "body": "honey-butter",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.honey-butter.clover-frog.png",
+        "sha256": "17d614aaa16a631d1af351c4956bcb2e6cf229ffe6d0ee0a2936f487bc61d443",
+        "bytes": 1214825,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "7c6b030629e44119550d76ae57c096d4f93d0103dd9ef770ba159a40468436c6"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.honey-butter.clover-frog.png",
+        "sha256": "ff2fabaa135da0ee29bb62851167ae13a56172d4542f7046d16944a10b00ba30",
+        "bytes": 830719,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "efac3578bc456b4272932b8985381634523e8c898937ad297185a1aba6cafee5"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.honey-butter.clover-frog.webp",
+          "sha256": "a776586f3eb9296123cfa572d4aa7dcf511b7ce24783002c43296f3add5170a5",
+          "bytes": 55554,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "bcf9e00308918e594db939e54ae74e67c6004ec8bbcaaf3e9171ac6050e5c715"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.honey-butter.clover-frog@2x.webp",
+          "sha256": "5aa0731fc3313f40e4ac1a63d5f2d80e7ff7238e2a557ff0967aad2140558fb7",
+          "bytes": 132884,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "efac3578bc456b4272932b8985381634523e8c898937ad297185a1aba6cafee5"
+        }
+      ]
+    },
+    {
+      "body": "strawberry-milk",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.strawberry-milk.clover-frog.png",
+        "sha256": "6f79f3ec66d841a1325902fae0014248d955562497ef5cf0c5065396e4c33c54",
+        "bytes": 1113239,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "9f7857424a2a6a3f9fff47e374882c5f933b0fbec3a961b76664500d5bf1f990"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.strawberry-milk.clover-frog.png",
+        "sha256": "92b0af835d034e725a2eb977e5fa1224661780e108d24fa78b441f8b2e52a838",
+        "bytes": 778445,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "75cf1784f93784d39c6d7a4c50cacfa625c68dbbd1afa2fe34eb676a327aaae9"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.strawberry-milk.clover-frog.webp",
+          "sha256": "e7308e52d8f0f401260ca7e1cf1aa2d6a2f07a78f61e29a1ecc53980472f89ff",
+          "bytes": 49208,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "15f20824a68347ae6b4b10b2d47a62cd0bc35a38c15e9ee8763f976ddf1e861a"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.strawberry-milk.clover-frog@2x.webp",
+          "sha256": "4b5d33d2b104ba3590078e901536d5794dafd2e12010e7a6dcd9e81838178030",
+          "bytes": 121314,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "75cf1784f93784d39c6d7a4c50cacfa625c68dbbd1afa2fe34eb676a327aaae9"
+        }
+      ]
+    },
+    {
+      "body": "mint-choco",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.mint-choco.clover-frog.png",
+        "sha256": "50a6004d9b252335a9fd17174beac65c9ab8796295f79bede8be8f58a34e5480",
+        "bytes": 1245995,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "857715277a67e9ca62165c7de4995db0edb831869329da1c662da9315142b6f3"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.mint-choco.clover-frog.png",
+        "sha256": "b1ace36cf18f1d43c3a1f4fe828fee74e5f7dac3f4a8c3cb9e5d1bad098112aa",
+        "bytes": 870059,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "3a997e85f28f401a5adac95aea3a973742919ca910d34a5744508b87648995d8"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.mint-choco.clover-frog.webp",
+          "sha256": "a7aafbcaea0abc10012e676f4a73f3384bffb28f677a360f13f9a22f4b17ecb7",
+          "bytes": 54734,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "e49540ed76b3e7869c2673a505eb1462e11fda9e50fdcd8f8227803fd0c105c4"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.mint-choco.clover-frog@2x.webp",
+          "sha256": "ec10f9c503e2fb3df2c2e6bc8de26caee229136542789d506da634fe6a1679f5",
+          "bytes": 130668,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "3a997e85f28f401a5adac95aea3a973742919ca910d34a5744508b87648995d8"
+        }
+      ]
+    },
+    {
+      "body": "blueberry",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.blueberry.clover-frog.png",
+        "sha256": "922d8f6d92fd4534228b9a1042115d02afe15934ab37b5c26ebcda5ab0668d16",
+        "bytes": 1211455,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "f61cfbc75a3c5df142f706e1dcb06126a578f807c9e52baf779a5d8480110fb6"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.blueberry.clover-frog.png",
+        "sha256": "668948add6286161a5dc563be94845b7e6d49aa34e5d39e822d46f2b6ac71793",
+        "bytes": 842168,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "16814d70543b5cf280819bce277c2e81fd158a5bd288e49b3db530859931c4a4"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.blueberry.clover-frog.webp",
+          "sha256": "5e85c8dc60be2deb64f5ded13347ce825988327e270cffb026a5361a12f3939b",
+          "bytes": 51720,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "56507e754525822ed4ea83d5f8642286ed0145050fdec9d8f7ec07450537fb04"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.blueberry.clover-frog@2x.webp",
+          "sha256": "a6becb55cefa35c16e8f5b9b6c01cd5c92c781ed4921764410d81bb330920a7b",
+          "bytes": 126322,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "16814d70543b5cf280819bce277c2e81fd158a5bd288e49b3db530859931c4a4"
+        }
+      ]
+    },
+    {
+      "body": "matcha-forest",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.matcha-forest.clover-frog.png",
+        "sha256": "2413035c599c7fd80822feb8863869c5718c3cfa813a144439be8893e8e227b6",
+        "bytes": 1151534,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "7ec5a5ec70581d78434f95645688dce5003c94621a34895f209b77763a41df1f"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.matcha-forest.clover-frog.png",
+        "sha256": "dd10862f030ff15fd01b3a9de03e5796e11bede538caf1339c8c83dd88ade06a",
+        "bytes": 829254,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "1f569a4af8b673de9552b7fba3b053972248937f365e4c964dbccea601461496"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.matcha-forest.clover-frog.webp",
+          "sha256": "266cc49a81c34fc6fafa67537584314472c3a9f29bfdda837049e257bd3873c7",
+          "bytes": 55664,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "328d79c514488ea3cacd2cd108f2f35a6648f457cbcbf03fa0ff723e7b9678aa"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.matcha-forest.clover-frog@2x.webp",
+          "sha256": "53a3189bfda2df141163576a8d6318f722430b6285d4c95d9264d7c8c6a68d6e",
+          "bytes": 131802,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "1f569a4af8b673de9552b7fba3b053972248937f365e4c964dbccea601461496"
+        }
+      ]
+    },
+    {
+      "body": "autumn-maple",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.autumn-maple.clover-frog.png",
+        "sha256": "396d08d8f8349a4b4fabf0e1acb17b7f370c9d29041b9ead57fd9ef82a882035",
+        "bytes": 1203147,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "3f1cd885b21ed19d2324512c074b28a82aed7b74b8a2623557f9e201fc868aa5"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.autumn-maple.clover-frog.png",
+        "sha256": "26c42a256560ecc9799106f4c47c5ce5309d2fa27a000b823617a5ad2dc857fb",
+        "bytes": 851416,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "338fff75bdd176175c94ffb25907b8042f43e183a0a7a0d7327599ce5f54ced8"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.autumn-maple.clover-frog.webp",
+          "sha256": "1339dbc445cd7e11ad43ab5ff4842ea888cc044382afbba933e6b790bda963b0",
+          "bytes": 54508,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "e0537bafc0d70ac22ab050c52e21745e620c52c785bd26b5455d94b38ec999d1"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.autumn-maple.clover-frog@2x.webp",
+          "sha256": "d8c9c4d3352ddae5bc4a85bb3e90e421c54a766e56ec6ce192f8ebe65b14e099",
+          "bytes": 134744,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "338fff75bdd176175c94ffb25907b8042f43e183a0a7a0d7327599ce5f54ced8"
+        }
+      ]
+    },
+    {
+      "body": "starry-night",
+      "outfit": "clover-frog",
+      "source": {
+        "file": "authoring/sources/avatar.starry-night.clover-frog.png",
+        "sha256": "0713212e21b3f91f629c1a0efe6a54219d1932e8f75629ff3861ccb85f492058",
+        "bytes": 1256964,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "293da69380a402bef8d0056f9b592a31d74d321204985ea26628bbebf919d748"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.starry-night.clover-frog.png",
+        "sha256": "4331e5f40049384ab9efcad3265ce2c24ae99b78b8ec4d0086330b302cfb4133",
+        "bytes": 866839,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "4b547f0b5ae99833b5e89b9845f088924df6e2daadda3394860120ac64e2ba88"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.starry-night.clover-frog.webp",
+          "sha256": "715fc8f580bd20bbf747a1ea6f25974ab480e115760ac6cc98d32f7c5c3f53a7",
+          "bytes": 54776,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "e5aae6bbf6781ac80a5b7c02095f861fbe87b3ce1fc1a3eb4ee111e5497527a6"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.starry-night.clover-frog@2x.webp",
+          "sha256": "3800874703d6a0d515ad68a0d5f8de035d53b5fa209135ea642aab87409699fa",
+          "bytes": 130070,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "4b547f0b5ae99833b5e89b9845f088924df6e2daadda3394860120ac64e2ba88"
+        }
+      ]
+    },
+    {
+      "body": "acorn",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.acorn.forest-mushroom.png",
+        "sha256": "09f81cc06b22b03079e4cc2b5cf2e7b3582a3184a1cec49043e278d7b0b7e2d4",
+        "bytes": 1384885,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "b81ed7cd037d4dfe2ae84915529a3f6d6b647845af5e0cf351c264927ccc40cd"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.acorn.forest-mushroom.png",
+        "sha256": "00f5d70fdb3c022cade18e5b1b66f777a6c1074ab3b075d6ee767dee57f4f340",
+        "bytes": 883002,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "1681c5597bd65de9c38be4b2fb5ed66d3c81192324ae7d06f7fefb65c78db4d4"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.acorn.forest-mushroom.webp",
+          "sha256": "a375ffd0b6fc696683d6642f4664e5cadc2a652189e414a8b73d9e6ace99b4e7",
+          "bytes": 53356,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "e40ec80d4c1bcb22464fcfc6f9592d101e1a4d45c6d67cc4792ca4c67842d2fc"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.acorn.forest-mushroom@2x.webp",
+          "sha256": "db927b191ea0fb963280583e44a4d3560ca50d5c75788f10910659f2f7c88514",
+          "bytes": 134474,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "1681c5597bd65de9c38be4b2fb5ed66d3c81192324ae7d06f7fefb65c78db4d4"
+        }
+      ]
+    },
+    {
+      "body": "chestnut",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.chestnut.forest-mushroom.png",
+        "sha256": "aa947159a97a4932cda4ad39e7d8729707ffd98369a8cf9642af6721ed70d0e9",
+        "bytes": 1305877,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "4d82babbe152e814eaeb8e19b44fe5795c7af5009fe20dbe78c0ab1d28973441"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.chestnut.forest-mushroom.png",
+        "sha256": "859e5a4c8e979cccbfc626ff9342f8cb442b319d57505b5e64287abbaa223adf",
+        "bytes": 833218,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "08793e50d411af088107a0a9f6ab912655dab181fe3223f5005b422d485e19b7"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.chestnut.forest-mushroom.webp",
+          "sha256": "456852c1a331e58a188904a08f011f9e566e0a08dd34958d75906a155d5ea0e3",
+          "bytes": 50308,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "8c90560ccb3de42405224db21ae4838c9ec041886740055d9e9bdb1cef34cefb"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.chestnut.forest-mushroom@2x.webp",
+          "sha256": "bad3cb9cf32abe3a5cbf582ed8684bec0c3ba97de001597e26b904c43c3cb650",
+          "bytes": 126494,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "08793e50d411af088107a0a9f6ab912655dab181fe3223f5005b422d485e19b7"
+        }
+      ]
+    },
+    {
+      "body": "milk-cream",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.milk-cream.forest-mushroom.png",
+        "sha256": "ffaa3c221165c1bea9dfeeff88c2e39266c30b80d5da3e0e9994cedd41196e53",
+        "bytes": 1275785,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "a07478c681e5a1ae942a3fe55e5107b4b7a63e544f477476439077549586e354"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.milk-cream.forest-mushroom.png",
+        "sha256": "67fb428aa6d272b8003cba1b49eeed2c9e689f26ede59ccbc6eae2feb8d8b49e",
+        "bytes": 835892,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "181b6ed0b665cd1f10498eb7ca3c7b9b0258866323d2ec39fb542a8252de1928"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.milk-cream.forest-mushroom.webp",
+          "sha256": "f44f0988ee509d298fe4b7468ac77f31b2e3f30c9748c0cee86610589b8fb708",
+          "bytes": 48370,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "4e495c7e6a4a9700b15678858fd5a2b16d85098540e67edc132802947d1c7a88"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.milk-cream.forest-mushroom@2x.webp",
+          "sha256": "57832c146a5020b2a3874f493255b87223d6ef9f86ecf45736d3e616857fb066",
+          "bytes": 126642,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "181b6ed0b665cd1f10498eb7ca3c7b9b0258866323d2ec39fb542a8252de1928"
+        }
+      ]
+    },
+    {
+      "body": "black-sesame",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.black-sesame.forest-mushroom.png",
+        "sha256": "2b4b2f68ec2617139afe182191346bdf19a3fbddc9660f69d299689f0194496f",
+        "bytes": 1317132,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "0af9e668d0a482cf54b7de3d4d7a08a1c7c1f9945587c0cbcec28c763ed82728"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.black-sesame.forest-mushroom.png",
+        "sha256": "d0253d234532353b04bc5b6d3fd0616be6ac696efd6ec8f59929a57deb8962ff",
+        "bytes": 849535,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "2b0047369b06a63566f8b2b5999b55261c710df915b5163d13b59c61d349052f"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.black-sesame.forest-mushroom.webp",
+          "sha256": "4b481c170011e372cdae05be4e9af249674ccfec4ba960548013de712afcdeab",
+          "bytes": 47342,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "dd6c386a99cef70d07a3d16336398f460320e244a474242f1f6ac715e619dd07"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.black-sesame.forest-mushroom@2x.webp",
+          "sha256": "000ad1efa68cfab0f47e2d141189e7f0ee8a9115c609e7720a70f26cd1957859",
+          "bytes": 121212,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "2b0047369b06a63566f8b2b5999b55261c710df915b5163d13b59c61d349052f"
+        }
+      ]
+    },
+    {
+      "body": "cookie-patches",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.cookie-patches.forest-mushroom.png",
+        "sha256": "bebf1ea18554a8f049ac105b6bcb2f00c492c8c4d62f8e003a9a55824c11283d",
+        "bytes": 1221497,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "8c91a93d0900d747ffb28039fc2c8e783a6f7d3d0f8d341f608d4f22b4160236"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.cookie-patches.forest-mushroom.png",
+        "sha256": "2370f48557c56463975578d1e6d5624f0e28c1c51dea6bd43d78154aeb8c2648",
+        "bytes": 818128,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "891dfd872bddccbfce76444e819617c8a9e6ccc93ee0d119cdaf8cf441469cd6"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.cookie-patches.forest-mushroom.webp",
+          "sha256": "8edcea9a863d9f74078f7d44162adfa57beaa72f354a6afa5d32e671d6970a26",
+          "bytes": 50998,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "3fd5b8f6f60ceeb47de62aa934ff6edd0b637f4e61178d56906ad387a2bb929b"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.cookie-patches.forest-mushroom@2x.webp",
+          "sha256": "7fb29fee4947da1ec91a7c3567ab1a95d0ec0d99d76e1f20b3ff74ab2607a35f",
+          "bytes": 127072,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "891dfd872bddccbfce76444e819617c8a9e6ccc93ee0d119cdaf8cf441469cd6"
+        }
+      ]
+    },
+    {
+      "body": "honey-butter",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.honey-butter.forest-mushroom.png",
+        "sha256": "35e580b55c6bb57e0ed27fdc2c88edce45091609be8de34674d899b18e97d616",
+        "bytes": 1279163,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "9869abda5e5897031bb18e0c2abb52ae2ab15075b61537db8f6811bf26520b2e"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.honey-butter.forest-mushroom.png",
+        "sha256": "8b7174476788e6de4f709ffe648425c98b87bc9ad1d6c0f18dffc4ceaa88a643",
+        "bytes": 823396,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "d33ab5170e0cb0a55ba97a96a3fd79d87c0918d4d4a4abb5d358a1976dae067b"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.honey-butter.forest-mushroom.webp",
+          "sha256": "5c448f72122def6ded85352585e5b0ae75c4f78c3d2032319acf5ce09ac51dd8",
+          "bytes": 50314,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "c7f8e35e5cd863d56fae03ec069562a0d7c3da1acff8965b4ebf0701bce39280"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.honey-butter.forest-mushroom@2x.webp",
+          "sha256": "e626cfa4ae78b1f960c12154be3c2c601e92b0072cac77b989ceb387e875ac4a",
+          "bytes": 125958,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "d33ab5170e0cb0a55ba97a96a3fd79d87c0918d4d4a4abb5d358a1976dae067b"
+        }
+      ]
+    },
+    {
+      "body": "strawberry-milk",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.strawberry-milk.forest-mushroom.png",
+        "sha256": "903da42407aed4e54107d63f14210a16acf65b76a86ed942db4146aa0bb15f45",
+        "bytes": 1265195,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "25f0197b754f050a4c47c941b1cddffcc6a921bc2329c2c960efdd5f63627780"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.strawberry-milk.forest-mushroom.png",
+        "sha256": "6e730d3961396ace991b320f32ba3d4c7932821a4c0c86947e92f265db71951f",
+        "bytes": 823190,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "ce04439d1a135ae96f962edfd12c66fd9943b69f9fce3805172979ea02191008"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.strawberry-milk.forest-mushroom.webp",
+          "sha256": "f20d2d7d8adbc07f5823772fe306504c73de25d38aa6e572a5c231c93c45a23a",
+          "bytes": 51096,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "6fb4f3e8f08c4f7de7d0b3d64188615a7d52daa272baea23dba8e7fb702bd8b3"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.strawberry-milk.forest-mushroom@2x.webp",
+          "sha256": "a980263008c4eeac6a451379061a863db6d1a75aabee45fbb486e56be3147a4f",
+          "bytes": 127616,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "ce04439d1a135ae96f962edfd12c66fd9943b69f9fce3805172979ea02191008"
+        }
+      ]
+    },
+    {
+      "body": "mint-choco",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.mint-choco.forest-mushroom.png",
+        "sha256": "2a5387c53aeef0472e53ce9371f3037b390bbd62c0b10775a0775dbcd6493b7d",
+        "bytes": 1310909,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "ebc24b7ef40732e2f0d4fba6a9926526c07a58f558c65105177b503df12c5023"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.mint-choco.forest-mushroom.png",
+        "sha256": "4d6acdf6427cfa311f2fe5e30a175f19c373cf2d8a3d234c9146497a0b0d9dc1",
+        "bytes": 851967,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "8065fede9afa8d4f04e040be94905482a9d83696d33b9d89ec8690b30242fed3"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.mint-choco.forest-mushroom.webp",
+          "sha256": "2aa932251ca608d4ddfebee885ff30e80767ed23cc244622a69c82139ce982a9",
+          "bytes": 52484,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "13763990817a1839d716f11269d327ff171a33b789283d5a3a394f9acd4500d4"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.mint-choco.forest-mushroom@2x.webp",
+          "sha256": "1291c4c0771ef3a1283d6441d8002cd4e35274b755adfe8559c39be9ee24721e",
+          "bytes": 128304,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "8065fede9afa8d4f04e040be94905482a9d83696d33b9d89ec8690b30242fed3"
+        }
+      ]
+    },
+    {
+      "body": "blueberry",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.blueberry.forest-mushroom.png",
+        "sha256": "a87fe1be9a5206dfb418184e37afcd3c50d0d6bbe72b5d8aa61edca33104e238",
+        "bytes": 1245372,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "958ad523ccc5ad82f00e98976d3cd0e4aa40f60724bcba6f5d0a6f8c7a047b38"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.blueberry.forest-mushroom.png",
+        "sha256": "ca7f514bfbbb198820b21876c329b097459f187e581f661548ddfedd01c4bcff",
+        "bytes": 824042,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "4a384942f9c819e2e4131ccb7d2cae1c65af4b0ec10bb87087997965b506a183"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.blueberry.forest-mushroom.webp",
+          "sha256": "126398ce4b911da0e4a9766f34f13b6e18723e52ab868500da30b545640fe296",
+          "bytes": 49784,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "5602322e9ae46205557d02221a99b03f0f1e198d7305ab91a395a4b80c520feb"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.blueberry.forest-mushroom@2x.webp",
+          "sha256": "192663e87d426ef9e875362a80d3b940b02342028b441b5a81cfc6f5f622b170",
+          "bytes": 125484,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "4a384942f9c819e2e4131ccb7d2cae1c65af4b0ec10bb87087997965b506a183"
+        }
+      ]
+    },
+    {
+      "body": "matcha-forest",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.matcha-forest.forest-mushroom.png",
+        "sha256": "7d834acff4579fdfaae89f391c4e21c3d77ac3c282218bcbd8d90af1c62c3f0c",
+        "bytes": 1251692,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "c7ca8ae64c5682455588a289fdcfd54617a1e53c9f75efd6b4005ca91975b8eb"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.matcha-forest.forest-mushroom.png",
+        "sha256": "26144bc9a48823422a0863d614377a5266b574f6b2903b8bd73141ca76ceeed8",
+        "bytes": 833338,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "8bec5406cdace01456757b4533d4882df425a296e2055d1edf5207ee2c05da26"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.matcha-forest.forest-mushroom.webp",
+          "sha256": "f909f33356e367b920713a466efd9053b33f4f866381a615121b0a103900477f",
+          "bytes": 52462,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "f5275560bfdd1e7ff11087708b6b4458e8da588459c2f896a41bd9b2fee672d5"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.matcha-forest.forest-mushroom@2x.webp",
+          "sha256": "f9b8b9e34831401b969c4d57786dd41ce01186a8c6574c3db9cdef834dd799c3",
+          "bytes": 127424,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "8bec5406cdace01456757b4533d4882df425a296e2055d1edf5207ee2c05da26"
+        }
+      ]
+    },
+    {
+      "body": "autumn-maple",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.autumn-maple.forest-mushroom.png",
+        "sha256": "5cf2496f733754fa6e6bdd8078b21a552d3e1c50487d0a507c55aaef930da3f9",
+        "bytes": 1306877,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "43fb5fda65b2feaac0026a1745bc431012cecd8c177a16be358a4e317b2b2210"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.autumn-maple.forest-mushroom.png",
+        "sha256": "b78b206df666820b7ed99cb294bc80e276ee6f64cabedabaac1a6c093c332bcf",
+        "bytes": 853982,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "d489af51017833ad7f1edfc4ad5358ba6c592fcdc921d9b32f9aa32921da55d8"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.autumn-maple.forest-mushroom.webp",
+          "sha256": "0dc11b6fbe22bb5e3542ff84d6cc22b043b5f1d1f5460fb7401ca3847d7fbfe8",
+          "bytes": 52092,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "c4d9de21605844906280fbf62a400cc4f2132a5e6a258df9b849036a130c8d7d"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.autumn-maple.forest-mushroom@2x.webp",
+          "sha256": "1abf66c03d880f196187ca249920fa31e7a2fb7d2752442309550e431ae57ce8",
+          "bytes": 130434,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "d489af51017833ad7f1edfc4ad5358ba6c592fcdc921d9b32f9aa32921da55d8"
+        }
+      ]
+    },
+    {
+      "body": "starry-night",
+      "outfit": "forest-mushroom",
+      "source": {
+        "file": "authoring/sources/avatar.starry-night.forest-mushroom.png",
+        "sha256": "4eb4115c17cb2dde13fb3f8072d28c54e70c6b7d882f0f0b5df53863555d247e",
+        "bytes": 1329738,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "2eb9decfa706f844e31e740cef8828dea212bf0541c8f9ca8a17d473f4dba6cb"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.starry-night.forest-mushroom.png",
+        "sha256": "44d6e0af0e004c76c8a97d8facdbac2dcbb687c218dff458155a524605050df6",
+        "bytes": 843819,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "5caf429df7e572f06c58dc18699a49acdcbe4e74436a4a0c2584c8e38183d1bf"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.starry-night.forest-mushroom.webp",
+          "sha256": "3dfe913ac9de4c6f1d8766317d0d62ed320c417c4aa605ee4a9cb814a856466f",
+          "bytes": 49726,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "e817930414d98666678ade1216024658a49ba3c3bd917bd27bc14d133e3688a2"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.starry-night.forest-mushroom@2x.webp",
+          "sha256": "6f89d2e13553efebfcf8c70709c878da2e67579c0f66f661f9c39c9dd4d2755c",
+          "bytes": 125950,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "5caf429df7e572f06c58dc18699a49acdcbe4e74436a4a0c2584c8e38183d1bf"
+        }
+      ]
+    },
+    {
+      "body": "acorn",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.acorn.butter-chick.png",
+        "sha256": "d6924adf8d0351684993bff4beb9b112f26bf28a67315bc0d477aa992144cc02",
+        "bytes": 1238255,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "77a8087cb83286e0935cf8f1e5a1b2d366ba6f8cc8a9dc9ae834f969a12f3a58"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.acorn.butter-chick.png",
+        "sha256": "501c18faadcc181dd772da45f151093abced0da30bfd2b31cff38285fff5e8dd",
+        "bytes": 907164,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "64e8884b1fb6041be87b49e4176fe175929062ec6e82eb7b455d39f760fac03f"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.acorn.butter-chick.webp",
+          "sha256": "60db76e5870aa63184030c81e2b6b1eb5d5e35c779dae6bf89c8d733b547f37e",
+          "bytes": 53654,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "293bb7719318dabbfa379fefd0554791eafb97be423160a294777345a78a5b2d"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.acorn.butter-chick@2x.webp",
+          "sha256": "8673e1693178aafee7979a80cc69e4691fecff4de4f2a4b97f885bb4e55d9c73",
+          "bytes": 137938,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "64e8884b1fb6041be87b49e4176fe175929062ec6e82eb7b455d39f760fac03f"
+        }
+      ]
+    },
+    {
+      "body": "chestnut",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.chestnut.butter-chick.png",
+        "sha256": "53dd35b95f9d494fede62dc47a983c14a026352b60cae765e783c0bb37edb17b",
+        "bytes": 1222802,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "257c575127b1492bef8544e87cd70ec979dbbc13992a1c2c2396f38ec5919193"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.chestnut.butter-chick.png",
+        "sha256": "18fe604122e1e632bcbabc423569bdcc4b072905d1b737b0f7779e2e4562c61a",
+        "bytes": 852791,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "d7d02e0500c57f8c436697ac5587d32db5d6148ecb8ff689f34e047706b79c61"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.chestnut.butter-chick.webp",
+          "sha256": "4bb32cd2c2a11c44f24e5579de02f10c49f41d20bbc7a8080ce424bc8f74b532",
+          "bytes": 50274,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "7ac61ba716b19f8f0f8719b186d9c6753e3128eecced4fd41234795727c31b73"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.chestnut.butter-chick@2x.webp",
+          "sha256": "e7e0c781c6544894431eb08a4321d671cc87634b265ffc3ecee4f12941043d40",
+          "bytes": 129380,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "d7d02e0500c57f8c436697ac5587d32db5d6148ecb8ff689f34e047706b79c61"
+        }
+      ]
+    },
+    {
+      "body": "milk-cream",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.milk-cream.butter-chick.png",
+        "sha256": "b6b5e0aa9c7bc64dc6285e0f2119a85b1f4f55de39f0cb877761bf7b5fbca59f",
+        "bytes": 1195224,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "7000b0b13c8e4b40e1b38c024d28a1c7b026c323a36c96e6d07e6fb2f49a8343"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.milk-cream.butter-chick.png",
+        "sha256": "54a428d7572910d3c1b5a9bd70e0c7231db802a57a0d46533c964abe053e54ab",
+        "bytes": 878259,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "a238c95be8b06817cb53626cf05d8a2a20b3d38e89b3acb71c074ab6c1afd12b"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.milk-cream.butter-chick.webp",
+          "sha256": "6bc1be4310b4074aae20e579f2a323b64c0af212483fb54afc759df2d779f37e",
+          "bytes": 50432,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "b0b4a5165a9a4674719eead2cd16ff1107a610785c639c77fbd4aa1c2268bb1f"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.milk-cream.butter-chick@2x.webp",
+          "sha256": "6934fafb530ff1f1cea4b3936a21af37b830213a503fbd3cea369a1ca30754c6",
+          "bytes": 130378,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "a238c95be8b06817cb53626cf05d8a2a20b3d38e89b3acb71c074ab6c1afd12b"
+        }
+      ]
+    },
+    {
+      "body": "black-sesame",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.black-sesame.butter-chick.png",
+        "sha256": "206edbcbbed4b41744f3289761d56843a27efca8114e0959501ef13e29b2d5b9",
+        "bytes": 1191698,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "3776fed08fdfb7181a1ac227107065d58360d2fdcda7cf89f30e01e9c0030205"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.black-sesame.butter-chick.png",
+        "sha256": "f97cc66fe3410597da44a717b685aac2f982716ab4976a3f78abaccd2c6fc4d4",
+        "bytes": 859711,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "dcf152c53350e66eba1e5c1806bab45a225e72579ed5c68b999064f9d69248b5"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.black-sesame.butter-chick.webp",
+          "sha256": "4ed6a987ee953b898c87cfeead8ab833a71cf60fcb41ffc4c3f712be7599df34",
+          "bytes": 49444,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "a70de5d667b233a4dc72e4e73b6b778cf8ed0b16f80c4ab3460e093f27407d89"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.black-sesame.butter-chick@2x.webp",
+          "sha256": "e39aa809e49a3c94bc814af0aa6c310cc2d777a7593eefd64458e81289f6a609",
+          "bytes": 123470,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "dcf152c53350e66eba1e5c1806bab45a225e72579ed5c68b999064f9d69248b5"
+        }
+      ]
+    },
+    {
+      "body": "cookie-patches",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.cookie-patches.butter-chick.png",
+        "sha256": "610f4f8d88a34ab352e18add64e91a21de053d0f2edd8f0213e81aeee8908a3b",
+        "bytes": 1168894,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "4913917c73a2968a0185b43a57cc8781771ff87cd79a36bfea18039fd6e14d57"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.cookie-patches.butter-chick.png",
+        "sha256": "35a71b5d038b201f2064a86ebc7af25952bf370bf12dc7d5847daeb8c099626d",
+        "bytes": 854207,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "79bd0da8f93e5919fb8008013dacccda8a0a664e132123250bc0dc69f100fcf8"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.cookie-patches.butter-chick.webp",
+          "sha256": "75355b0525dc74961572f0a8654effd45df5a784779ff4b05f9dfb4685388e94",
+          "bytes": 50490,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "63dee681d662bf6d9b940543b3efb97c15987cf1cddaba2d8ffa9af68ee48323"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.cookie-patches.butter-chick@2x.webp",
+          "sha256": "ac58db9ad9f483d90566f25f428ae9459eb9282d02a1b01f5c26181148451edb",
+          "bytes": 130072,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "79bd0da8f93e5919fb8008013dacccda8a0a664e132123250bc0dc69f100fcf8"
+        }
+      ]
+    },
+    {
+      "body": "honey-butter",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.honey-butter.butter-chick.png",
+        "sha256": "bb1681405eff0373239fd0f915b66ff9d2c13e5f335049c6bd2b732ac5490917",
+        "bytes": 1235790,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "174ac173e16bce320440b7cb08c32eca024ffef351aeaa0a296d5514918925c1"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.honey-butter.butter-chick.png",
+        "sha256": "9a816821743240b66f7fa3792c9659b6c53d27ba5294613303421ea77a0953e1",
+        "bytes": 900890,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "36d141ec6293713ee669c14852f5fd3826e63e3e6facf585969214f2f4fdba5b"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.honey-butter.butter-chick.webp",
+          "sha256": "10176e7645f74c22489180e0fb5ddc1e13ed69ae4c7068f5fffce6a74b048dde",
+          "bytes": 52774,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "acf428683e7151c414f6cd7ded20395e39b7bd09057bf347cf79ce856831faaf"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.honey-butter.butter-chick@2x.webp",
+          "sha256": "c6135976d36e1737e593d3299424344e414b9fe927f0699900462915fce77d5f",
+          "bytes": 129140,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "36d141ec6293713ee669c14852f5fd3826e63e3e6facf585969214f2f4fdba5b"
+        }
+      ]
+    },
+    {
+      "body": "strawberry-milk",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.strawberry-milk.butter-chick.png",
+        "sha256": "d5674f4e9625e6d25c63dae37deb7535639dd0fb298c64b2c46d589c74fa1871",
+        "bytes": 1219010,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "84c92e1af9980c73409b29f2461770cbda1278f947b734a256eb115a14726434"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.strawberry-milk.butter-chick.png",
+        "sha256": "7750b9c3e6b039ddad83ee37dbceb46b9d0d90be290b3d4e34f2c2cf969e1591",
+        "bytes": 867034,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "88becc424d210483e99043911793936b85cadd69dd16fbae329260eefa351342"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.strawberry-milk.butter-chick.webp",
+          "sha256": "5653b417a1a59c54640ebe46ad2638ee3e606f53c5d91b027b7dae61d720c163",
+          "bytes": 47470,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "4e2007ade5bf0f8f467325f64ae5d6952f87c92edf0b954aca3ac0e79d14cbad"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.strawberry-milk.butter-chick@2x.webp",
+          "sha256": "aa5e3aa7926ddcea321804e4d836a234247871bedb9b377d6652ac6387ef8ea8",
+          "bytes": 124196,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "88becc424d210483e99043911793936b85cadd69dd16fbae329260eefa351342"
+        }
+      ]
+    },
+    {
+      "body": "mint-choco",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.mint-choco.butter-chick.png",
+        "sha256": "a613b9dbffac5c3f98f777f7bb562ffae808673f5b447a1b5e06d2a089c6a99f",
+        "bytes": 1125153,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "24a67a3ebc412783c15bd0e53a94a697035ea831e97d19e3ec301fd4ef8b528a"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.mint-choco.butter-chick.png",
+        "sha256": "59c07442708c5c97b10e178bb662cf95b9c8b75fbf81fb957fb7fdfc3e727edd",
+        "bytes": 832061,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "8f0b4538dd5e2b46202a0d54a7699086de173a96a3c05cc9b1881dae6711f5a4"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.mint-choco.butter-chick.webp",
+          "sha256": "6f60697f0382191264d161eaa265fc0e3df9f3ca211fcca45218d03b28b8eb3f",
+          "bytes": 51610,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "3a725576984fb241677a239e3cbd143cf0e5d70a40f97b0e410807f0afd41fdf"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.mint-choco.butter-chick@2x.webp",
+          "sha256": "bf0a8c469aaa926a062ffc784b4944af6e49951cb9aa65251145613fd35f16d7",
+          "bytes": 126646,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "8f0b4538dd5e2b46202a0d54a7699086de173a96a3c05cc9b1881dae6711f5a4"
+        }
+      ]
+    },
+    {
+      "body": "blueberry",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.blueberry.butter-chick.png",
+        "sha256": "97fa6ac70dd635cde1a50c5d59e27391cea274ec7c3582e2360a035f43aaaf69",
+        "bytes": 1173681,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "683a990dc92a53691da1f1a2e8d7f85c339c7ffee086b3dbc9a73218dff8e941"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.blueberry.butter-chick.png",
+        "sha256": "24961d750f97e00910ed93259632a57fcb575c5f25d133f8dc9b461a7a10f161",
+        "bytes": 860228,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "77bc9a3e3d308364ceff4a90b5e6a56a2361128a2e1bec823b5e9ec0af8d3bb2"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.blueberry.butter-chick.webp",
+          "sha256": "73b99e3f723c47ec6fc891005a95319a68433fed6f23dc4639a4b6b2da221acc",
+          "bytes": 52158,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "a0dfe5bd1902658de721e5e5ee474501b80691c6e0f3c7def5611075296969e6"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.blueberry.butter-chick@2x.webp",
+          "sha256": "556d53fc44292fa97f530cbc5579ce9b5e2d0516a53a67bce2a5c3505bd9398d",
+          "bytes": 131256,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "77bc9a3e3d308364ceff4a90b5e6a56a2361128a2e1bec823b5e9ec0af8d3bb2"
+        }
+      ]
+    },
+    {
+      "body": "matcha-forest",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.matcha-forest.butter-chick.png",
+        "sha256": "ccb6d77f6b068fa879158278df9acdeb9893db0ac0fbbec4bc699e6bdef72d84",
+        "bytes": 1217182,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "64c788b7c6cb8215140fc2f893d563a51362e96bcb11f77a91075d2acad753ff"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.matcha-forest.butter-chick.png",
+        "sha256": "ccd2882d4bd05a265a5425e089275212b88a5ae80e3fd8e9c47215f1db5e2bec",
+        "bytes": 885443,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "aff31a34c605692c01de6a8b6e6e167393195bbc173bc9169f9b552779e559c9"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.matcha-forest.butter-chick.webp",
+          "sha256": "87ef99eaba8d517e220960fa48af83e907463d04b47e1f06e0a37e231127f578",
+          "bytes": 51764,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "6be83b1bc07bc0f282e8df125207868ae1460a129447fa91950388f90a220f1a"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.matcha-forest.butter-chick@2x.webp",
+          "sha256": "da352aefd1e75b214cf15f79d58965abed34853079403206d5ba326f0290d036",
+          "bytes": 128674,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "aff31a34c605692c01de6a8b6e6e167393195bbc173bc9169f9b552779e559c9"
+        }
+      ]
+    },
+    {
+      "body": "autumn-maple",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.autumn-maple.butter-chick.png",
+        "sha256": "5fc8ee71ff3a2875c4040b3b128c965fdfcfd55c46a554ce7551026462d30d37",
+        "bytes": 1188867,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "829ff33a917058eef147edb3d8b270662aaf3130793d70ea0d331f4bbc48e2e9"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.autumn-maple.butter-chick.png",
+        "sha256": "1953c54caf2f3b62e6a328151a6786cc005a1a7de7c3e25e0f576ba33cbbde0e",
+        "bytes": 861609,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "68f5aa90e450ce548a75a91ed4544c83ed19d0ef02bb39e7b57db2c48d774f04"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.autumn-maple.butter-chick.webp",
+          "sha256": "49ba8bfa4bb6646a34a139f24931cafd4e678b9b4cf1cb46e1b35826501fb7f6",
+          "bytes": 53458,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "07328a80f8a913a7e437f535ab3a2b47a2f62886b13323234b14f273d110bb34"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.autumn-maple.butter-chick@2x.webp",
+          "sha256": "acac87ab2d69be1a8081e5eb3f355a60da79568ea4d01a3039b4ea247149e05a",
+          "bytes": 127814,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "68f5aa90e450ce548a75a91ed4544c83ed19d0ef02bb39e7b57db2c48d774f04"
+        }
+      ]
+    },
+    {
+      "body": "starry-night",
+      "outfit": "butter-chick",
+      "source": {
+        "file": "authoring/sources/avatar.starry-night.butter-chick.png",
+        "sha256": "70a777c816bdd2ed4b0df64b184854a91e400b84f6bb8c0010c456ff4224c875",
+        "bytes": 1237376,
+        "width": 1254,
+        "height": 1254,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "5fbb8e75744e337e0953c1bf466951fa48bc2c09fbdbe144b822b0057442ea0b"
+      },
+      "master": {
+        "file": "authoring/masters/avatar.starry-night.butter-chick.png",
+        "sha256": "5af6522390dca83e189acd7437b681bb82cac9b4357809c3fbb3158120ced101",
+        "bytes": 899347,
+        "width": 1024,
+        "height": 1024,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "alphaSha256": "140c7f3c1989b56f3031f0f0ac43312fc4b2b6ca8581a85ec7d8dfb1ed07a338"
+      },
+      "runtime": [
+        {
+          "scale": 1,
+          "file": "images/runtime/avatar.starry-night.butter-chick.webp",
+          "sha256": "0e7b48d6a6c49b59860ac74ad2735ad87ef77a451fec9dd4d44c799542864c22",
+          "bytes": 51740,
+          "width": 512,
+          "height": 512,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "2eb9a6443bca8d737b1f6176c531f3ba804ff2360679ac897fdcd6e28476c2a9"
+        },
+        {
+          "scale": 2,
+          "file": "images/runtime/avatar.starry-night.butter-chick@2x.webp",
+          "sha256": "f39098da374275bd367ddb1f4a78f971fc793c98f7fcebbce48c1030a6dfe062",
+          "bytes": 130430,
+          "width": 1024,
+          "height": 1024,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "alphaSha256": "140c7f3c1989b56f3031f0f0ac43312fc4b2b6ca8581a85ec7d8dfb1ed07a338"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "file": "images/thumbnails/outfit.clover-frog.webp",
+      "sha256": "615b9e6393e449e4b13795cdf4146b6cad9eb6c2dcbee2e8f91bad7bc15ea8a7",
+      "bytes": 15992,
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaSha256": "48818ca19e4082697bc6f2f3be67e8b82f0f198ace9407b68e3ddf0d3f9b9e15"
+    },
+    {
+      "file": "images/thumbnails/outfit.forest-mushroom.webp",
+      "sha256": "eb76d536aede09f8b8c02285789bda644fc6597dc78e52eb2c89a0f1b59bb7ed",
+      "bytes": 15008,
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaSha256": "00cda83827f9e1337303a0f99dd28a78b375cb99f8f55ed95d9d5c20f726ee9c"
+    },
+    {
+      "file": "images/thumbnails/outfit.butter-chick.webp",
+      "sha256": "b80c191ede32dcc51c82158764b08c83fa31215a5377542b95f22ac1fabdb314",
+      "bytes": 15974,
+      "width": 128,
+      "height": 128,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaSha256": "a81ac8027a4532de9587ce912f80180738a46847dd1dffdc9c890b3974a6f57d"
+    }
+  ],
+  "visualReview": "Static source/sheet inspection is recorded in authoring/review/inspection.json. Actual OS/GPU/fitting diagnostics are optional under Approved reapproval #1928; automated file and composition checks remain mandatory.",
+  "runtimeReadinessAuthority": "Approved Work verification and source-free closure; this metadata is artwork preparation only."
+}

@@ -1,0 +1,54 @@
+column-grant|pet_question|dispatched|UPDATE
+column-grant|pet_question|outcome|UPDATE
+column-grant|pet_question|refund_reason|UPDATE
+column-grant|pet_question|settled_at|UPDATE
+column-grant|pet_question|status|UPDATE
+column-grant|pet_question|terminal_body|UPDATE
+column|pet_ledger|1|owner_id|uuid|true|||
+column|pet_ledger|2|business_key|text|true|||
+column|pet_ledger|3|reason|text|true|||
+column|pet_ledger|4|delta|integer|true|||
+column|pet_ledger|5|created_at|timestamp with time zone|true|||clock_timestamp()
+column|pet_question|10|created_at|timestamp with time zone|true|||clock_timestamp()
+column|pet_question|11|settled_at|timestamp with time zone|false|||
+column|pet_question|1|owner_id|uuid|true|||
+column|pet_question|2|request_id|uuid|true|||
+column|pet_question|3|kst_date|date|true|||
+column|pet_question|4|body_digest|bytea|true|||
+column|pet_question|5|status|text|true|||'RESERVED'::text
+column|pet_question|6|dispatched|boolean|true|||false
+column|pet_question|7|outcome|text|false|||
+column|pet_question|8|refund_reason|text|false|||
+column|pet_question|9|terminal_body|bytea|false|||
+constraint|pet_ledger|pet_ledger_business_key_not_null|n|false|false|true|true|NOT NULL business_key
+constraint|pet_ledger|pet_ledger_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|pet_ledger|pet_ledger_delta_not_null|n|false|false|true|true|NOT NULL delta
+constraint|pet_ledger|pet_ledger_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|pet_ledger|pet_ledger_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|pet_ledger|pet_ledger_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, business_key)
+constraint|pet_ledger|pet_ledger_reason_not_null|n|false|false|true|true|NOT NULL reason
+constraint|pet_ledger|pet_ledger_reason|c|false|false|true|true|CHECK (reason = 'PET_QUESTION'::text AND delta = '-10'::integer AND business_key ~ '^pet:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}:charge$'::text OR reason = 'PET_REFUND'::text AND delta = 10 AND business_key ~ '^pet:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}:refund$'::text)
+constraint|pet_question|pet_question_body_digest_not_null|n|false|false|true|true|NOT NULL body_digest
+constraint|pet_question|pet_question_created_at_not_null|n|false|false|true|true|NOT NULL created_at
+constraint|pet_question|pet_question_digest|c|false|false|true|true|CHECK (octet_length(body_digest) = 32)
+constraint|pet_question|pet_question_dispatched_not_null|n|false|false|true|true|NOT NULL dispatched
+constraint|pet_question|pet_question_kst_date_not_null|n|false|false|true|true|NOT NULL kst_date
+constraint|pet_question|pet_question_owner_id_fkey|f|false|false|true|true|FOREIGN KEY (owner_id) REFERENCES myhome_account(owner_id) ON DELETE CASCADE
+constraint|pet_question|pet_question_owner_id_not_null|n|false|false|true|true|NOT NULL owner_id
+constraint|pet_question|pet_question_pkey|p|false|false|true|true|PRIMARY KEY (owner_id, request_id)
+constraint|pet_question|pet_question_request_id_not_null|n|false|false|true|true|NOT NULL request_id
+constraint|pet_question|pet_question_settled|c|false|false|true|true|CHECK (settled_at IS NULL OR settled_at >= created_at)
+constraint|pet_question|pet_question_status_not_null|n|false|false|true|true|NOT NULL status
+constraint|pet_question|pet_question_status|c|false|false|true|true|CHECK (status = 'RESERVED'::text AND outcome IS NULL AND refund_reason IS NULL AND terminal_body IS NULL AND settled_at IS NULL OR status = 'ANSWERED'::text AND dispatched AND outcome = 'UNDERSTOOD'::text AND refund_reason IS NULL AND terminal_body IS NOT NULL AND settled_at IS NOT NULL OR status = 'REFUNDED'::text AND terminal_body IS NOT NULL AND settled_at IS NOT NULL AND (refund_reason = 'NOT_UNDERSTOOD'::text AND dispatched AND outcome = 'NOT_UNDERSTOOD'::text OR (refund_reason = ANY (ARRAY['MODEL_FAILED'::text, 'MODEL_TIMEOUT'::text])) AND dispatched AND outcome = 'FAILED'::text OR (refund_reason = ANY (ARRAY['UNAVAILABLE'::text, 'EXPIRED'::text])) AND outcome = 'FAILED'::text))
+constraint|pet_question|pet_question_terminal_body|c|false|false|true|true|CHECK (terminal_body IS NULL OR octet_length(terminal_body) >= 1 AND octet_length(terminal_body) <= 2048)
+grant|pet_ledger|INSERT
+grant|pet_ledger|SELECT
+grant|pet_question|DELETE
+grant|pet_question|INSERT
+grant|pet_question|SELECT
+index|pet_ledger|pet_ledger_pkey|true|true|CREATE UNIQUE INDEX pet_ledger_pkey ON pinpop.pet_ledger USING btree (owner_id, business_key)
+index|pet_question|pet_question_day_idx|true|true|CREATE INDEX pet_question_day_idx ON pinpop.pet_question USING btree (owner_id, kst_date)
+index|pet_question|pet_question_pkey|true|true|CREATE UNIQUE INDEX pet_question_pkey ON pinpop.pet_question USING btree (owner_id, request_id)
+index|pet_question|pet_question_reserved_idx|true|true|CREATE UNIQUE INDEX pet_question_reserved_idx ON pinpop.pet_question USING btree (owner_id) WHERE (status = 'RESERVED'::text)
+table|pet_ledger|r|false|false
+table|pet_question|r|false|false

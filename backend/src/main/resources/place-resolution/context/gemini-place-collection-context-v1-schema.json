@@ -1,0 +1,88 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["collectionContext", "places"],
+  "properties": {
+    "collectionContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["collectionRegionText", "declaredPlaceCount"],
+      "properties": {
+        "collectionRegionText": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "evidenceQuote"],
+          "properties": {
+            "value": { "type": ["string", "null"] },
+            "evidenceQuote": { "type": ["string", "null"] }
+          }
+        },
+        "declaredPlaceCount": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "evidenceQuote"],
+          "properties": {
+            "value": { "type": ["integer", "null"] },
+            "evidenceQuote": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["placeName", "branchHint", "regionHint", "addressHint", "contextHint"],
+        "properties": {
+          "placeName": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": { "type": ["string", "null"] },
+              "evidenceQuote": { "type": ["string", "null"] }
+            }
+          },
+          "branchHint": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": { "type": ["string", "null"] },
+              "evidenceQuote": { "type": ["string", "null"] }
+            }
+          },
+          "regionHint": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": { "type": ["string", "null"] },
+              "evidenceQuote": { "type": ["string", "null"] }
+            }
+          },
+          "addressHint": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": { "type": ["string", "null"] },
+              "evidenceQuote": { "type": ["string", "null"] }
+            }
+          },
+          "contextHint": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "evidenceQuote"],
+            "properties": {
+              "value": { "type": ["string", "null"] },
+              "evidenceQuote": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

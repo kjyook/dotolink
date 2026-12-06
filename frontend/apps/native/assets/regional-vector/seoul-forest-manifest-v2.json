@@ -1,0 +1,29 @@
+{
+  "revision": "dotolink-seoul-forest-v2",
+  "bounds": [
+    127.0298,
+    37.53744728314696,
+    127.0472,
+    37.5526
+  ],
+  "snapshotSha256": "d8a917d38d325a1a4ed44e4886bedc28501ff2c70ebd50fcaa930dcb97368772",
+  "generatorSha256": "d4f1013685eb796d554645c92ec8904a251cda5de450ab7353634bf11a10973a",
+  "roofGeneratorSha256": "d2fd57122b339ef2f458ab8eddeacf6ae5df850db508c25b3c3fa2d115bc0351",
+  "runtimeSha256": "3c3b800b86d4303eca3dd043fe400ac3cce371456ec067abb90ea1355fcf2559",
+  "encodedBytes": 590178,
+  "featureCount": 1839,
+  "coordinateCount": 9821,
+  "counts": {
+    "plant": 1142,
+    "green": 97,
+    "lawn": 223,
+    "water": 10,
+    "roofplane": 247,
+    "roofedge": 60,
+    "roofgrain": 60
+  },
+  "license": "ODbL-1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "planting": "Illustrative deterministic vegetation, not surveyed individual trees",
+  "roofs": "Decorative cartographic roof planes and seams, not observed roof types or materials"
+}

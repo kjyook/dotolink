@@ -1,0 +1,387 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-ready-ten-0003",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://m.instagram.com/reels/AbC12xYz9-_/",
+    "inputRouteKind": "REELS"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://m.instagram.com/reels/AbC12xYz9-_/",
+    "shortcode": "AbC12xYz9-_",
+    "resolvedContentType": "REEL",
+    "caption": {
+      "text": "서울 카페 투어 ☕✨ 오늘의 열 곳 🍰 1. 카페 무브먼트 2. 로우커피 성수 3. 콤포트 서울 4. 어반플랜트 합정 5. 카페 스콘성애자 6. 버터레코드 7. 딥블루레이크 8. 세컨드플로어 9. 브런치빈 10. 라이프커피 — 저는 카페 무브먼트 가 제일 좋았어요 💛",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 327
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:18:59.311Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": [
+      "CANDIDATE_LIMIT_REACHED"
+    ]
+  },
+  "places": [
+    {
+      "candidateId": "p-1",
+      "placeName": {
+        "value": "카페 무브먼트",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "카페 무브먼트",
+          "startCodePoint": 25,
+          "endCodePoint": 32
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": "제일 좋았어요",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "저는 카페 무브먼트 가 제일 좋았어요 💛",
+          "startCodePoint": 127,
+          "endCodePoint": 149
+        },
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-2",
+      "placeName": {
+        "value": "로우커피 성수",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "로우커피 성수",
+          "startCodePoint": 36,
+          "endCodePoint": 43
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-3",
+      "placeName": {
+        "value": "콤포트 서울",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "콤포트 서울",
+          "startCodePoint": 47,
+          "endCodePoint": 53
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-4",
+      "placeName": {
+        "value": "어반플랜트 합정",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "어반플랜트 합정",
+          "startCodePoint": 57,
+          "endCodePoint": 65
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-5",
+      "placeName": {
+        "value": "카페 스콘성애자",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "카페 스콘성애자",
+          "startCodePoint": 69,
+          "endCodePoint": 77
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-6",
+      "placeName": {
+        "value": "버터레코드",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "버터레코드",
+          "startCodePoint": 81,
+          "endCodePoint": 86
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-7",
+      "placeName": {
+        "value": "딥블루레이크",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "딥블루레이크",
+          "startCodePoint": 90,
+          "endCodePoint": 96
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-8",
+      "placeName": {
+        "value": "세컨드플로어",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "세컨드플로어",
+          "startCodePoint": 100,
+          "endCodePoint": 106
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-9",
+      "placeName": {
+        "value": "브런치빈",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "브런치빈",
+          "startCodePoint": 110,
+          "endCodePoint": 114
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-10",
+      "placeName": {
+        "value": "라이프커피",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "라이프커피",
+          "startCodePoint": 119,
+          "endCodePoint": 124
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    },
+    {
+      "candidateId": "p-11",
+      "placeName": {
+        "value": "라이프커피",
+        "evidence": {
+          "channel": "CAPTION",
+          "quote": "라이프커피",
+          "startCodePoint": 119,
+          "endCodePoint": 124
+        },
+        "warningCodes": []
+      },
+      "address": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "businessHours": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      },
+      "description": {
+        "value": null,
+        "evidence": null,
+        "warningCodes": []
+      }
+    }
+  ],
+  "warningCodes": [],
+  "retryable": false
+}

@@ -1,0 +1,70 @@
+{
+  "figmaFile": "public-design",
+  "approvedBoard": "3856:21985",
+  "coinSourceNode": "3031:17987",
+  "coinSourceName": "Art viewport · accessory",
+  "coinExportGeometry": [
+    54,
+    48
+  ],
+  "pawSourceNode": "3375:20610",
+  "pawFinalComponent": "3856:22084",
+  "geometry": {
+    "coinWalletHeight": [
+      24,
+      28
+    ],
+    "coinPriceHeight": 18,
+    "coinHeroHeight": 48,
+    "pawRoot": [
+      22.0004,
+      22.0025
+    ],
+    "pawSlot": [
+      28,
+      36
+    ],
+    "pawAlternatingDegrees": [
+      -8,
+      8
+    ],
+    "chevron": [
+      20,
+      20
+    ]
+  },
+  "motion": "A1/A2 Figma tracks have constant opacity0.88. Render statically, including Reduced Motion/background; no perpetual timer.",
+  "files": [
+    {
+      "path": "acorn-coin.png",
+      "bytes": 27728,
+      "sha256": "4ed738af98d34ed0200f7a239e7911972d041b42cf33583c1440320bfc451ded"
+    },
+    {
+      "path": "squirrel-paw-filled.svg",
+      "bytes": 919,
+      "sha256": "52e50615c7872373bbb56529c37b23099a9b5c4876e8ff0f3852368e59d59bd7"
+    },
+    {
+      "path": "squirrel-paw-empty.svg",
+      "bytes": 918,
+      "sha256": "2c0e08b9bc5f5b517dcf429920172d0a35b1dac56acecc18f471c7ecee03fdc1"
+    },
+    {
+      "path": "chevron-left.svg",
+      "bytes": 348,
+      "sha256": "1abab881348b261b4ae5247b6fc3d153931833be93a7d48259259851569ce521"
+    },
+    {
+      "path": "chevron-right.svg",
+      "bytes": 347,
+      "sha256": "7506631c3c087bcac34f1f5ba0cb14d631ec5cd346dc2f9d9f1165cb5355cd74"
+    }
+  ],
+  "coinBackgroundCorrection": "Transparent edit of approved accessory art, exported from final Figma coin at3x display density.",
+  "coinRasterGeometry": [
+    162,
+    144
+  ],
+  "coinDensityExportNode": "3856:21991"
+}

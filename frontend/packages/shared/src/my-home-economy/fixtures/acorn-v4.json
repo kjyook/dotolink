@@ -1,0 +1,223 @@
+{
+  "economyVersion": "acorn-v1",
+  "starterBalance": 100,
+  "maxBalance": 2147483647,
+  "journalBatchMax": 100,
+  "prices": {
+    "body.acorn": 0,
+    "body.chestnut": 180,
+    "body.milk-cream": 180,
+    "body.black-sesame": 180,
+    "body.cookie-patches": 180,
+    "body.honey-butter": 180,
+    "body.strawberry-milk": 180,
+    "body.mint-choco": 180,
+    "body.blueberry": 180,
+    "body.matcha-forest": 180,
+    "body.autumn-maple": 180,
+    "body.starry-night": 180,
+    "outfit.moonlight-pajamas": 120,
+    "outfit.honey-bear": 120,
+    "outfit.cloud-bunny": 120,
+    "theme.cozy": 0,
+    "theme.sunny-forest": 100,
+    "theme.starry-forest": 100,
+    "outfit.clover-frog": 120,
+    "outfit.forest-mushroom": 120,
+    "outfit.butter-chick": 120,
+    "theme.cozy-attic": 100,
+    "theme.rainy-bookroom": 100,
+    "outfit.peach-mochi": 120,
+    "outfit.baby-dinosaur": 120,
+    "outfit.honey-bee": 120,
+    "outfit.strawberry-mochi": 120,
+    "outfit.baby-penguin": 120,
+    "outfit.lavender-lamb": 120
+  },
+  "quests": [
+    {
+      "questId": "onboarding.check-in",
+      "kind": "CHECK_IN",
+      "goal": 1,
+      "rewardAmount": 10
+    },
+    {
+      "questId": "onboarding.save",
+      "kind": "SAVE",
+      "goal": 1,
+      "rewardAmount": 20
+    },
+    {
+      "questId": "onboarding.visit",
+      "kind": "VISIT",
+      "goal": 1,
+      "rewardAmount": 30
+    },
+    {
+      "questId": "weekly.check-in",
+      "kind": "CHECK_IN",
+      "goal": 3,
+      "rewardAmount": 20
+    },
+    {
+      "questId": "weekly.save",
+      "kind": "SAVE",
+      "goal": 3,
+      "rewardAmount": 30
+    },
+    {
+      "questId": "weekly.visit",
+      "kind": "VISIT",
+      "goal": 2,
+      "rewardAmount": 40
+    }
+  ],
+  "admission": [
+    [
+      "NONE",
+      "CUSTOMIZATION",
+      null
+    ],
+    [
+      "NONE",
+      "ATTENDANCE",
+      null
+    ],
+    [
+      "NONE",
+      "PURCHASE",
+      null
+    ],
+    [
+      "NONE",
+      "QUEST_CLAIM",
+      null
+    ],
+    [
+      "BACKLOG",
+      "CUSTOMIZATION",
+      null
+    ],
+    [
+      "BACKLOG",
+      "ATTENDANCE",
+      "ACTIVITY_SYNC_PENDING"
+    ],
+    [
+      "BACKLOG",
+      "PURCHASE",
+      "ACTIVITY_SYNC_PENDING"
+    ],
+    [
+      "BACKLOG",
+      "QUEST_CLAIM",
+      "ACTIVITY_SYNC_PENDING"
+    ],
+    [
+      "BALANCE_LIMIT",
+      "CUSTOMIZATION",
+      null
+    ],
+    [
+      "BALANCE_LIMIT",
+      "ATTENDANCE",
+      "BALANCE_LIMIT"
+    ],
+    [
+      "BALANCE_LIMIT",
+      "PURCHASE",
+      null
+    ],
+    [
+      "BALANCE_LIMIT",
+      "QUEST_CLAIM",
+      "BALANCE_LIMIT"
+    ]
+  ],
+  "errors": [
+    [
+      "INVALID_REQUEST",
+      400,
+      false,
+      false
+    ],
+    [
+      "ITEM_NOT_FOUND",
+      404,
+      false,
+      true
+    ],
+    [
+      "QUEST_NOT_FOUND",
+      404,
+      false,
+      true
+    ],
+    [
+      "REVISION_CONFLICT",
+      409,
+      false,
+      true
+    ],
+    [
+      "CATALOG_VERSION_UNSUPPORTED",
+      409,
+      false,
+      true
+    ],
+    [
+      "OFFER_CHANGED",
+      409,
+      false,
+      true
+    ],
+    [
+      "ITEM_NOT_OWNED",
+      409,
+      false,
+      true
+    ],
+    [
+      "INSUFFICIENT_BALANCE",
+      409,
+      false,
+      true
+    ],
+    [
+      "QUEST_NOT_COMPLETE",
+      409,
+      false,
+      true
+    ],
+    [
+      "QUEST_EXPIRED",
+      409,
+      false,
+      true
+    ],
+    [
+      "IDEMPOTENCY_KEY_REUSED",
+      409,
+      false,
+      false
+    ],
+    [
+      "ACTIVITY_SYNC_PENDING",
+      409,
+      true,
+      false
+    ],
+    [
+      "BALANCE_LIMIT",
+      409,
+      true,
+      false
+    ],
+    [
+      "HOME_UNAVAILABLE",
+      503,
+      true,
+      false
+    ]
+  ]
+}

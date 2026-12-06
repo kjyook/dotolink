@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "instagram-place-preview.v2",
+  "requestId": "req-cleanup-0007",
+  "processingPolicy": "PUBLIC_URL_TRANSIENT_PREVIEW_V1",
+  "input": {
+    "platform": "INSTAGRAM",
+    "normalizedUrl": "https://www.instagram.com/p/ClnUp5555/",
+    "inputRouteKind": "POST"
+  },
+  "access": {
+    "decision": "PUBLIC_URL_TRANSIENT_PREVIEW",
+    "policyVersion": "PUBLIC_URL_TRANSIENT_PREVIEW_V1"
+  },
+  "document": {
+    "sourceUrl": "https://www.instagram.com/p/ClnUp5555/",
+    "shortcode": "ClnUp5555",
+    "resolvedContentType": "POST",
+    "caption": {
+      "text": "합정 카페 기록. 다음에 또 올게요.",
+      "status": "COLLECTED",
+      "omittedReason": null,
+      "byteLength": 46
+    },
+    "coverage": {
+      "overall": "PARTIAL",
+      "channels": {
+        "caption": {
+          "status": "COLLECTED",
+          "omittedReason": null
+        },
+        "body": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        },
+        "visibleText": {
+          "status": "OMITTED",
+          "omittedReason": "NOT_REQUESTED_BY_SCOPE"
+        }
+      }
+    },
+    "provenance": {
+      "method": "APIFY_ACTOR",
+      "actorId": "apify/instagram-scraper",
+      "configuredBuild": "3.1.24",
+      "returnedBuild": "3.1.24",
+      "profileVersion": "apify-instagram-caption-v1",
+      "collectedAt": "2026-07-24T05:31:27.665Z"
+    }
+  },
+  "acquisition": {
+    "status": "SUCCEEDED",
+    "reasonCode": null,
+    "retryable": false,
+    "warningCodes": []
+  },
+  "cleanup": {
+    "status": "FAILED",
+    "reasonCode": "PROVIDER_CLEANUP_UNCONFIRMED",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "extraction": {
+    "status": "SKIPPED",
+    "reasonCode": "PROVIDER_CLEANUP_UNCONFIRMED",
+    "retryable": false,
+    "warningCodes": []
+  },
+  "places": [],
+  "warningCodes": [],
+  "retryable": false
+}

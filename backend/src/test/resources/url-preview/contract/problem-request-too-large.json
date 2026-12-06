@@ -1,0 +1,7 @@
+{
+  "type": "about:blank",
+  "title": "요청 본문이 허용 크기를 초과했습니다.",
+  "status": 413,
+  "code": "REQUEST_TOO_LARGE",
+  "requestId": "req-problem-0413"
+}

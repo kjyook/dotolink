@@ -1,0 +1,210 @@
+spring:
+  autoconfigure:
+    exclude: org.springframework.boot.amqp.autoconfigure.RabbitAutoConfiguration
+  application:
+    name: pinpop-backend
+  config:
+    import: classpath:application-auth.yml
+
+server:
+  port: 8080
+  error:
+    include-stacktrace: never
+
+management:
+  health:
+    rabbit:
+      enabled: false
+    # The auth runtime reports its own database through postgresqlAuth, which checks that this is
+    # the right database rather than merely a reachable one. Spring contributes a generic probe as
+    # soon as any DataSource bean exists, and that probe would take a second connection out of a
+    # five-connection pool on every poll, widening the checkout pressure the auth runtime is meant
+    # to expose rather than add to. Excluding DataSource auto-configuration does not turn it off:
+    # the health contributor is a separate auto-configuration that only needs the DataSource bean.
+    db:
+      enabled: false
+  endpoints:
+    web:
+      discovery:
+        enabled: false
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      show-details: never
+      show-components: never
+      probes:
+        enabled: true
+      group:
+        readiness:
+          # Readiness is shared by profile-specific and profile-less API launches. Include every
+          # active capability-owned indicator so a required key or dependency can lower the probe.
+          include: "*"
+
+pinpop:
+  retention-notifications:
+    api-enabled: ${PINPOP_RETENTION_NOTIFICATION_API_ENABLED:false}
+    dispatch-enabled: ${PINPOP_RETENTION_NOTIFICATION_DISPATCH_ENABLED:false}
+    start-at: ${PINPOP_RETENTION_NOTIFICATION_START_AT:}
+  queue:
+    transport: ${PINPOP_QUEUE_TRANSPORT:rabbitmq}
+  shared-place-enrichment:
+    policy: ${PINPOP_SHARED_PLACE_ENRICHMENT_POLICY:}
+    enabled: ${PINPOP_SHARED_PLACE_ENRICHMENT_ENABLED:false}
+    deferred-v2-enabled: ${PINPOP_SHARED_ENRICHMENT_DEFERRED_V2_ENABLED:false}
+  place-images:
+    collection-enabled: ${PINPOP_PLACE_IMAGES_COLLECTION_ENABLED:false}
+    query-enabled: ${PINPOP_PLACE_IMAGES_QUERY_ENABLED:false}
+    bucket: ${PINPOP_PLACE_IMAGES_BUCKET:}
+    region: ${PINPOP_PLACE_IMAGES_REGION:}
+    public-origin: ${PINPOP_PLACE_IMAGES_PUBLIC_ORIGIN:}
+  paid-extraction:
+    enabled: ${PINPOP_PAID_EXTRACTION_ENABLED:false}
+    sync-user-hourly-limit: ${PINPOP_SYNC_EXTRACTION_USER_HOURLY_LIMIT:10}
+    sync-user-active-limit: ${PINPOP_SYNC_EXTRACTION_USER_ACTIVE_LIMIT:1}
+    sync-user-capacity: ${PINPOP_SYNC_EXTRACTION_USER_CAPACITY:10000}
+    budget:
+      apify-hourly-limit: ${PINPOP_PAID_EXTRACTION_APIFY_HOURLY_LIMIT:100}
+      gemini-hourly-limit: ${PINPOP_PAID_EXTRACTION_GEMINI_HOURLY_LIMIT:100}
+      kakao-hourly-limit: ${PINPOP_PAID_EXTRACTION_KAKAO_HOURLY_LIMIT:1000}
+      naver-local-hourly-limit: ${PINPOP_PAID_EXTRACTION_NAVER_LOCAL_HOURLY_LIMIT:0}
+      naver-geocode-hourly-limit: ${PINPOP_PAID_EXTRACTION_NAVER_GEOCODE_HOURLY_LIMIT:0}
+      tavily-basic-credit-hourly-limit: ${PINPOP_PAID_EXTRACTION_TAVILY_BASIC_CREDIT_HOURLY_LIMIT:0}
+  # PP-173 remains source-complete but capability-off until Reviewed closure and execution approval.
+  place-enrichment:
+    scheduling-enabled: ${PINPOP_PLACE_ENRICHMENT_SCHEDULING_ENABLED:false}
+    map-first-admission-enabled: ${PINPOP_PLACE_ENRICHMENT_MAP_FIRST_ADMISSION_ENABLED:false}
+    map-first-worker-enabled: ${PINPOP_PLACE_ENRICHMENT_MAP_FIRST_WORKER_ENABLED:false}
+    naver-direct-admission-enabled: ${PINPOP_PLACE_ENRICHMENT_NAVER_DIRECT_ADMISSION_ENABLED:false}
+    naver-direct-worker-enabled: ${PINPOP_PLACE_ENRICHMENT_NAVER_DIRECT_WORKER_ENABLED:false}
+    naver-direct-query-enabled: ${PINPOP_PLACE_ENRICHMENT_NAVER_DIRECT_QUERY_ENABLED:false}
+    naver-direct-source-profiles: ${PINPOP_PLACE_ENRICHMENT_NAVER_DIRECT_SOURCE_PROFILES:}
+    naver-direct-budget: ${PINPOP_PLACE_ENRICHMENT_NAVER_DIRECT_BUDGET:}
+    relay-enabled: ${PINPOP_PLACE_ENRICHMENT_RELAY_ENABLED:false}
+    consumer-enabled: ${PINPOP_PLACE_ENRICHMENT_CONSUMER_ENABLED:false}
+    tavily:
+      enabled: ${PINPOP_PLACE_ENRICHMENT_TAVILY_ENABLED:false}
+      base-uri: ${PINPOP_PLACE_ENRICHMENT_TAVILY_BASE_URI:https://api.tavily.com}
+  # Community place board API; off until the deployment owner applies V57 and enables it.
+  community:
+    enabled: ${PINPOP_COMMUNITY_ENABLED:false}
+  # PP-148 write capability remains off until Reviewed closure and an Approved execution.
+  myhome:
+    enabled: ${PINPOP_MY_HOME_ENABLED:false}
+    # Acorn playground API capability and the league settlement Worker; both stay off until execution.
+    playground:
+      enabled: ${PINPOP_MY_HOME_PLAYGROUND_ENABLED:false}
+    league-worker:
+      enabled: ${PINPOP_MY_HOME_LEAGUE_WORKER_ENABLED:false}
+  # Pet AI interpretation (10 acorns a question). The gate also needs My Home, paid extraction, model readiness
+  # and the pet ledger schema readiness; it answers 503 until all hold.
+  pet:
+    interpretation:
+      enabled: ${PINPOP_PET_INTERPRETATION_ENABLED:false}
+  saved-place-card:
+    enabled: ${PINPOP_SAVED_PLACE_CARD_ENABLED:false}
+  # PP-190 visit plan/record capability remains off until Reviewed closure and execution approval.
+  saved-place-visit:
+    enabled: ${PINPOP_SAVED_PLACE_VISIT_ENABLED:false}
+  saved-place-courses:
+    enabled: ${PINPOP_SAVED_PLACE_COURSES_ENABLED:false}
+  # PP-149 read capability and cursor keyring remain off/absent until a separate execution.
+  saved-place-card-query:
+    enabled: ${PINPOP_SAVED_PLACE_CARD_QUERY_ENABLED:false}
+    cursor:
+      keys: ${PINPOP_SAVED_PLACE_CARD_QUERY_CURSOR_KEYS:}
+      active-kid: ${PINPOP_SAVED_PLACE_CARD_QUERY_CURSOR_ACTIVE_KID:}
+  # PP-191 library v2 remains off until Reviewed closure and an Approved execution.
+  saved-place-card-library-v2:
+    enabled: ${PINPOP_SAVED_PLACE_CARD_LIBRARY_V2_ENABLED:false}
+  saved-place-library-ux:
+    enabled: ${PINPOP_SAVED_PLACE_LIBRARY_UX_ENABLED:false}
+  # Source-complete only. Enablement also requires the JVM startup option
+  # -Djdk.httpclient.disableRetryConnect=true, -Djdk.httpclient.redirects.retrylimit=1,
+  # and a separate execution record.
+  saved-place-walking-route:
+    enabled: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_ENABLED:false}
+    attribution-display-text: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_ATTRIBUTION_DISPLAY_TEXT:}
+    request-deadline: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_REQUEST_DEADLINE:10s}
+    request-body-max-bytes: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_REQUEST_BODY_MAX_BYTES:512}
+    success-body-max-bytes: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_SUCCESS_BODY_MAX_BYTES:1048576}
+    provider-body-max-bytes: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_PROVIDER_BODY_MAX_BYTES:1048576}
+    geometry-coordinate-max: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_GEOMETRY_COORDINATE_MAX:20000}
+    principal-hourly-limit: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_PRINCIPAL_HOURLY_LIMIT:10}
+    principal-active-limit: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_PRINCIPAL_ACTIVE_LIMIT:1}
+    principal-capacity: ${PINPOP_SAVED_PLACE_WALKING_ROUTE_PRINCIPAL_CAPACITY:10000}
+    kakao-maps:
+      rest-api-key: ${PINPOP_KAKAO_MAPS_WALKING_REST_API_KEY:}
+  enrichment-worker:
+    capacity-profile: ${PINPOP_ENRICHMENT_WORKER_CAPACITY_PROFILE:standard}
+  provider-concurrency:
+    mode: ${PINPOP_PROVIDER_CONCURRENCY_MODE:provider-scoped}
+  auth:
+    enabled: ${PINPOP_AUTH_ENABLED:false}
+    serving-enabled: ${PINPOP_AUTH_SERVING_ENABLED:false}
+    operations-enabled: ${PINPOP_AUTH_OPERATIONS_ENABLED:false}
+    kakao:
+      unlink-ingress-enabled: ${PINPOP_KAKAO_UNLINK_INGRESS_ENABLED:false}
+    db:
+      jdbc-url: ${PINPOP_AUTH_DB_JDBC_URL:}
+      username: ${PINPOP_AUTH_DB_USERNAME:}
+      password: ${PINPOP_AUTH_DB_PASSWORD:}
+  extraction:
+    direct-acquisition-enabled: false
+    providers-enabled: ${EXTRACTION_PROVIDERS_ENABLED:false}
+    tiktok:
+      acquisition-enabled: false
+      collection-authorized: false
+      model-input-authorized: false
+      private-derived-display-authorized: false
+      preview-authorized: false
+      product-fallback-verified: false
+    apify:
+      enabled: ${APIFY_ENABLED:false}
+      api-token: ${APIFY_API_TOKEN:}
+      actor-build: ${APIFY_ACTOR_BUILD:}
+      max-total-charge-usd: ${APIFY_MAX_TOTAL_CHARGE_USD:}
+  extraction-jobs:
+    enabled: ${EXTRACTION_JOBS_ENABLED:false}
+    accepting-enabled: ${EXTRACTION_JOBS_ACCEPTING_ENABLED:false}
+    worker-enabled: ${EXTRACTION_JOBS_WORKER_ENABLED:false}
+    delivery-enabled: ${EXTRACTION_JOBS_DELIVERY_ENABLED:false}
+    push-enabled: ${EXTRACTION_JOBS_PUSH_ENABLED:false}
+    retention-authorized: ${PRESELECTION_RETENTION_AUTHORIZED:false}
+    retention-profile: ${PRESELECTION_RETENTION_PROFILE:}
+  recommendation:
+    day-itinerary-enabled: ${PINPOP_RECOMMENDATION_DAY_ITINERARY_ENABLED:false}
+    enabled: ${PINPOP_RECOMMENDATION_ENABLED:false}
+  modelinference:
+    enabled: ${MODEL_INFERENCE_ENABLED:false}
+    gemini:
+      api-key: ${MODEL_INFERENCE_GEMINI_API_KEY:}
+      base-uri: ${MODEL_INFERENCE_GEMINI_BASE_URI:}
+      request-timeout: ${MODEL_INFERENCE_GEMINI_REQUEST_TIMEOUT:15s}
+      recommendation-input-policy: ${MODEL_INFERENCE_GEMINI_RECOMMENDATION_INPUT_POLICY:}
+  placeresolution:
+    enabled: ${PLACE_RESOLUTION_ENABLED:false}
+    # Naver uses the server-owned fixed policy; no rights JSON or permission end date.
+    # Proof/result/cache TTL and owner/epoch checks remain independent.
+    naver:
+      enabled: ${PINPOP_NAVER_PLACES_ENABLED:false}
+      local-client-id: ${PINPOP_NAVER_LOCAL_CLIENT_ID:}
+      local-client-secret: ${PINPOP_NAVER_LOCAL_CLIENT_SECRET:}
+      geocode-client-id: ${PINPOP_NAVER_GEOCODE_CLIENT_ID:}
+      geocode-client-secret: ${PINPOP_NAVER_GEOCODE_CLIENT_SECRET:}
+      tavily-api-key: ${PINPOP_NAVER_TAVILY_API_KEY:}
+    source-context-cache:
+      enabled: ${PINPOP_SOURCE_CONTEXT_CACHE_ENABLED:false}
+    manual-search-enabled: ${PINPOP_MANUAL_PLACE_SEARCH_ENABLED:false}
+    quality-enabled: ${PINPOP_PLACE_RESOLUTION_QUALITY_ENABLED:false}
+    save-proof:
+      keys: ${PINPOP_PLACE_SAVE_PROOF_KEYS:}
+      active-kid: ${PINPOP_PLACE_SAVE_PROOF_ACTIVE_KID:}
+    kakao:
+      enabled: ${KAKAO_LOCAL_ENABLED:false}
+      rest-api-key: ${KAKAO_REST_API_KEY:}
+
+# SDK internal errors can contain receiver text; only fixed export-result warnings are logged.
+logging:
+  level:
+    io.opentelemetry: "OFF"

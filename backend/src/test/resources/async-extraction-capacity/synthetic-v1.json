@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "seed": 794,
+  "arrivalIntervalMillis": 40,
+  "profiles": ["LEGACY_V1", "QUALITY_V2"],
+  "scenarios": ["Success", "Success", "Precision", "Empty", "Partial", "Rate", "Timeout", "Invalid"],
+  "providerDelayMillis": {"apify": 30, "gemini": 50, "kakao": 20},
+  "providerConcurrentCap": {"apify": 1, "gemini": 1, "kakao": 2},
+  "repetitions": 2
+}
